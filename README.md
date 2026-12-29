@@ -1,4 +1,6 @@
-# LoCoT2V-Bench
+
+
+# LoCoT2V-Bench: Benchmarking Long-Form and Complex Text-to-Video Generation
 [![arXiv:2510.26412](https://img.shields.io/badge/arXiv-2510.26412-red?logo=arXiv:2510.26412)](https://arxiv.org/abs/2510.26412)
 
 Official implementation of **LoCoT2V-Bench: Benchmarking Long-Form and Complex Text-to-Video Generation** (ICML 2026)
@@ -47,7 +49,7 @@ All learnable checkpoints are excluded from git. Download them with:
 
 ```bash
 cd ckpts/
-bash ckpts/download.sh
+bash download.sh
 ```
 
 However, the checkpoints required to evaluate devil scores should manually download from the urls given by the source repo (Refer to [DEVIL](https://github.com/MingXiangL/DEVIL)).
@@ -169,16 +171,6 @@ bash scripts/eval_all_metrics.sh
 ```
 
 This will generate the video list, run every metric, and save results under the specified result directory.
-
-### (Optional) 4. Run evaluation perspectively
-Of course, we also support the practice of evaluating on these metrics respectively, which is more recommended because of higher efficiency (You may run different evaluation on different GPUs for parallelization).
-For example, you could run one of the evaluation scripts like this for only assessing perceptual quality:
-
-```bash
-bash scripts/eval_perceptual_quality.sh \
-    --eval_data "./eval_videos/example.json" \
-    --result_path "./results/example/eval_perceptual_quality.json"
-```
 
 > **Note:** The DQ score is derived from the Dynamic Degree, Motion Smoothness, and Devil Scores. After these three metrics finish
 **python scripts/compute_dq_scores.py $RESULT_DIR** will be used to obtain the merged score that reported in our paper.
