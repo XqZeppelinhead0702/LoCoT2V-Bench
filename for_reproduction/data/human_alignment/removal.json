@@ -1,0 +1,434 @@
+{
+  "causvid/space_9": {
+    "background_consistency": 0.9999484335361297
+  },
+  "causvid/local_culture_13": {
+    "background_consistency": 0.9998986518172526
+  },
+  "causvid/marine_14": {
+    "background_consistency": 0.9998064792184401
+  },
+  "causvid/technology_14": {
+    "background_consistency": 0.999928694961177
+  },
+  "causvid/game_5": {
+    "background_consistency": 0.9999515614796094
+  },
+  "causvid/landscape_10": {
+    "background_consistency": 0.9999656525017866
+  },
+  "causvid/pets_15": {
+    "background_consistency": 0.9998894441744222
+  },
+  "causvid/minivlog_3": {
+    "background_consistency": 0.9999167798580042
+  },
+  "causvid/animation_8": {
+    "background_consistency": 0.9999618889845349
+  },
+  "causvid/sci_fi_8": {
+    "background_consistency": 0.9999415910764113
+  },
+  "causvid/food_13": {
+    "background_consistency": 0.9999247916935542
+  },
+  "causvid/sports_3": {
+    "background_consistency": 0.9999556172013483
+  },
+  "ditctrl/space_9": {
+    "background_consistency": 0.9997032810098085
+  },
+  "ditctrl/local_culture_13": {
+    "background_consistency": 0.9998488093593291
+  },
+  "ditctrl/marine_14": {
+    "background_consistency": 0.9999284074316179
+  },
+  "ditctrl/technology_14": {
+    "background_consistency": 0.9999632247032658
+  },
+  "ditctrl/game_5": {
+    "background_consistency": 0.9994964665447186
+  },
+  "ditctrl/landscape_10": {
+    "background_consistency": 0.9995987448663939
+  },
+  "ditctrl/pets_15": {
+    "background_consistency": 0.999644190710496
+  },
+  "ditctrl/minivlog_3": {
+    "background_consistency": 0.9995344627547909
+  },
+  "ditctrl/animation_8": {
+    "background_consistency": 0.9998693234817957
+  },
+  "ditctrl/sci_fi_8": {
+    "background_consistency": 0.9997126151797593
+  },
+  "ditctrl/food_13": {
+    "background_consistency": 0.9990745563896335
+  },
+  "ditctrl/sports_3": {
+    "background_consistency": 0.9998931475850039
+  },
+  "fifo_diffusion/space_9": {
+    "background_consistency": 0.998970699370344
+  },
+  "fifo_diffusion/local_culture_13": {
+    "background_consistency": 0.9998262303932088
+  },
+  "fifo_diffusion/marine_14": {
+    "background_consistency": 0.9996786366825507
+  },
+  "fifo_diffusion/technology_14": {
+    "background_consistency": 0.9999225857611808
+  },
+  "fifo_diffusion/game_5": {
+    "background_consistency": 0.9998389238213736
+  },
+  "fifo_diffusion/landscape_10": {
+    "background_consistency": 0.9994131436729743
+  },
+  "fifo_diffusion/pets_15": {
+    "background_consistency": 0.9997350573699062
+  },
+  "fifo_diffusion/minivlog_3": {
+    "background_consistency": 0.9995339960571374
+  },
+  "fifo_diffusion/animation_8": {
+    "background_consistency": 0.9999264541778776
+  },
+  "fifo_diffusion/sci_fi_8": {
+    "background_consistency": 0.9996135362888479
+  },
+  "fifo_diffusion/food_13": {
+    "background_consistency": 0.999921109488136
+  },
+  "fifo_diffusion/sports_3": {
+    "background_consistency": 0.9999152385958151
+  },
+  "freelong/space_9": {
+    "background_consistency": 0.9997231654290643
+  },
+  "freelong/local_culture_13": {
+    "background_consistency": 0.9997414375344912
+  },
+  "freelong/marine_14": {
+    "background_consistency": 0.9996822944709233
+  },
+  "freelong/technology_14": {
+    "background_consistency": 0.9996094544019019
+  },
+  "freelong/game_5": {
+    "background_consistency": 0.9998265601740293
+  },
+  "freelong/landscape_10": {
+    "background_consistency": 0.9997836325110661
+  },
+  "freelong/pets_15": {
+    "background_consistency": 0.9992911773068565
+  },
+  "freelong/minivlog_3": {
+    "background_consistency": 0.9998286856072289
+  },
+  "freelong/animation_8": {
+    "background_consistency": 0.9999646210954303
+  },
+  "freelong/sci_fi_8": {
+    "background_consistency": 0.999668266801607
+  },
+  "freelong/food_13": {
+    "background_consistency": 0.9995343174532554
+  },
+  "freelong/sports_3": {
+    "background_consistency": 0.9999665632134391
+  },
+  "freenoise/space_9": {
+    "background_consistency": 0.999990016268699
+  },
+  "freenoise/local_culture_13": {
+    "background_consistency": 0.9999559372168791
+  },
+  "freenoise/marine_14": {
+    "background_consistency": 0.9998671644079679
+  },
+  "freenoise/technology_14": {
+    "background_consistency": 0.9998916653650147
+  },
+  "freenoise/game_5": {
+    "background_consistency": 0.9999922098225221
+  },
+  "freenoise/landscape_10": {
+    "background_consistency": 0.999989475526743
+  },
+  "freenoise/pets_15": {
+    "background_consistency": 0.9999612266206976
+  },
+  "freenoise/minivlog_3": {
+    "background_consistency": 0.9999708982634816
+  },
+  "freenoise/animation_8": {
+    "background_consistency": 0.9999790110169394
+  },
+  "freenoise/sci_fi_8": {
+    "background_consistency": 0.9999663694983436
+  },
+  "freenoise/food_13": {
+    "background_consistency": 0.9999003364157384
+  },
+  "freenoise/sports_3": {
+    "background_consistency": 0.9999112098099086
+  },
+  "longlive/space_9": {
+    "background_consistency": 0.999983619402681
+  },
+  "longlive/local_culture_13": {
+    "background_consistency": 0.9998753297485803
+  },
+  "longlive/marine_14": {
+    "background_consistency": 0.9997985727834764
+  },
+  "longlive/technology_14": {
+    "background_consistency": 0.9999857767815992
+  },
+  "longlive/game_5": {
+    "background_consistency": 0.9999713449480008
+  },
+  "longlive/landscape_10": {
+    "background_consistency": 0.9999934241346929
+  },
+  "longlive/pets_15": {
+    "background_consistency": 0.9998189850992394
+  },
+  "longlive/minivlog_3": {
+    "background_consistency": 0.9999689208005722
+  },
+  "longlive/animation_8": {
+    "background_consistency": 0.999983602871619
+  },
+  "longlive/sci_fi_8": {
+    "background_consistency": 0.9999685204342792
+  },
+  "longlive/food_13": {
+    "background_consistency": 0.9999727602369093
+  },
+  "longlive/sports_3": {
+    "background_consistency": 0.9999474149450364
+  },
+  "longsana/space_9": {
+    "background_consistency": 0.9999872768150573
+  },
+  "longsana/local_culture_13": {
+    "background_consistency": 0.9999554627633924
+  },
+  "longsana/marine_14": {
+    "background_consistency": 0.9999578508588042
+  },
+  "longsana/technology_14": {
+    "background_consistency": 0.999961050411365
+  },
+  "longsana/game_5": {
+    "background_consistency": 0.9999728436669217
+  },
+  "longsana/landscape_10": {
+    "background_consistency": 0.9999748124908178
+  },
+  "longsana/pets_15": {
+    "background_consistency": 0.9999575820602042
+  },
+  "longsana/minivlog_3": {
+    "background_consistency": 0.9998933573523885
+  },
+  "longsana/animation_8": {
+    "background_consistency": 0.9999557224140672
+  },
+  "longsana/sci_fi_8": {
+    "background_consistency": 0.9999596243696856
+  },
+  "longsana/food_13": {
+    "background_consistency": 0.9999656771097971
+  },
+  "longsana/sports_3": {
+    "background_consistency": 0.9999337051918863
+  },
+  "mevg/space_9": {
+    "background_consistency": 0.9990750034650167
+  },
+  "mevg/local_culture_13": {
+    "background_consistency": 0.998975919187069
+  },
+  "mevg/marine_14": {
+    "background_consistency": 0.0
+  },
+  "mevg/technology_14": {
+    "background_consistency": 0.9992342695593834
+  },
+  "mevg/game_5": {
+    "background_consistency": 0.0
+  },
+  "mevg/landscape_10": {
+    "background_consistency": 0.9986680860320727
+  },
+  "mevg/pets_15": {
+    "background_consistency": 0.9989733129739762
+  },
+  "mevg/minivlog_3": {
+    "background_consistency": 0.9990474969148636
+  },
+  "mevg/animation_8": {
+    "background_consistency": 0.9988845871554481
+  },
+  "mevg/sci_fi_8": {
+    "background_consistency": 0.9992103323340416
+  },
+  "mevg/food_13": {
+    "background_consistency": 0.9987473964691163
+  },
+  "mevg/sports_3": {
+    "background_consistency": 0.9993457332253456
+  },
+  "skyreels_v2/space_9": {
+    "background_consistency": 0.9996257722627377
+  },
+  "skyreels_v2/local_culture_13": {
+    "background_consistency": 0.9999800187426728
+  },
+  "skyreels_v2/marine_14": {
+    "background_consistency": 0.9995115196135941
+  },
+  "skyreels_v2/technology_14": {
+    "background_consistency": 0.9999863998403311
+  },
+  "skyreels_v2/game_5": {
+    "background_consistency": 0.9999239650457996
+  },
+  "skyreels_v2/landscape_10": {
+    "background_consistency": 0.9999766378419265
+  },
+  "skyreels_v2/pets_15": {
+    "background_consistency": 0.9999291101956895
+  },
+  "skyreels_v2/minivlog_3": {
+    "background_consistency": 0.9999731205542408
+  },
+  "skyreels_v2/animation_8": {
+    "background_consistency": 0.999981385587501
+  },
+  "skyreels_v2/sci_fi_8": {
+    "background_consistency": 0.9999741468610933
+  },
+  "skyreels_v2/food_13": {
+    "background_consistency": 0.9999541691231784
+  },
+  "skyreels_v2/sports_3": {
+    "background_consistency": 0.9999474742317135
+  },
+  "storyadapter_wan22/space_9": {
+    "background_consistency": 0.9999075969251303
+  },
+  "storyadapter_wan22/local_culture_13": {
+    "background_consistency": 0.6664796234280975
+  },
+  "storyadapter_wan22/marine_14": {
+    "background_consistency": 0.9994764361308863
+  },
+  "storyadapter_wan22/technology_14": {
+    "background_consistency": 0.9999158175226912
+  },
+  "storyadapter_wan22/game_5": {
+    "background_consistency": 0.9994775004617069
+  },
+  "storyadapter_wan22/landscape_10": {
+    "background_consistency": 0.9997930890665605
+  },
+  "storyadapter_wan22/pets_15": {
+    "background_consistency": 0.9993160996012963
+  },
+  "storyadapter_wan22/minivlog_3": {
+    "background_consistency": 0.9996896097206758
+  },
+  "storyadapter_wan22/animation_8": {
+    "background_consistency": 0.9999266445680004
+  },
+  "storyadapter_wan22/sci_fi_8": {
+    "background_consistency": 0.999398589566761
+  },
+  "storyadapter_wan22/food_13": {
+    "background_consistency": 0.9999264989580428
+  },
+  "storyadapter_wan22/sports_3": {
+    "background_consistency": 0.9995911628743215
+  },
+  "vgot/space_9": {
+    "background_consistency": 0.9998509118434324
+  },
+  "vgot/local_culture_13": {
+    "background_consistency": 0.999714857495156
+  },
+  "vgot/marine_14": {
+    "background_consistency": 0.9998649004123271
+  },
+  "vgot/technology_14": {
+    "background_consistency": 0.9998504349485222
+  },
+  "vgot/game_5": {
+    "background_consistency": 0.999921028398957
+  },
+  "vgot/landscape_10": {
+    "background_consistency": 0.9999062725512116
+  },
+  "vgot/pets_15": {
+    "background_consistency": 0.9998283832877495
+  },
+  "vgot/minivlog_3": {
+    "background_consistency": 0.9997941976078017
+  },
+  "vgot/animation_8": {
+    "background_consistency": 0.999879298628509
+  },
+  "vgot/sci_fi_8": {
+    "background_consistency": 0.9997574135706695
+  },
+  "vgot/food_13": {
+    "background_consistency": 0.9997953437876823
+  },
+  "vgot/sports_3": {
+    "background_consistency": 0.9997920091937458
+  },
+  "vlogger/space_9": {
+    "background_consistency": 0.9962906814432111
+  },
+  "vlogger/local_culture_13": {
+    "background_consistency": 0.998682344189057
+  },
+  "vlogger/marine_14": {
+    "background_consistency": 0.9982928655915342
+  },
+  "vlogger/technology_14": {
+    "background_consistency": 0.9979504438910874
+  },
+  "vlogger/game_5": {
+    "background_consistency": 0.998162771621321
+  },
+  "vlogger/landscape_10": {
+    "background_consistency": 0.9988904667963681
+  },
+  "vlogger/pets_15": {
+    "background_consistency": 0.9985249311155728
+  },
+  "vlogger/minivlog_3": {
+    "background_consistency": 0.9977215045826259
+  },
+  "vlogger/animation_8": {
+    "background_consistency": 0.998881993117726
+  },
+  "vlogger/sci_fi_8": {
+    "background_consistency": 0.9978543253847446
+  },
+  "vlogger/food_13": {
+    "background_consistency": 0.9988746752596309
+  },
+  "vlogger/sports_3": {
+    "background_consistency": 0.9977029594784117
+  }
+}

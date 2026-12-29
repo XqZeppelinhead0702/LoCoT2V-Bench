@@ -1,0 +1,758 @@
+{
+    "sample_scores": [
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Sofia, man, diary), detailed attributes (brilliant 3-year-old girl, huge hat), clear narrative progression with interactions and emotional states."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with sequential events, dialogue, temporal progression, and emotional arc creating a complete story framework."
+            },
+            "control_complexity": {
+                "score": 5,
+                "explanation": "Narrative storytelling style with character emotions and actions, but limited explicit technical or artistic constraints beyond the narrative context."
+            },
+            "average_complexity": 6.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (boy, wealthy man) with character development, emotional states (confused, happy, thankful), abstract concepts (humility, wealth in God's eyes), and evolving relationships over time."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Narrative structure with temporal progression, causal relationships (actions leading to moral lesson), character transformation, and multiple sequential scenes with emotional and thematic depth."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Strong narrative and emotional constraints requiring consistent character identity, emotional expressions (smiles, confusion), and thematic continuity throughout the story progression."
+            },
+            "average_complexity": 7.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 6,
+                "explanation": "Two main entities (John, Mom) with multiple interactions, dialogue exchanges, emotional states (fun, happiness), and object attributes (soft bear, perfect spot)."
+            },
+            "structural_complexity": {
+                "score": 7,
+                "explanation": "Narrative structure with temporal progression (suddenly, then), multiple sequential actions, dialogue sequences, and causal relationships between events."
+            },
+            "control_complexity": {
+                "score": 5,
+                "explanation": "Implied emotional tone and character interactions, but no explicit technical, stylistic, or temporal constraints. Requires consistent character identity and object continuity throughout the narrative."
+            },
+            "average_complexity": 6.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Sue, mom, pen, paper, sign, sun, happy face), character attributes (little girl, calm, happy, proud), and sequential interactions with emotional states and motivations."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression, causal relationships (finding pen leads to idea, mom's condition leads to paper search), and emotional arc with beginning-middle-end storytelling."
+            },
+            "control_complexity": {
+                "score": 4,
+                "explanation": "Implied emotional tone (calm, happy) and specific visual elements (big sun, happy face, sign on door), but no explicit artistic style or technical parameters for generation."
+            },
+            "average_complexity": 6.333333333333333
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (bird, squirrel, twig, bush) with attributes (little bird, big twig, big smile), emotional states (upset, happy), and complex narrative relationships including hiding, searching, and surprise revelation."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Extended narrative structure with temporal progression, causal relationships (hiding causes searching, revelation resolves conflict), emotional arc, and moral conclusion - essentially a complete short story."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal explicit technical or stylistic constraints, though the narrative structure implies sequential storytelling and emotional tone consistency requirements."
+            },
+            "average_complexity": 6.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Sue, Tom, tree), detailed attributes and emotions, complex narrative with character interactions, dialogue, and emotional progression."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression, causal relationships, character dialogue, and multiple scene transitions creating a complete story arc."
+            },
+            "control_complexity": {
+                "score": 5,
+                "explanation": "Requires consistent character identity throughout narrative, emotional expressions, action sequences (climbing), and temporal continuity across multiple scenes."
+            },
+            "average_complexity": 6.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple named entities (Lily, Max, mom), character attributes (little girl, friendly dog, deaf), clear relationships and interactions (friendship, playing, sharing food), and narrative progression."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with multiple paragraphs, temporal progression (every day, one day), causal relationships, and complex storytelling elements spanning multiple scenes and timeframes."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Narrative consistency requirements (character identity continuity), specific character traits (deaf dog), repeated actions (daily routines), and emotional states (happy, excited) create moderate constraints."
+            },
+            "average_complexity": 7.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Tom, Lily, other kids), objects (sack, toys), character attributes (honest, kind, sad), and evolving relationships with narrative progression."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression, causal relationships, dialogue, and multiple scene transitions across a complete story arc."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal technical constraints beyond basic setting (small town, square, sunny day) and character emotions, with no explicit artistic style or camera specifications."
+            },
+            "average_complexity": 6.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 5,
+                "explanation": "Two main characters with defined traits (kind Amy, sad Tom), multiple objects (luggage, various items), clear narrative relationships and interactions between characters."
+            },
+            "structural_complexity": {
+                "score": 6,
+                "explanation": "Multi-paragraph narrative with temporal progression, causal relationships (problem → solution → resolution), and sequential actions with logical organization."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Implied narrative/storybook style but no explicit artistic or technical constraints; some procedural description of packing method but no camera/lighting specifications."
+            },
+            "average_complexity": 4.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 6,
+                "explanation": "Multiple entities (Blue the bird, Bunny, other animals), specific attributes (gifted, shiny black coal), clear relationships and interactions between characters, and narrative progression."
+            },
+            "structural_complexity": {
+                "score": 7,
+                "explanation": "Multi-paragraph narrative with temporal progression, causal relationships (finding coal leads to drawing), and scene development with multiple story beats."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Mild narrative/storytelling constraint, but no explicit technical, stylistic, or temporal specifications for generation."
+            },
+            "average_complexity": 5.333333333333333
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple named entities (Sam the cat, Max the dog), objects (spoon, ball), detailed attributes and preferences, complex narrative with emotional states, dialogue, and sequential interactions."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression, multiple scenes (home, park, return), causal relationships (hiding leads to forgetting), character thoughts and dialogue embedded within description."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal explicit artistic or technical constraints, though narrative continuity and character identity maintenance across multiple scenes presents moderate consistency requirements."
+            },
+            "average_complexity": 6.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple named characters (Tim, Sam) with distinct personalities, emotional states (scared, brave), narrative progression with character development, and interactions between entities."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Complex narrative structure with temporal progression, character dialogue, emotional arc, and multiple sequential events forming a complete story with beginning, middle, and end."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal explicit constraints beyond narrative content; no specific artistic style, technical parameters, or temporal dynamics specified for generation."
+            },
+            "average_complexity": 6.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Max the dog, little girl, red ball), detailed attributes, emotional states (happy, confused), and complex interactions with narrative progression."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal sequence, causal relationships, emotional progression, and multiple connected scenes forming a complete story."
+            },
+            "control_complexity": {
+                "score": 5,
+                "explanation": "Narrative-driven constraints requiring emotional expression, character consistency, and sequential action flow, though no explicit technical parameters."
+            },
+            "average_complexity": 6.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 6,
+                "explanation": "Multiple entities (Anna, aunt, house, pot, spoon, bowls, soup), character attributes (little girl, yellow house), and narrative interactions with dialogue and emotional states."
+            },
+            "structural_complexity": {
+                "score": 7,
+                "explanation": "Extended narrative structure with temporal progression, multiple sequential actions, dialogue exchanges, and cause-effect relationships creating a complete story arc."
+            },
+            "control_complexity": {
+                "score": 4,
+                "explanation": "Some specific visual details (yellow house, wooden spoon, yellow bowls) and action sequences, but no explicit artistic style or technical camera constraints."
+            },
+            "average_complexity": 5.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 6,
+                "explanation": "Multiple entities (girl, parent, cat, birds), detailed attributes (little girl, nice cat, big bow), and sequential interactions with emotional relationships."
+            },
+            "structural_complexity": {
+                "score": 7,
+                "explanation": "Long narrative with temporal progression, multiple sequential actions, dialogue elements, and layered scene descriptions."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal technical constraints; primarily narrative storytelling elements with implied emotional tone but no explicit artistic or technical specifications."
+            },
+            "average_complexity": 5.333333333333333
+        },
+        {
+            "semantic_complexity": {
+                "score": 6,
+                "explanation": "Multiple entities (Billy, girl, mug), detailed attributes (yellow flowers, pink dress), character interactions and emotional states."
+            },
+            "structural_complexity": {
+                "score": 7,
+                "explanation": "Narrative structure with sequential events, character dialogue, and temporal progression spanning multiple scenes."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal technical or stylistic constraints, though narrative continuity and character consistency are implied requirements."
+            },
+            "average_complexity": 5.333333333333333
+        },
+        {
+            "semantic_complexity": {
+                "score": 6,
+                "explanation": "Multiple entities (bunny, bird, ornament, tree) with names and attributes, clear relationships and interactions between characters, and a narrative sequence of events."
+            },
+            "structural_complexity": {
+                "score": 7,
+                "explanation": "Long narrative structure with temporal progression, multiple scenes, causality (hurrying because bird might leave), and a complete story arc with beginning, middle, and end."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Mild narrative and emotional constraints (excitement, happiness), but no explicit technical, stylistic, or artistic specifications beyond the story elements."
+            },
+            "average_complexity": 5.333333333333333
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Tom the cat, Sam the dog, ball, truck) with attributes (curious, little, big red), clear narrative relationships and emotional states (excited, sad), and a complete story arc with cause-effect relationships."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression, multiple scenes (house, yard, street), logical causality (ball rolls → truck hits → ball pops → sadness), and emotional development throughout the story."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal explicit technical or stylistic constraints beyond the narrative content, though the storytelling format implies some continuity requirements across the described scenes."
+            },
+            "average_complexity": 6.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Tom, Spot, trees), detailed attributes (big, bald, small, scared), emotional states, and evolving relationships with narrative progression."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression, causal relationships (wind causes trembling causes fear), emotional arcs, and multiple sequential scenes."
+            },
+            "control_complexity": {
+                "score": 5,
+                "explanation": "Narrative storytelling style, emotional tone requirements, and temporal sequence with multiple scene transitions, though no explicit technical parameters."
+            },
+            "average_complexity": 6.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 6,
+                "explanation": "Multiple entities (Jazz the dog, Tom the boy, store lady), character attributes (happy, independent, kind), clear narrative relationships and interactions throughout the story."
+            },
+            "structural_complexity": {
+                "score": 7,
+                "explanation": "Long narrative structure with multiple sequential scenes (introduction, store visit, purchase, return home), dialogue elements, and temporal progression."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal technical constraints beyond basic setting (sunny day) and narrative elements; no explicit artistic style, camera work, or detailed visual parameters specified."
+            },
+            "average_complexity": 5.333333333333333
+        },
+        {
+            "semantic_complexity": {
+                "score": 6,
+                "explanation": "Multiple named entities (Tim, Lily, mommies), objects (scissors, paper, picture), with clear relationships, interactions, and narrative progression showing sharing behavior."
+            },
+            "structural_complexity": {
+                "score": 7,
+                "explanation": "Long narrative structure with temporal progression (one day, when they finished), dialogue elements, causal relationships, and multiple sequential events forming a complete story."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal explicit artistic or technical constraints, though the narrative structure implies sequential scenes and character consistency throughout the story."
+            },
+            "average_complexity": 5.333333333333333
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Tim, mom, junk, toy car), character attributes (alert, happy), interactions and dialogue, narrative progression with temporal elements."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Extended narrative structure with chronological sequence, dialogue integration, cause-effect relationships, and moral conclusion creating hierarchical storytelling."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Narrative continuity requirements, character identity consistency, emotional expressions (happy, smiled), and implied observational focus throughout the sequence."
+            },
+            "average_complexity": 7.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (barber, dog, people, toy), character attributes and motivations, emotional states (sad, scared, happy), and complex narrative relationships including problem-solving sequence."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Extended narrative structure with multiple paragraphs, temporal progression, causality (problem → reaction → solution), and nested character thoughts and motivations."
+            },
+            "control_complexity": {
+                "score": 5,
+                "explanation": "Narrative storytelling constraints, character emotional states, and specific object attributes (big scissors, toy scissors) create moderate control requirements, though no explicit technical parameters."
+            },
+            "average_complexity": 6.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 5,
+                "explanation": "Two main characters with names and personalities, multiple actions and dialogue exchanges, emotional states (happy, sad), and a simple narrative arc with character interaction."
+            },
+            "structural_complexity": {
+                "score": 6,
+                "explanation": "Multi-paragraph narrative structure with temporal progression, character dialogue, emotional transitions, and a complete story arc with beginning, middle, and end."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal visual constraints beyond character actions and basic setting (under a tree), no specific artistic style, camera angles, or technical parameters specified."
+            },
+            "average_complexity": 4.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple named entities (Tom, Sue, flower), character attributes (painter, little girl), objects with modifiers (big pretty flower, fancy pictures), and complex narrative relationships including emotional states and collaborative actions."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression, multiple scenes, character dialogue, emotional arcs, and a complete story with beginning, conflict, resolution, and conclusion."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal technical constraints beyond narrative content; implied artistic theme but no explicit style, camera, or lighting specifications."
+            },
+            "average_complexity": 6.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 4,
+                "explanation": "Two main entities (Tim and mom) with clear attributes and interactions, narrative progression with emotional elements."
+            },
+            "structural_complexity": {
+                "score": 5,
+                "explanation": "Multi-paragraph narrative structure with temporal progression, dialogue elements, and cause-effect relationships."
+            },
+            "control_complexity": {
+                "score": 2,
+                "explanation": "Minimal explicit constraints beyond narrative content and emotional tone; no technical, stylistic, or temporal specifications."
+            },
+            "average_complexity": 3.6666666666666665
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (cat, dog, ball), dynamic interactions (teasing, racing, playing), narrative progression with character development and moral lesson."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Extended narrative structure with multiple sequential events, causal relationships, dialogue, and temporal progression spanning beginning, middle, and end."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal technical or stylistic constraints, though narrative continuity and character consistency across multiple scenes are required."
+            },
+            "average_complexity": 6.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple named entities (Kitty, Doggy) with distinct attributes, emotional states (sad, happy), specific objects (book), and complex interactions including dialogue, emotional progression, and moral lesson."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Narrative structure with temporal progression, multiple sequential actions, dialogue exchanges, and a complete story arc from problem to resolution with moral conclusion."
+            },
+            "control_complexity": {
+                "score": 5,
+                "explanation": "Strong narrative and emotional consistency requirements, character identity maintenance, and implied storytelling style, though no explicit technical or artistic constraints."
+            },
+            "average_complexity": 6.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 4,
+                "explanation": "Single main entity (bird) with attributes (colorful, happy), one object (shiny thing), and sequential actions with clear motivations and emotional states."
+            },
+            "structural_complexity": {
+                "score": 6,
+                "explanation": "Narrative structure with temporal progression (once upon a time, one day, every day), causal relationships (thought → idea → action), and story arc with beginning, middle, and end."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Mild narrative and emotional constraints (happy bird, proud feeling), but no explicit technical, stylistic, or visual parameters specified."
+            },
+            "average_complexity": 4.333333333333333
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Sam, books, cloud, rain), detailed character attributes (age, dress preference, personality traits), clear relationships and interactions between entities, and abstract concepts (foreshadowing, learning lessons)."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression (morning routine, hot afternoon), causal relationships (cloud leads to action, action leads to safety), and layered storytelling with beginning, middle, and end including moral conclusion."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Strong character consistency requirements (Sam's identity, preferences), environmental conditions (weather changes, lighting), temporal dynamics (progression of events), and narrative structure constraints that must be visually represented."
+            },
+            "average_complexity": 7.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (musician, girl, drum, swing, park), detailed attributes (big white drum, small house, sunny day), clear interactions and narrative progression with emotional relationships."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression, multiple scenes, dialogue, and causal relationships creating a complete story arc."
+            },
+            "control_complexity": {
+                "score": 5,
+                "explanation": "Implicit storytelling style and temporal dynamics, but lacks explicit technical or artistic constraints. Requires consistent character identity and scene continuity throughout the narrative."
+            },
+            "average_complexity": 6.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Tim, mom, car, ball, shovel, tree, flowers, swing, leaves), character dialogue, emotional state (happy), and sequential narrative with interactions."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression (beginning, middle, end), multiple locations within yard, logical sequence of search actions, and dialogue elements."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal artistic or technical constraints beyond the narrative content and basic scene descriptions; no explicit style, camera, or lighting specifications."
+            },
+            "average_complexity": 6.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Jenny, Tom), detailed attributes (little girl, big pocket, dry leaf, pocket knife), clear relationships and interactions between characters, and narrative progression with emotional elements."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with multiple sequential events, character dialogue, temporal progression, and layered storytelling elements creating a complete scene sequence."
+            },
+            "control_complexity": {
+                "score": 5,
+                "explanation": "Storytelling style with specific character actions and interactions, implied emotional tone (magical, happy), and continuity requirements for character identity and object persistence throughout the narrative."
+            },
+            "average_complexity": 6.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 5,
+                "explanation": "Multiple entities (Tim, toy car, drain, mom) with clear attributes and sequential interactions including emotional states and repetitive actions."
+            },
+            "structural_complexity": {
+                "score": 6,
+                "explanation": "Narrative structure with temporal progression, causality (actions leading to emotions), and character development across multiple scenes."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Implied narrative style but no explicit technical, artistic, or temporal constraints beyond the story sequence."
+            },
+            "average_complexity": 4.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 5,
+                "explanation": "Two main entities (Tom and mom) with multiple activities and objects (beach, sand, water, boats, birds, thermometer), plus narrative elements and emotional states."
+            },
+            "structural_complexity": {
+                "score": 6,
+                "explanation": "Multi-paragraph narrative structure with temporal progression (beginning, middle, end), causal relationships, and descriptive storytelling elements."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Narrative storytelling with implied emotional tone and sequential events, but minimal explicit artistic, technical, or stylistic constraints."
+            },
+            "average_complexity": 4.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 5,
+                "explanation": "Multiple entities (Tim, mom, toys) with attributes and clear narrative relationships, but limited to basic human interactions."
+            },
+            "structural_complexity": {
+                "score": 6,
+                "explanation": "Narrative structure with temporal progression, dialogue, and causal relationships, though scene remains relatively simple."
+            },
+            "control_complexity": {
+                "score": 2,
+                "explanation": "Minimal artistic or technical constraints beyond basic storytelling elements and character interactions."
+            },
+            "average_complexity": 4.333333333333333
+        },
+        {
+            "semantic_complexity": {
+                "score": 6,
+                "explanation": "Multiple entities (Spot the dog, Tim the boy, bridge, stream) with attributes (clumsy dog, little boy, small stream), clear character relationships and narrative interactions."
+            },
+            "structural_complexity": {
+                "score": 7,
+                "explanation": "Long narrative structure with temporal progression, causality (clumsiness requiring caution), dialogue, and multiple scene elements creating a story arc."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal technical constraints, though narrative continuity and character consistency throughout the story sequence are required."
+            },
+            "average_complexity": 5.333333333333333
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Ben, owl, stars, window, forest elements), detailed attributes and interactions, emotional relationships, and narrative progression with character development."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with multiple paragraphs, temporal progression (night sequence), causal relationships, and layered storytelling with beginning, middle, and end."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Strong narrative and emotional consistency requirements, character identity maintenance, specific setting details (bedroom, window, forest), and implied visual storytelling elements."
+            },
+            "average_complexity": 7.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Tim, Spot, mom, ball, fence, stick), detailed attributes, emotional states (happy, sad), and complex narrative interactions with dialogue."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with sequential events, causality (problem-solution), dialogue exchanges, and temporal progression throughout the day."
+            },
+            "control_complexity": {
+                "score": 4,
+                "explanation": "Some environmental constraints (small yard, hot sun, fence) and object attributes (red ball, long stick), but minimal technical or stylistic specifications."
+            },
+            "average_complexity": 6.333333333333333
+        },
+        {
+            "semantic_complexity": {
+                "score": 5,
+                "explanation": "Multiple entities (Tim, mom, bell, park, sandbox) with clear attributes and sequential interactions forming a narrative."
+            },
+            "structural_complexity": {
+                "score": 6,
+                "explanation": "Extended narrative structure with temporal progression, causality (problem-solution), and emotional transitions."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal stylistic or technical constraints, though narrative continuity and emotional states provide some guidance."
+            },
+            "average_complexity": 4.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 5,
+                "explanation": "Two main entities (Tom and mule) with multiple attributes (ugly, strong, hurt), clear relationship development, and emotional connection between characters."
+            },
+            "structural_complexity": {
+                "score": 6,
+                "explanation": "Narrative structure with temporal progression, multiple scenes (working, injury, recovery), dialogue elements, and causal relationships between events."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal technical constraints, but narrative storytelling and emotional tone provide some directional guidance for scene interpretation."
+            },
+            "average_complexity": 4.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Ben, mom, key), character attributes (3 years old, clever), objects with properties (sparkly key, heavy key, treasure chest), and complex narrative interactions including dialogue and emotional states."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression, multiple scenes (garden play, discovery, interaction with mom, hiding key), causal relationships, and complete story arc with beginning, middle, and end."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal explicit artistic or technical constraints, though narrative continuity and character consistency throughout the temporal sequence would be required for coherent visualization."
+            },
+            "average_complexity": 6.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 4,
+                "explanation": "Multiple entities (Lucy, jackets, mom) with clear attributes and sequential interactions, but no abstract concepts."
+            },
+            "structural_complexity": {
+                "score": 5,
+                "explanation": "Narrative structure with temporal progression and causal relationships, moderate length with clear sequencing."
+            },
+            "control_complexity": {
+                "score": 2,
+                "explanation": "Minimal stylistic or technical constraints beyond the narrative sequence and basic actions described."
+            },
+            "average_complexity": 3.6666666666666665
+        },
+        {
+            "semantic_complexity": {
+                "score": 5,
+                "explanation": "Multiple entities (Tim, mom, toy car), temporal progression with emotional states (sad to happy), and causal relationships between actions."
+            },
+            "structural_complexity": {
+                "score": 6,
+                "explanation": "Narrative structure with beginning-middle-end, multiple sequential events, and causal chains creating a complete story arc."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal technical constraints, but requires consistent character identity and emotional expression across temporal progression."
+            },
+            "average_complexity": 4.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 5,
+                "explanation": "Multiple entities (Tim, dad, mom, grill, food) with clear relationships and sequential narrative progression."
+            },
+            "structural_complexity": {
+                "score": 6,
+                "explanation": "Extended narrative structure with temporal progression, dialogue, and multiple connected scenes forming a complete story."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal explicit constraints beyond narrative content; implied domestic setting but no specific technical or stylistic requirements."
+            },
+            "average_complexity": 4.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Lily, mom, dress, box, mirror, screen), detailed attributes (little girl, beautiful dress, pink color, favorite), and sequential interactions with emotional states."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression, multiple scenes (bedroom, living room), causal relationships, and character development across sequential events."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal technical constraints beyond implied narrative sequencing; no explicit style, camera, or lighting specifications, though emotional tone provides some guidance."
+            },
+            "average_complexity": 6.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Max, Lily, villagers), detailed attributes (mighty dog, tiny shiny rock, sad girl), emotional states, and evolving relationships with narrative progression."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression, causal relationships (finding → showing → recognition → friendship), and multiple scene transitions throughout the story."
+            },
+            "control_complexity": {
+                "score": 5,
+                "explanation": "Narrative storytelling constraints with emotional tone requirements, temporal elements (day/night cycle), and character consistency needed throughout multiple scenes."
+            },
+            "average_complexity": 6.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Tim, dog, rocks, toy), emotional states (sad, happy), interactions (helping, searching, playing), and narrative progression with character development."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression (multiple days/events), causal relationships (lost toy → sadness → search → happiness), and layered storytelling elements."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal explicit constraints; primarily narrative storytelling elements without specific technical, stylistic, or temporal specifications for generation."
+            },
+            "average_complexity": 6.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (Paul, mom, train, park, flowers, trees), detailed attributes and emotional states, narrative progression with character interactions and relationships."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression (beginning, middle, end), multiple scenes and settings, causal relationships between events, and descriptive richness."
+            },
+            "control_complexity": {
+                "score": 4,
+                "explanation": "Narrative storytelling with emotional tone and character development, but limited explicit technical, stylistic, or temporal constraints beyond the story flow."
+            },
+            "average_complexity": 6.333333333333333
+        },
+        {
+            "semantic_complexity": {
+                "score": 6,
+                "explanation": "Multiple named entities (Spot, Sue), objects (ball, goal), attributes (excited, nice, big), and sequential interactions forming a narrative story."
+            },
+            "structural_complexity": {
+                "score": 7,
+                "explanation": "Long narrative structure with temporal progression, multiple scenes, character development, and causal relationships between events."
+            },
+            "control_complexity": {
+                "score": 3,
+                "explanation": "Minimal technical or stylistic constraints beyond the narrative content; no explicit camera, lighting, or artistic style specifications."
+            },
+            "average_complexity": 5.333333333333333
+        }
+    ],
+    "average_semantic_complexity": 6.26,
+    "average_structural_complexity": 7.28,
+    "average_control_complexity": 3.72,
+    "average_complexity": 5.753333333333331
+}

@@ -1,0 +1,1154 @@
+{
+  "causvid/animation_8": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 3.0,
+    "Character Development": 2.6666666666666665,
+    "Visual Style": 3.3333333333333335,
+    "Themes Expression": 3.3333333333333335,
+    "Overall Impression": 3.3333333333333335
+  },
+  "causvid/food_13": {
+    "Emotional Response": 4.0,
+    "Narrative Flow": 3.0,
+    "Character Development": 3.0,
+    "Visual Style": 3.3333333333333335,
+    "Themes Expression": 3.0,
+    "Overall Impression": 3.3333333333333335
+  },
+  "causvid/game_5": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 3.6666666666666665,
+    "Character Development": 4.0,
+    "Visual Style": 4.0,
+    "Themes Expression": 3.6666666666666665,
+    "Overall Impression": 3.6666666666666665
+  },
+  "causvid/landscape_10": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 3.3333333333333335,
+    "Character Development": 3.6666666666666665,
+    "Visual Style": 3.6666666666666665,
+    "Themes Expression": 3.6666666666666665,
+    "Overall Impression": 3.3333333333333335
+  },
+  "causvid/local_culture_13": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 2.0,
+    "Visual Style": 3.3333333333333335,
+    "Themes Expression": 3.0,
+    "Overall Impression": 3.0
+  },
+  "causvid/marine_14": {
+    "Emotional Response": 3.0,
+    "Narrative Flow": 3.3333333333333335,
+    "Character Development": 2.6666666666666665,
+    "Visual Style": 3.3333333333333335,
+    "Themes Expression": 3.3333333333333335,
+    "Overall Impression": 3.6666666666666665
+  },
+  "causvid/minivlog_3": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 3.3333333333333335,
+    "Character Development": 3.6666666666666665,
+    "Visual Style": 3.6666666666666665,
+    "Themes Expression": 3.0,
+    "Overall Impression": 3.6666666666666665
+  },
+  "causvid/pets_15": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 2.0,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 3.0,
+    "Overall Impression": 2.6666666666666665
+  },
+  "causvid/sci_fi_8": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 3.0,
+    "Character Development": 3.0,
+    "Visual Style": 3.6666666666666665,
+    "Themes Expression": 3.3333333333333335,
+    "Overall Impression": 3.0
+  },
+  "causvid/space_9": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 3.0,
+    "Character Development": 3.6666666666666665,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 4.0,
+    "Overall Impression": 2.6666666666666665
+  },
+  "causvid/sports_3": {
+    "Emotional Response": 2.6666666666666665,
+    "Narrative Flow": 2.0,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 2.6666666666666665
+  },
+  "causvid/technology_14": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 3.3333333333333335,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 3.0
+  },
+  "ditctrl/animation_8": {
+    "Emotional Response": 2.3333333333333335,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 2.3333333333333335
+  },
+  "ditctrl/food_13": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 2.6666666666666665,
+    "Visual Style": 2.0,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 2.6666666666666665
+  },
+  "ditctrl/game_5": {
+    "Emotional Response": 2.6666666666666665,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 1.6666666666666667,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 2.6666666666666665
+  },
+  "ditctrl/landscape_10": {
+    "Emotional Response": 2.6666666666666665,
+    "Narrative Flow": 3.6666666666666665,
+    "Character Development": 3.0,
+    "Visual Style": 3.0,
+    "Themes Expression": 3.6666666666666665,
+    "Overall Impression": 2.6666666666666665
+  },
+  "ditctrl/local_culture_13": {
+    "Emotional Response": 2.3333333333333335,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 2.6666666666666665,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 2.0,
+    "Overall Impression": 2.0
+  },
+  "ditctrl/marine_14": {
+    "Emotional Response": 4.0,
+    "Narrative Flow": 3.6666666666666665,
+    "Character Development": 4.0,
+    "Visual Style": 4.333333333333333,
+    "Themes Expression": 3.6666666666666665,
+    "Overall Impression": 4.0
+  },
+  "ditctrl/minivlog_3": {
+    "Emotional Response": 2.3333333333333335,
+    "Narrative Flow": 2.0,
+    "Character Development": 2.0,
+    "Visual Style": 2.0,
+    "Themes Expression": 2.0,
+    "Overall Impression": 1.6666666666666667
+  },
+  "ditctrl/pets_15": {
+    "Emotional Response": 2.3333333333333335,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 2.0,
+    "Overall Impression": 1.6666666666666667
+  },
+  "ditctrl/sci_fi_8": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 2.0,
+    "Character Development": 2.0,
+    "Visual Style": 2.0,
+    "Themes Expression": 2.0,
+    "Overall Impression": 1.6666666666666667
+  },
+  "ditctrl/space_9": {
+    "Emotional Response": 3.0,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 2.0,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 2.3333333333333335
+  },
+  "ditctrl/sports_3": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 1.3333333333333333,
+    "Character Development": 1.6666666666666667,
+    "Visual Style": 2.0,
+    "Themes Expression": 1.6666666666666667,
+    "Overall Impression": 1.6666666666666667
+  },
+  "ditctrl/technology_14": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 2.0,
+    "Character Development": 1.6666666666666667,
+    "Visual Style": 1.6666666666666667,
+    "Themes Expression": 2.0,
+    "Overall Impression": 1.6666666666666667
+  },
+  "fifo_diffusion/animation_8": {
+    "Emotional Response": 3.0,
+    "Narrative Flow": 2.0,
+    "Character Development": 2.0,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 2.0,
+    "Overall Impression": 2.3333333333333335
+  },
+  "fifo_diffusion/food_13": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 3.3333333333333335,
+    "Visual Style": 2.0,
+    "Themes Expression": 2.0,
+    "Overall Impression": 2.0
+  },
+  "fifo_diffusion/game_5": {
+    "Emotional Response": 3.0,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 1.6666666666666667,
+    "Overall Impression": 2.6666666666666665
+  },
+  "fifo_diffusion/landscape_10": {
+    "Emotional Response": 2.3333333333333335,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 3.3333333333333335,
+    "Visual Style": 1.3333333333333333,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 1.6666666666666667
+  },
+  "fifo_diffusion/local_culture_13": {
+    "Emotional Response": 1.6666666666666667,
+    "Narrative Flow": 1.0,
+    "Character Development": 1.6666666666666667,
+    "Visual Style": 1.6666666666666667,
+    "Themes Expression": 1.3333333333333333,
+    "Overall Impression": 1.3333333333333333
+  },
+  "fifo_diffusion/marine_14": {
+    "Emotional Response": 2.3333333333333335,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 2.0,
+    "Themes Expression": 2.0,
+    "Overall Impression": 2.3333333333333335
+  },
+  "fifo_diffusion/minivlog_3": {
+    "Emotional Response": 2.3333333333333335,
+    "Narrative Flow": 3.0,
+    "Character Development": 2.6666666666666665,
+    "Visual Style": 2.0,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 2.6666666666666665
+  },
+  "fifo_diffusion/pets_15": {
+    "Emotional Response": 2.6666666666666665,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 1.6666666666666667,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 2.0,
+    "Overall Impression": 2.0
+  },
+  "fifo_diffusion/sci_fi_8": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 1.6666666666666667,
+    "Visual Style": 3.0,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 2.6666666666666665
+  },
+  "fifo_diffusion/space_9": {
+    "Emotional Response": 3.0,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 3.3333333333333335,
+    "Overall Impression": 2.6666666666666665
+  },
+  "fifo_diffusion/sports_3": {
+    "Emotional Response": 3.0,
+    "Narrative Flow": 1.3333333333333333,
+    "Character Development": 1.3333333333333333,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 2.6666666666666665
+  },
+  "fifo_diffusion/technology_14": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 1.6666666666666667,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 1.6666666666666667,
+    "Themes Expression": 1.6666666666666667,
+    "Overall Impression": 2.0
+  },
+  "freelong/animation_8": {
+    "Emotional Response": 1.6666666666666667,
+    "Narrative Flow": 1.6666666666666667,
+    "Character Development": 2.0,
+    "Visual Style": 1.3333333333333333,
+    "Themes Expression": 2.0,
+    "Overall Impression": 1.6666666666666667
+  },
+  "freelong/food_13": {
+    "Emotional Response": 2.3333333333333335,
+    "Narrative Flow": 1.6666666666666667,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 2.0,
+    "Overall Impression": 1.6666666666666667
+  },
+  "freelong/game_5": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 2.0,
+    "Character Development": 1.6666666666666667,
+    "Visual Style": 2.0,
+    "Themes Expression": 2.0,
+    "Overall Impression": 1.6666666666666667
+  },
+  "freelong/landscape_10": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 3.3333333333333335,
+    "Character Development": 3.0,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 3.6666666666666665,
+    "Overall Impression": 2.6666666666666665
+  },
+  "freelong/local_culture_13": {
+    "Emotional Response": 1.6666666666666667,
+    "Narrative Flow": 2.0,
+    "Character Development": 1.6666666666666667,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 1.6666666666666667,
+    "Overall Impression": 1.6666666666666667
+  },
+  "freelong/marine_14": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 1.3333333333333333,
+    "Character Development": 2.0,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 2.0,
+    "Overall Impression": 2.0
+  },
+  "freelong/minivlog_3": {
+    "Emotional Response": 1.3333333333333333,
+    "Narrative Flow": 2.0,
+    "Character Development": 1.6666666666666667,
+    "Visual Style": 1.6666666666666667,
+    "Themes Expression": 1.6666666666666667,
+    "Overall Impression": 1.3333333333333333
+  },
+  "freelong/pets_15": {
+    "Emotional Response": 2.3333333333333335,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 2.0,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 2.0
+  },
+  "freelong/sci_fi_8": {
+    "Emotional Response": 2.6666666666666665,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 2.0,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 2.0
+  },
+  "freelong/space_9": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 1.6666666666666667,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 2.3333333333333335
+  },
+  "freelong/sports_3": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 1.3333333333333333,
+    "Character Development": 1.0,
+    "Visual Style": 1.6666666666666667,
+    "Themes Expression": 2.0,
+    "Overall Impression": 1.6666666666666667
+  },
+  "freelong/technology_14": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 1.3333333333333333,
+    "Character Development": 2.0,
+    "Visual Style": 1.0,
+    "Themes Expression": 1.3333333333333333,
+    "Overall Impression": 1.6666666666666667
+  },
+  "freenoise/animation_8": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 2.0,
+    "Character Development": 1.0,
+    "Visual Style": 2.0,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 2.3333333333333335
+  },
+  "freenoise/food_13": {
+    "Emotional Response": 1.6666666666666667,
+    "Narrative Flow": 1.6666666666666667,
+    "Character Development": 1.6666666666666667,
+    "Visual Style": 1.6666666666666667,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 2.3333333333333335
+  },
+  "freenoise/game_5": {
+    "Emotional Response": 2.3333333333333335,
+    "Narrative Flow": 2.0,
+    "Character Development": 2.6666666666666665,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 2.0
+  },
+  "freenoise/landscape_10": {
+    "Emotional Response": 1.3333333333333333,
+    "Narrative Flow": 1.3333333333333333,
+    "Character Development": 1.0,
+    "Visual Style": 1.3333333333333333,
+    "Themes Expression": 1.6666666666666667,
+    "Overall Impression": 1.3333333333333333
+  },
+  "freenoise/local_culture_13": {
+    "Emotional Response": 1.6666666666666667,
+    "Narrative Flow": 1.3333333333333333,
+    "Character Development": 1.6666666666666667,
+    "Visual Style": 2.0,
+    "Themes Expression": 1.6666666666666667,
+    "Overall Impression": 1.6666666666666667
+  },
+  "freenoise/marine_14": {
+    "Emotional Response": 2.6666666666666665,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 2.0,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 2.0
+  },
+  "freenoise/minivlog_3": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 2.0,
+    "Character Development": 2.0,
+    "Visual Style": 1.6666666666666667,
+    "Themes Expression": 2.0,
+    "Overall Impression": 1.6666666666666667
+  },
+  "freenoise/pets_15": {
+    "Emotional Response": 1.6666666666666667,
+    "Narrative Flow": 1.6666666666666667,
+    "Character Development": 1.0,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 1.6666666666666667,
+    "Overall Impression": 1.3333333333333333
+  },
+  "freenoise/sci_fi_8": {
+    "Emotional Response": 2.6666666666666665,
+    "Narrative Flow": 1.6666666666666667,
+    "Character Development": 2.0,
+    "Visual Style": 2.0,
+    "Themes Expression": 1.3333333333333333,
+    "Overall Impression": 1.6666666666666667
+  },
+  "freenoise/space_9": {
+    "Emotional Response": 1.3333333333333333,
+    "Narrative Flow": 1.3333333333333333,
+    "Character Development": 1.6666666666666667,
+    "Visual Style": 1.3333333333333333,
+    "Themes Expression": 1.6666666666666667,
+    "Overall Impression": 1.3333333333333333
+  },
+  "freenoise/sports_3": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 1.6666666666666667,
+    "Character Development": 2.0,
+    "Visual Style": 1.6666666666666667,
+    "Themes Expression": 2.0,
+    "Overall Impression": 1.6666666666666667
+  },
+  "freenoise/technology_14": {
+    "Emotional Response": 1.6666666666666667,
+    "Narrative Flow": 2.0,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 1.6666666666666667,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 2.0
+  },
+  "longlive/animation_8": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 4.0,
+    "Character Development": 3.3333333333333335,
+    "Visual Style": 4.0,
+    "Themes Expression": 4.0,
+    "Overall Impression": 3.6666666666666665
+  },
+  "longlive/food_13": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 3.3333333333333335,
+    "Character Development": 3.3333333333333335,
+    "Visual Style": 3.6666666666666665,
+    "Themes Expression": 4.0,
+    "Overall Impression": 3.6666666666666665
+  },
+  "longlive/game_5": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 3.3333333333333335,
+    "Character Development": 3.6666666666666665,
+    "Visual Style": 3.6666666666666665,
+    "Themes Expression": 4.0,
+    "Overall Impression": 3.6666666666666665
+  },
+  "longlive/landscape_10": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 3.0,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 3.0,
+    "Themes Expression": 3.0,
+    "Overall Impression": 3.0
+  },
+  "longlive/local_culture_13": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 1.6666666666666667,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 2.3333333333333335
+  },
+  "longlive/marine_14": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 3.0,
+    "Themes Expression": 3.0,
+    "Overall Impression": 2.6666666666666665
+  },
+  "longlive/minivlog_3": {
+    "Emotional Response": 4.0,
+    "Narrative Flow": 4.0,
+    "Character Development": 4.0,
+    "Visual Style": 4.0,
+    "Themes Expression": 3.6666666666666665,
+    "Overall Impression": 4.333333333333333
+  },
+  "longlive/pets_15": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 3.3333333333333335,
+    "Character Development": 3.0,
+    "Visual Style": 3.6666666666666665,
+    "Themes Expression": 3.3333333333333335,
+    "Overall Impression": 4.0
+  },
+  "longlive/sci_fi_8": {
+    "Emotional Response": 3.0,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 3.0,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 2.3333333333333335
+  },
+  "longlive/space_9": {
+    "Emotional Response": 4.0,
+    "Narrative Flow": 3.3333333333333335,
+    "Character Development": 3.6666666666666665,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 4.0,
+    "Overall Impression": 2.3333333333333335
+  },
+  "longlive/sports_3": {
+    "Emotional Response": 4.0,
+    "Narrative Flow": 4.0,
+    "Character Development": 4.0,
+    "Visual Style": 4.333333333333333,
+    "Themes Expression": 4.0,
+    "Overall Impression": 4.333333333333333
+  },
+  "longlive/technology_14": {
+    "Emotional Response": 4.0,
+    "Narrative Flow": 4.0,
+    "Character Development": 3.0,
+    "Visual Style": 3.3333333333333335,
+    "Themes Expression": 4.0,
+    "Overall Impression": 4.0
+  },
+  "longsana/animation_8": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 3.0,
+    "Character Development": 4.333333333333333,
+    "Visual Style": 4.0,
+    "Themes Expression": 3.3333333333333335,
+    "Overall Impression": 4.0
+  },
+  "longsana/food_13": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 3.0,
+    "Character Development": 3.6666666666666665,
+    "Visual Style": 3.0,
+    "Themes Expression": 3.3333333333333335,
+    "Overall Impression": 3.6666666666666665
+  },
+  "longsana/game_5": {
+    "Emotional Response": 3.0,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 2.6666666666666665,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 3.0,
+    "Overall Impression": 2.6666666666666665
+  },
+  "longsana/landscape_10": {
+    "Emotional Response": 3.0,
+    "Narrative Flow": 3.0,
+    "Character Development": 3.0,
+    "Visual Style": 3.0,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 2.6666666666666665
+  },
+  "longsana/local_culture_13": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 1.3333333333333333,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 1.6666666666666667,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 2.3333333333333335
+  },
+  "longsana/marine_14": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 3.3333333333333335,
+    "Visual Style": 3.3333333333333335,
+    "Themes Expression": 3.3333333333333335,
+    "Overall Impression": 2.6666666666666665
+  },
+  "longsana/minivlog_3": {
+    "Emotional Response": 4.0,
+    "Narrative Flow": 3.3333333333333335,
+    "Character Development": 4.0,
+    "Visual Style": 4.333333333333333,
+    "Themes Expression": 3.0,
+    "Overall Impression": 4.0
+  },
+  "longsana/pets_15": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 3.0,
+    "Themes Expression": 3.0,
+    "Overall Impression": 3.0
+  },
+  "longsana/sci_fi_8": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 2.6666666666666665,
+    "Visual Style": 3.0,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 2.3333333333333335
+  },
+  "longsana/space_9": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 3.0,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 4.0,
+    "Overall Impression": 3.3333333333333335
+  },
+  "longsana/sports_3": {
+    "Emotional Response": 3.0,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 3.0,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 3.3333333333333335
+  },
+  "longsana/technology_14": {
+    "Emotional Response": 2.6666666666666665,
+    "Narrative Flow": 3.0,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 3.6666666666666665,
+    "Themes Expression": 3.3333333333333335,
+    "Overall Impression": 3.0
+  },
+  "mevg/animation_8": {
+    "Emotional Response": 1.6666666666666667,
+    "Narrative Flow": 1.0,
+    "Character Development": 2.0,
+    "Visual Style": 1.6666666666666667,
+    "Themes Expression": 1.0,
+    "Overall Impression": 1.3333333333333333
+  },
+  "mevg/food_13": {
+    "Emotional Response": 1.3333333333333333,
+    "Narrative Flow": 1.0,
+    "Character Development": 1.3333333333333333,
+    "Visual Style": 1.0,
+    "Themes Expression": 1.3333333333333333,
+    "Overall Impression": 2.3333333333333335
+  },
+  "mevg/game_5": {
+    "Emotional Response": 1.3333333333333333,
+    "Narrative Flow": 1.0,
+    "Character Development": 1.0,
+    "Visual Style": 1.3333333333333333,
+    "Themes Expression": 1.6666666666666667,
+    "Overall Impression": 1.3333333333333333
+  },
+  "mevg/landscape_10": {
+    "Emotional Response": 1.3333333333333333,
+    "Narrative Flow": 1.0,
+    "Character Development": 1.3333333333333333,
+    "Visual Style": 1.3333333333333333,
+    "Themes Expression": 1.3333333333333333,
+    "Overall Impression": 1.0
+  },
+  "mevg/local_culture_13": {
+    "Emotional Response": 1.3333333333333333,
+    "Narrative Flow": 1.3333333333333333,
+    "Character Development": 1.0,
+    "Visual Style": 1.3333333333333333,
+    "Themes Expression": 1.3333333333333333,
+    "Overall Impression": 1.0
+  },
+  "mevg/marine_14": {
+    "Emotional Response": 1.3333333333333333,
+    "Narrative Flow": 1.3333333333333333,
+    "Character Development": 1.0,
+    "Visual Style": 1.3333333333333333,
+    "Themes Expression": 1.3333333333333333,
+    "Overall Impression": 1.3333333333333333
+  },
+  "mevg/minivlog_3": {
+    "Emotional Response": 1.3333333333333333,
+    "Narrative Flow": 1.0,
+    "Character Development": 1.3333333333333333,
+    "Visual Style": 1.6666666666666667,
+    "Themes Expression": 1.0,
+    "Overall Impression": 1.3333333333333333
+  },
+  "mevg/pets_15": {
+    "Emotional Response": 1.3333333333333333,
+    "Narrative Flow": 1.6666666666666667,
+    "Character Development": 1.0,
+    "Visual Style": 1.6666666666666667,
+    "Themes Expression": 1.3333333333333333,
+    "Overall Impression": 1.3333333333333333
+  },
+  "mevg/sci_fi_8": {
+    "Emotional Response": 1.0,
+    "Narrative Flow": 1.3333333333333333,
+    "Character Development": 1.0,
+    "Visual Style": 1.6666666666666667,
+    "Themes Expression": 1.3333333333333333,
+    "Overall Impression": 1.0
+  },
+  "mevg/space_9": {
+    "Emotional Response": 1.0,
+    "Narrative Flow": 1.0,
+    "Character Development": 1.0,
+    "Visual Style": 1.0,
+    "Themes Expression": 1.0,
+    "Overall Impression": 1.0
+  },
+  "mevg/sports_3": {
+    "Emotional Response": 1.0,
+    "Narrative Flow": 1.0,
+    "Character Development": 1.0,
+    "Visual Style": 1.3333333333333333,
+    "Themes Expression": 1.0,
+    "Overall Impression": 1.0
+  },
+  "mevg/technology_14": {
+    "Emotional Response": 1.0,
+    "Narrative Flow": 1.0,
+    "Character Development": 1.3333333333333333,
+    "Visual Style": 1.0,
+    "Themes Expression": 1.3333333333333333,
+    "Overall Impression": 1.6666666666666667
+  },
+  "skyreels_v2/animation_8": {
+    "Emotional Response": 4.333333333333333,
+    "Narrative Flow": 4.0,
+    "Character Development": 4.0,
+    "Visual Style": 4.333333333333333,
+    "Themes Expression": 4.333333333333333,
+    "Overall Impression": 4.666666666666667
+  },
+  "skyreels_v2/food_13": {
+    "Emotional Response": 4.666666666666667,
+    "Narrative Flow": 5.0,
+    "Character Development": 4.666666666666667,
+    "Visual Style": 4.666666666666667,
+    "Themes Expression": 4.333333333333333,
+    "Overall Impression": 4.666666666666667
+  },
+  "skyreels_v2/game_5": {
+    "Emotional Response": 4.0,
+    "Narrative Flow": 4.0,
+    "Character Development": 3.3333333333333335,
+    "Visual Style": 4.333333333333333,
+    "Themes Expression": 4.333333333333333,
+    "Overall Impression": 4.0
+  },
+  "skyreels_v2/landscape_10": {
+    "Emotional Response": 3.0,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 4.0,
+    "Visual Style": 3.6666666666666665,
+    "Themes Expression": 3.0,
+    "Overall Impression": 3.3333333333333335
+  },
+  "skyreels_v2/local_culture_13": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 1.6666666666666667,
+    "Character Development": 1.6666666666666667,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 1.6666666666666667
+  },
+  "skyreels_v2/marine_14": {
+    "Emotional Response": 4.333333333333333,
+    "Narrative Flow": 4.0,
+    "Character Development": 4.666666666666667,
+    "Visual Style": 4.666666666666667,
+    "Themes Expression": 4.0,
+    "Overall Impression": 4.333333333333333
+  },
+  "skyreels_v2/minivlog_3": {
+    "Emotional Response": 4.666666666666667,
+    "Narrative Flow": 4.666666666666667,
+    "Character Development": 5.0,
+    "Visual Style": 4.0,
+    "Themes Expression": 5.0,
+    "Overall Impression": 4.666666666666667
+  },
+  "skyreels_v2/pets_15": {
+    "Emotional Response": 2.6666666666666665,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 2.6666666666666665
+  },
+  "skyreels_v2/sci_fi_8": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 3.0,
+    "Character Development": 2.0,
+    "Visual Style": 3.6666666666666665,
+    "Themes Expression": 3.0,
+    "Overall Impression": 3.0
+  },
+  "skyreels_v2/space_9": {
+    "Emotional Response": 3.0,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 3.6666666666666665,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 3.0
+  },
+  "skyreels_v2/sports_3": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 3.3333333333333335,
+    "Character Development": 3.6666666666666665,
+    "Visual Style": 3.6666666666666665,
+    "Themes Expression": 3.3333333333333335,
+    "Overall Impression": 4.0
+  },
+  "skyreels_v2/technology_14": {
+    "Emotional Response": 4.333333333333333,
+    "Narrative Flow": 4.0,
+    "Character Development": 3.6666666666666665,
+    "Visual Style": 4.0,
+    "Themes Expression": 3.3333333333333335,
+    "Overall Impression": 3.6666666666666665
+  },
+  "storyadapter_wan22/animation_8": {
+    "Emotional Response": 4.0,
+    "Narrative Flow": 3.6666666666666665,
+    "Character Development": 3.6666666666666665,
+    "Visual Style": 4.0,
+    "Themes Expression": 3.3333333333333335,
+    "Overall Impression": 3.6666666666666665
+  },
+  "storyadapter_wan22/food_13": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 4.0,
+    "Character Development": 3.6666666666666665,
+    "Visual Style": 3.3333333333333335,
+    "Themes Expression": 3.3333333333333335,
+    "Overall Impression": 4.0
+  },
+  "storyadapter_wan22/game_5": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 4.0,
+    "Character Development": 3.6666666666666665,
+    "Visual Style": 3.6666666666666665,
+    "Themes Expression": 3.6666666666666665,
+    "Overall Impression": 3.6666666666666665
+  },
+  "storyadapter_wan22/landscape_10": {
+    "Emotional Response": 3.0,
+    "Narrative Flow": 3.0,
+    "Character Development": 3.3333333333333335,
+    "Visual Style": 3.3333333333333335,
+    "Themes Expression": 3.0,
+    "Overall Impression": 3.0
+  },
+  "storyadapter_wan22/local_culture_13": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 3.6666666666666665,
+    "Character Development": 3.3333333333333335,
+    "Visual Style": 3.3333333333333335,
+    "Themes Expression": 3.6666666666666665,
+    "Overall Impression": 3.6666666666666665
+  },
+  "storyadapter_wan22/marine_14": {
+    "Emotional Response": 4.0,
+    "Narrative Flow": 3.6666666666666665,
+    "Character Development": 3.6666666666666665,
+    "Visual Style": 4.0,
+    "Themes Expression": 4.333333333333333,
+    "Overall Impression": 4.333333333333333
+  },
+  "storyadapter_wan22/minivlog_3": {
+    "Emotional Response": 2.3333333333333335,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 3.0,
+    "Visual Style": 1.6666666666666667,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 1.6666666666666667
+  },
+  "storyadapter_wan22/pets_15": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 4.666666666666667,
+    "Character Development": 3.3333333333333335,
+    "Visual Style": 4.666666666666667,
+    "Themes Expression": 4.666666666666667,
+    "Overall Impression": 3.6666666666666665
+  },
+  "storyadapter_wan22/sci_fi_8": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 4.666666666666667,
+    "Character Development": 4.333333333333333,
+    "Visual Style": 4.666666666666667,
+    "Themes Expression": 4.0,
+    "Overall Impression": 4.333333333333333
+  },
+  "storyadapter_wan22/space_9": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 3.0,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 3.3333333333333335,
+    "Themes Expression": 3.3333333333333335,
+    "Overall Impression": 3.6666666666666665
+  },
+  "storyadapter_wan22/sports_3": {
+    "Emotional Response": 4.333333333333333,
+    "Narrative Flow": 4.666666666666667,
+    "Character Development": 4.333333333333333,
+    "Visual Style": 4.333333333333333,
+    "Themes Expression": 4.666666666666667,
+    "Overall Impression": 4.666666666666667
+  },
+  "storyadapter_wan22/technology_14": {
+    "Emotional Response": 2.3333333333333335,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 1.6666666666666667,
+    "Visual Style": 2.0,
+    "Themes Expression": 2.0,
+    "Overall Impression": 1.6666666666666667
+  },
+  "vgot/animation_8": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 3.3333333333333335,
+    "Character Development": 3.0,
+    "Visual Style": 3.3333333333333335,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 2.3333333333333335
+  },
+  "vgot/food_13": {
+    "Emotional Response": 2.6666666666666665,
+    "Narrative Flow": 3.0,
+    "Character Development": 3.0,
+    "Visual Style": 3.0,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 2.6666666666666665
+  },
+  "vgot/game_5": {
+    "Emotional Response": 3.3333333333333335,
+    "Narrative Flow": 3.3333333333333335,
+    "Character Development": 4.0,
+    "Visual Style": 3.6666666666666665,
+    "Themes Expression": 3.3333333333333335,
+    "Overall Impression": 3.6666666666666665
+  },
+  "vgot/landscape_10": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 3.3333333333333335,
+    "Character Development": 3.3333333333333335,
+    "Visual Style": 3.3333333333333335,
+    "Themes Expression": 3.6666666666666665,
+    "Overall Impression": 3.0
+  },
+  "vgot/local_culture_13": {
+    "Emotional Response": 4.0,
+    "Narrative Flow": 3.6666666666666665,
+    "Character Development": 3.6666666666666665,
+    "Visual Style": 3.6666666666666665,
+    "Themes Expression": 3.6666666666666665,
+    "Overall Impression": 4.333333333333333
+  },
+  "vgot/marine_14": {
+    "Emotional Response": 2.6666666666666665,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 3.0,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 3.3333333333333335,
+    "Overall Impression": 2.3333333333333335
+  },
+  "vgot/minivlog_3": {
+    "Emotional Response": 2.3333333333333335,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 2.6666666666666665,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 2.6666666666666665
+  },
+  "vgot/pets_15": {
+    "Emotional Response": 4.666666666666667,
+    "Narrative Flow": 4.333333333333333,
+    "Character Development": 4.666666666666667,
+    "Visual Style": 4.666666666666667,
+    "Themes Expression": 4.666666666666667,
+    "Overall Impression": 4.666666666666667
+  },
+  "vgot/sci_fi_8": {
+    "Emotional Response": 2.3333333333333335,
+    "Narrative Flow": 3.3333333333333335,
+    "Character Development": 3.0,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 2.6666666666666665
+  },
+  "vgot/space_9": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 2.0,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 3.3333333333333335,
+    "Themes Expression": 2.3333333333333335,
+    "Overall Impression": 3.3333333333333335
+  },
+  "vgot/sports_3": {
+    "Emotional Response": 3.6666666666666665,
+    "Narrative Flow": 4.0,
+    "Character Development": 3.6666666666666665,
+    "Visual Style": 3.6666666666666665,
+    "Themes Expression": 4.0,
+    "Overall Impression": 4.333333333333333
+  },
+  "vgot/technology_14": {
+    "Emotional Response": 2.6666666666666665,
+    "Narrative Flow": 3.0,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 3.0,
+    "Overall Impression": 2.3333333333333335
+  },
+  "vlogger/animation_8": {
+    "Emotional Response": 2.3333333333333335,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 2.0,
+    "Visual Style": 2.0,
+    "Themes Expression": 2.0,
+    "Overall Impression": 2.0
+  },
+  "vlogger/food_13": {
+    "Emotional Response": 1.6666666666666667,
+    "Narrative Flow": 2.0,
+    "Character Development": 1.3333333333333333,
+    "Visual Style": 2.0,
+    "Themes Expression": 1.6666666666666667,
+    "Overall Impression": 1.6666666666666667
+  },
+  "vlogger/game_5": {
+    "Emotional Response": 1.6666666666666667,
+    "Narrative Flow": 1.3333333333333333,
+    "Character Development": 1.6666666666666667,
+    "Visual Style": 2.0,
+    "Themes Expression": 2.0,
+    "Overall Impression": 2.0
+  },
+  "vlogger/landscape_10": {
+    "Emotional Response": 2.3333333333333335,
+    "Narrative Flow": 2.6666666666666665,
+    "Character Development": 2.0,
+    "Visual Style": 2.3333333333333335,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 2.0
+  },
+  "vlogger/local_culture_13": {
+    "Emotional Response": 2.0,
+    "Narrative Flow": 2.3333333333333335,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 2.0,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 1.6666666666666667
+  },
+  "vlogger/marine_14": {
+    "Emotional Response": 2.3333333333333335,
+    "Narrative Flow": 2.0,
+    "Character Development": 2.0,
+    "Visual Style": 3.0,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 2.0
+  },
+  "vlogger/minivlog_3": {
+    "Emotional Response": 1.6666666666666667,
+    "Narrative Flow": 1.6666666666666667,
+    "Character Development": 1.3333333333333333,
+    "Visual Style": 1.3333333333333333,
+    "Themes Expression": 2.0,
+    "Overall Impression": 1.6666666666666667
+  },
+  "vlogger/pets_15": {
+    "Emotional Response": 3.0,
+    "Narrative Flow": 3.0,
+    "Character Development": 3.0,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 3.0
+  },
+  "vlogger/sci_fi_8": {
+    "Emotional Response": 1.3333333333333333,
+    "Narrative Flow": 1.6666666666666667,
+    "Character Development": 1.3333333333333333,
+    "Visual Style": 1.3333333333333333,
+    "Themes Expression": 1.3333333333333333,
+    "Overall Impression": 1.3333333333333333
+  },
+  "vlogger/space_9": {
+    "Emotional Response": 1.3333333333333333,
+    "Narrative Flow": 1.6666666666666667,
+    "Character Development": 1.0,
+    "Visual Style": 1.3333333333333333,
+    "Themes Expression": 1.6666666666666667,
+    "Overall Impression": 1.3333333333333333
+  },
+  "vlogger/sports_3": {
+    "Emotional Response": 2.6666666666666665,
+    "Narrative Flow": 2.0,
+    "Character Development": 2.3333333333333335,
+    "Visual Style": 2.6666666666666665,
+    "Themes Expression": 2.6666666666666665,
+    "Overall Impression": 1.6666666666666667
+  },
+  "vlogger/technology_14": {
+    "Emotional Response": 1.3333333333333333,
+    "Narrative Flow": 1.0,
+    "Character Development": 1.3333333333333333,
+    "Visual Style": 1.3333333333333333,
+    "Themes Expression": 1.3333333333333333,
+    "Overall Impression": 1.3333333333333333
+  }
+}

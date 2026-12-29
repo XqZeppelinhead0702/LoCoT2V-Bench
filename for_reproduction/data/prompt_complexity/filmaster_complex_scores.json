@@ -1,0 +1,158 @@
+{
+    "sample_scores": [
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple named entities with complex motivations (Wukong seeking redemption, Bajie opportunistic, ErLang maintaining order), abstract concepts (heavenly realm, balance between gods and mortals), and dynamic relationships between characters."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Multi-sentence narrative with causal relationships (artifact theft triggers conflict), parallel character motivations, and layered world-building elements that create a rich scene structure."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong mythological/Chinese folklore stylistic constraints, implied character consistency requirements, narrative-driven temporal dynamics, and specific relational constraints between characters."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple named characters (7 distinct entities), complex relationships and interactions, abstract concepts (prophecy, dark force, ancient relic), and narrative-driven dynamics."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Multi-sentence narrative structure with causal relationships, temporal progression, and layered descriptions creating a complex scene hierarchy."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative and character consistency requirements, implied cinematic/fantasy style, and specific character identities that must be maintained accurately."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple named characters with complex relationships, emotional states (witty, independent, unsettled), and evolving narrative dynamics including pregnancy, adoption, and relationship development."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Multi-sentence narrative structure with temporal progression, causal relationships (realization leading to emotional challenges), and complex character interactions spanning multiple plot points."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong character consistency requirements, emotional tone constraints (witty, unsettling, steadfast love), and narrative continuity across multiple relationship dynamics and emotional states."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple named characters with complex relationships (Maverick, Rooster, Cyclone, Iceman, Hondo, Penny), emotional dynamics (strained past, tension, trust), and narrative progression with multiple interacting entities."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, dense narrative description with multiple interconnected story arcs, character relationships, and temporal progression spanning past and present events."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative constraints requiring character consistency, emotional tone, specific relationship dynamics, and coherent story progression with a defined narrative arc and resolution."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple named characters (Dominic, Cipher, Han, Letty, etc.), complex relationships (betrayals, alliances, family bonds), abstract concepts (trust, loyalty), and dynamic interactions throughout the narrative."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, dense narrative with multiple plot elements, causal relationships (threat → response → confrontation → resolution), temporal progression, and layered scene descriptions across continents."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong franchise-specific stylistic constraints (Fast X universe), specific action elements (high-speed chases, street-racing skills), technological themes (cyber-terrorism, advanced tech), and narrative continuity requirements."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple named characters (Gru, Maxime, Lucy, Prescott, Valentina, Minions) with complex relationships, motivations, and evolving interactions across a multi-layered narrative."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Extensive narrative description with multiple plot threads, character arcs, temporal progression, and causal relationships forming a complete story structure."
+            },
+            "control_complexity": {
+                "score": 8,
+                "explanation": "Strong stylistic constraint (Despicable Me universe), character consistency requirements, specific narrative beats, emotional tone, and complex multi-character interactions."
+            },
+            "average_complexity": 8.333333333333334
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple named characters (Nezha, Aobing, Taiyi, Shenggongbao, Lijing, Ladyyin), groups (dragon clan, sea demons), locations (Chentang Pass, Yuxu Palace), objects (seven-colored lotus), and complex narrative relationships including revenge, rescue missions, and emotional farewells."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, dense narrative with multiple sequential events, causal relationships (catastrophe leads to restoration plan, siege leads to accident, accident leads to journey), and hierarchical story structure with background context and foreground action."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong mythological/fantasy genre constraints, specific cultural context (Chinese mythology), implied cinematic/epic style, character consistency requirements, and narrative continuity across multiple scenes and emotional tones."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple anthropomorphized entities (Emotions as characters), complex relationships and interactions, abstract psychological concepts, character development arc, and metaphorical representation of mental processes."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Narrative structure with temporal progression, causal relationships, character transformations, and layered psychological concepts requiring coherent scene continuity and emotional dynamics."
+            },
+            "control_complexity": {
+                "score": 8,
+                "explanation": "Strong stylistic constraints (anthropomorphized emotions, mental headquarters concept), character consistency requirements, emotional tone management, and narrative continuity across multiple scenes or temporal phases."
+            },
+            "average_complexity": 8.333333333333334
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple complex entities (Deadpool, Paradox, Emma, Wolverine) with deep attributes and relationships. Involves abstract concepts like temporal anomalies, altered history, and fractured memories with intricate interactions between characters."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, multi-sentence narrative with complex causal relationships (anomaly causing chaos, memories drawing characters in) and layered character introductions with backstories and motivations."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative and character consistency requirements (established Marvel characters with specific traits), implied stylistic constraints (superhero/comic book aesthetic), and temporal dynamics (time travel, altered history)."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple named characters with distinct roles, complex narrative relationships, abstract concepts (truth, destiny, balance), and political tensions between kingdoms."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, narrative-rich prompt with multiple plot threads, character arcs, temporal progression, and layered relationships between entities and settings."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative constraints requiring character consistency, specific story beats, emotional tones, and coherent progression of a complete narrative arc."
+            },
+            "average_complexity": 8.0
+        }
+    ],
+    "average_semantic_complexity": 9.0,
+    "average_structural_complexity": 8.0,
+    "average_control_complexity": 7.2,
+    "average_complexity": 8.066666666666666
+}

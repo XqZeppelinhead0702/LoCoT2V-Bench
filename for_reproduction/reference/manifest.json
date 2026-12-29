@@ -1,0 +1,874 @@
+{
+  "data/evaluation_results/causvid/eval_background_consistency.json": {
+    "sha256": "41c807607a11a63b49cb400a8e193395c25a8754eca3d00dd6384287a6446cee",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/causvid/eval_background_consistency.json"
+  },
+  "data/evaluation_results/causvid/eval_character_consistency.json": {
+    "sha256": "bcb14c5a5447341f99a7770c8351bed0587c0a4a9ec6a51f737513a181869176",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/causvid/eval_character_consistency.json"
+  },
+  "data/evaluation_results/causvid/eval_devil_scores.json": {
+    "sha256": "a2ec38775e702b930111d1ab4abe7e6194bd39c714d90d66c6a5429f610be08e",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/causvid/eval_devil_scores.json"
+  },
+  "data/evaluation_results/causvid/eval_dq_scores.json": {
+    "sha256": "15cf3bd1df68b60f57853a3065b3d4489a7a3330eda31c241b678c5196ab831e",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/causvid/eval_dq_scores.json"
+  },
+  "data/evaluation_results/causvid/eval_dynamic_degree.json": {
+    "sha256": "a690e75e21f2fd5fd8411809a37817399d0a7756307b118e6117e8c57eed13ca",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/causvid/eval_dynamic_degree.json"
+  },
+  "data/evaluation_results/causvid/eval_fine_grained_alignment.json": {
+    "sha256": "fd4db056a7f63cf436a4ef9280e69a04276d7357cb93155703366dd89f903488",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/causvid/eval_fine_grained_alignment.json"
+  },
+  "data/evaluation_results/causvid/eval_herd.json": {
+    "sha256": "11e7cf87701623ba6479fa8790bdd4207681a73c1b5588a2d6154f0376d54583",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/causvid/eval_herd.json"
+  },
+  "data/evaluation_results/causvid/eval_motion_smoothness.json": {
+    "sha256": "555de27d6d467e9d965a9aedff90e7b9a099bcf607626833579235f77b32d13c",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/causvid/eval_motion_smoothness.json"
+  },
+  "data/evaluation_results/causvid/eval_overall_alignment.json": {
+    "sha256": "fc4d16bd862a20ca85d0b328e34d027f50b0e9d807738767d0449dc823108f8a",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/causvid/eval_overall_alignment.json"
+  },
+  "data/evaluation_results/causvid/eval_perceptual_quality.json": {
+    "sha256": "b8bce72818451a1d4ccc52b81b2dacb2f9a22e3840d495f01995d87524c61124",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/causvid/eval_perceptual_quality.json"
+  },
+  "data/evaluation_results/causvid/eval_warping_error.json": {
+    "sha256": "4968ccfad16d1b03fe6594a905f9f35d71fc568bcc86b07f1f7f4e3864e1f1f6",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/causvid/eval_warping_error.json"
+  },
+  "data/evaluation_results/ditctrl/eval_background_consistency.json": {
+    "sha256": "adcaec9a344ba5008ec6f4615b6937c3cea7dd241a0d2fb0eaae320ba6f14e83",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/ditctrl/eval_background_consistency.json"
+  },
+  "data/evaluation_results/ditctrl/eval_character_consistency.json": {
+    "sha256": "2e77b68356347ca1530cb1317c41e8ed31e0e699dc134db5193efad2553f607d",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/ditctrl/eval_character_consistency.json"
+  },
+  "data/evaluation_results/ditctrl/eval_devil_scores.json": {
+    "sha256": "dd61f1568461f57d40bfe40b6f74e3d6ec40d070d20eb7012df368b02ba703c4",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/ditctrl/eval_devil_scores.json"
+  },
+  "data/evaluation_results/ditctrl/eval_dq_scores.json": {
+    "sha256": "4d977d81b19370cc6026540bf8990150747924f11dcdc279de7e0f40611d138c",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/ditctrl/eval_dq_scores.json"
+  },
+  "data/evaluation_results/ditctrl/eval_dynamic_degree.json": {
+    "sha256": "c6b3efeab2cdb977c546a6806858c13a269c0f628aa9c7e491bea1e4beada3d9",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/ditctrl/eval_dynamic_degree.json"
+  },
+  "data/evaluation_results/ditctrl/eval_fine_grained_alignment.json": {
+    "sha256": "7e37c4c0a28cecfc7482ed6fed7698c40b60a868c299b7879d4cbc8349136d0f",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/ditctrl/eval_fine_grained_alignment.json"
+  },
+  "data/evaluation_results/ditctrl/eval_herd.json": {
+    "sha256": "d28bce2a330656a221c516747fa32c928ee34b66885c3780d23ab00d5b4f84d6",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/ditctrl/eval_herd.json"
+  },
+  "data/evaluation_results/ditctrl/eval_motion_smoothness.json": {
+    "sha256": "adf07b3212789dce65f305885a7dd588bdbffc4deeb3f9b2f850e2054e9105f3",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/ditctrl/eval_motion_smoothness.json"
+  },
+  "data/evaluation_results/ditctrl/eval_overall_alignment.json": {
+    "sha256": "e66f560e8aeec882d550f79492b7c505fd7a23cc262da6c6c895775860d14339",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/ditctrl/eval_overall_alignment.json"
+  },
+  "data/evaluation_results/ditctrl/eval_perceptual_quality.json": {
+    "sha256": "ec1164a6b52c794d212e62fbc973143f9f7346990e6378ece233adb53be44877",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/ditctrl/eval_perceptual_quality.json"
+  },
+  "data/evaluation_results/ditctrl/eval_warping_error.json": {
+    "sha256": "64ea1fe63eb9ba4f6e2687cf6528c14a8fffb3ac8252673c5ef4635d7c3fc6b1",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/ditctrl/eval_warping_error.json"
+  },
+  "data/evaluation_results/fifo_diffusion/eval_background_consistency.json": {
+    "sha256": "b9a767b97cd23e8ba11d4a31d2927aabfae7a7ef1b335e7a3aa673b232877139",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/fifo_diffusion/eval_background_consistency.json"
+  },
+  "data/evaluation_results/fifo_diffusion/eval_character_consistency.json": {
+    "sha256": "7f374f7fcaddef038774d8826bd81dcc729e3b0a5fb5d3822670dbd5f1cb8121",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/fifo_diffusion/eval_character_consistency.json"
+  },
+  "data/evaluation_results/fifo_diffusion/eval_devil_scores.json": {
+    "sha256": "1f66c7ab3b4c954b8157d676c8f592257f42044050deeb7cb547799710c1fc00",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/fifo_diffusion/eval_devil_scores.json"
+  },
+  "data/evaluation_results/fifo_diffusion/eval_dq_scores.json": {
+    "sha256": "5dfd5563295cb1f3033fad72eed4c34c040ba65d37cafcc06e8f88dff3eb9735",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/fifo_diffusion/eval_dq_scores.json"
+  },
+  "data/evaluation_results/fifo_diffusion/eval_dynamic_degree.json": {
+    "sha256": "3acacf3d3f6022c2a2d3fe021e429709958a7f94b01cf8787220a6470a8ba069",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/fifo_diffusion/eval_dynamic_degree.json"
+  },
+  "data/evaluation_results/fifo_diffusion/eval_fine_grained_alignment.json": {
+    "sha256": "543006d212702031fb7a3b1ef055f5ac7ccc694c02d16c242d134120dde2019f",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/fifo_diffusion/eval_fine_grained_alignment.json"
+  },
+  "data/evaluation_results/fifo_diffusion/eval_herd.json": {
+    "sha256": "53afc79607a330857ec7b4e1a93f95bbeeaa8efe8ca409d199d4a7ac8c6724b7",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/fifo_diffusion/eval_herd.json"
+  },
+  "data/evaluation_results/fifo_diffusion/eval_motion_smoothness.json": {
+    "sha256": "19ef039f272c0e80d4fd22f84a8ae13066f51e2743bcf4f02e1b73944a079b7e",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/fifo_diffusion/eval_motion_smoothness.json"
+  },
+  "data/evaluation_results/fifo_diffusion/eval_overall_alignment.json": {
+    "sha256": "e4cc8bc966e079674bb465e55278a5a2cf7d1a90cabcbe7087b68a03fdc6511d",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/fifo_diffusion/eval_overall_alignment.json"
+  },
+  "data/evaluation_results/fifo_diffusion/eval_perceptual_quality.json": {
+    "sha256": "f968592d6aacce670d1b1c34e496c489496af5bc72f92b54eb64745f883fc214",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/fifo_diffusion/eval_perceptual_quality.json"
+  },
+  "data/evaluation_results/fifo_diffusion/eval_warping_error.json": {
+    "sha256": "7332e68961422e636f7f841395389eb45169e2190b187bc7d5e2858c2b59bd74",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/fifo_diffusion/eval_warping_error.json"
+  },
+  "data/evaluation_results/freelong/eval_background_consistency.json": {
+    "sha256": "2ef6acfa7491b0e77570192ae288a37ff97c9359fb5a3615c477d2410daa4f0f",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freelong/eval_background_consistency.json"
+  },
+  "data/evaluation_results/freelong/eval_character_consistency.json": {
+    "sha256": "c89c4994fdcd0ad67b257f6d14505f6efb79e9a243d09489a8e1be038efe7187",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freelong/eval_character_consistency.json"
+  },
+  "data/evaluation_results/freelong/eval_devil_scores.json": {
+    "sha256": "c3aa90fde80cd7062913d502bbc9c8c179dee6392e91cdc67c0fdc5bfe99cb50",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freelong/eval_devil_scores.json"
+  },
+  "data/evaluation_results/freelong/eval_dq_scores.json": {
+    "sha256": "7d8c6742e87d3d7c23f837efa394ed3daa96cc8a1243f011556676cbcd591d12",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freelong/eval_dq_scores.json"
+  },
+  "data/evaluation_results/freelong/eval_dynamic_degree.json": {
+    "sha256": "85eb9ee53d76922a47dc554cdc37e536ef93bb8ae45802d874345da597b402e0",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freelong/eval_dynamic_degree.json"
+  },
+  "data/evaluation_results/freelong/eval_fine_grained_alignment.json": {
+    "sha256": "92546140809760d386e3214b01260216684d145afa32a442c09ab9c9115a3813",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freelong/eval_fine_grained_alignment.json"
+  },
+  "data/evaluation_results/freelong/eval_herd.json": {
+    "sha256": "ff7f4ad97b6484a69200b6dd5cd7e74abf4bb5c77d6b583ff080c57f8213b004",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freelong/eval_herd.json"
+  },
+  "data/evaluation_results/freelong/eval_motion_smoothness.json": {
+    "sha256": "f031d0de4a6c41c26c314d3e95a1f5ec66274282a756e950b1afd47a828d5f9b",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freelong/eval_motion_smoothness.json"
+  },
+  "data/evaluation_results/freelong/eval_overall_alignment.json": {
+    "sha256": "c78c86f5676828e57b1dc670101596061f1978c16b5a95dd59cf00d8cda10660",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freelong/eval_overall_alignment.json"
+  },
+  "data/evaluation_results/freelong/eval_perceptual_quality.json": {
+    "sha256": "2077c6a082a6733a0731df3bf5e723b23da7c797c4767c4b53d48dcffa8ed47c",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freelong/eval_perceptual_quality.json"
+  },
+  "data/evaluation_results/freelong/eval_warping_error.json": {
+    "sha256": "1ffe5f4a59659e9258bd944d41ee1a0a7b569cedd5c1b11715700a5f0b258e62",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freelong/eval_warping_error.json"
+  },
+  "data/evaluation_results/freenoise/eval_background_consistency.json": {
+    "sha256": "5a331a363c989648d7e109a6fed896bad366491b93ee715d15bdfb8831c3e0aa",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freenoise/eval_background_consistency.json"
+  },
+  "data/evaluation_results/freenoise/eval_character_consistency.json": {
+    "sha256": "ec0ef5ce2638e2f026f0d2de33fbe4757c3239b417606c9c2980e7c64b6e33d9",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freenoise/eval_character_consistency.json"
+  },
+  "data/evaluation_results/freenoise/eval_devil_scores.json": {
+    "sha256": "513b2e54e44b07ced41c20e7074494ff32688bbdfdabebd31e8d40da2a8552ff",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freenoise/eval_devil_scores.json"
+  },
+  "data/evaluation_results/freenoise/eval_dq_scores.json": {
+    "sha256": "8ee41c19b8c3bd1911c7038338e76a9234b04791881328af9e66035bad68cbdb",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freenoise/eval_dq_scores.json"
+  },
+  "data/evaluation_results/freenoise/eval_dynamic_degree.json": {
+    "sha256": "e429e0f20d23aeb25425d9844caa14d6ec292bbbba96d06e936b145d33ae1b7c",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freenoise/eval_dynamic_degree.json"
+  },
+  "data/evaluation_results/freenoise/eval_fine_grained_alignment.json": {
+    "sha256": "f24a73d398019ba22d4a69971d7321fd78f3817f9fe7e5d2e71977a4b8b63c12",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freenoise/eval_fine_grained_alignment.json"
+  },
+  "data/evaluation_results/freenoise/eval_herd.json": {
+    "sha256": "f3190a56e1644e8f2a11069734fd51c3c2cb7b8d1b384d21a042b9e4a674535f",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freenoise/eval_herd.json"
+  },
+  "data/evaluation_results/freenoise/eval_motion_smoothness.json": {
+    "sha256": "4db7d280e083ccc4d469b544e535d50820902f8f0ec06059a2fef805a839e5eb",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freenoise/eval_motion_smoothness.json"
+  },
+  "data/evaluation_results/freenoise/eval_overall_alignment.json": {
+    "sha256": "d93966ba4240bbea42d3823757a4673f71a777f833b04d5c5755d8c72c12221a",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freenoise/eval_overall_alignment.json"
+  },
+  "data/evaluation_results/freenoise/eval_perceptual_quality.json": {
+    "sha256": "5e8eeba313e6c887e40c781d4ff71ae0d68c7e5156305cd72eff3deec7436c7c",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freenoise/eval_perceptual_quality.json"
+  },
+  "data/evaluation_results/freenoise/eval_warping_error.json": {
+    "sha256": "5e496b515354d05e84953effafefd9bfa4882bcf3cbd3185f7dd7664eb131b27",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/freenoise/eval_warping_error.json"
+  },
+  "data/evaluation_results/kling3_0/eval_background_consistency.json": {
+    "sha256": "b859d6f2036a2fefc7fde81957e9dd2f8a4395cd6c8f5e5ce4f39e89d18ad635",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/kling3_0/eval_background_consistency.json"
+  },
+  "data/evaluation_results/kling3_0/eval_character_consistency.json": {
+    "sha256": "4f0d6fd1cc228f471a39e93b71a7ab8d9755d7762daa60253f350db81c068c16",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/kling3_0/eval_character_consistency.json"
+  },
+  "data/evaluation_results/kling3_0/eval_devil_scores.json": {
+    "sha256": "d3c7821756821abcc89a4b540cf933c778727e0e409b5876ac53705d34dd99a3",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/kling3_0/eval_devil_scores.json"
+  },
+  "data/evaluation_results/kling3_0/eval_dq_scores.json": {
+    "sha256": "13faa0ec80775c55b4e390602429cc736b58d85bc1164a0ef21434da3d60dd87",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/kling3_0/eval_dq_scores.json"
+  },
+  "data/evaluation_results/kling3_0/eval_dynamic_degree.json": {
+    "sha256": "3f0bdf2ae59aa1c55b12ef1e3c8a9910e87437833191ef76890d0b4963d8d3ce",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/kling3_0/eval_dynamic_degree.json"
+  },
+  "data/evaluation_results/kling3_0/eval_fine_grained_alignment.json": {
+    "sha256": "2a9649ab2ab527d67933b9d37e586107ef20a5a6c37300c0b5026ada103c5685",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/kling3_0/eval_fine_grained_alignment.json"
+  },
+  "data/evaluation_results/kling3_0/eval_herd.json": {
+    "sha256": "7e666baf924d9ff0c3bbc602c2f4132455160a28a31749e43a404c2f18b9c09f",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/kling3_0/eval_herd.json"
+  },
+  "data/evaluation_results/kling3_0/eval_motion_smoothness.json": {
+    "sha256": "723217c54c105a468081cb8719ad8d93dfc3e471f4c5b09fa1469deff834e375",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/kling3_0/eval_motion_smoothness.json"
+  },
+  "data/evaluation_results/kling3_0/eval_overall_alignment.json": {
+    "sha256": "00daee946308633880cc36598f190820d2d8c1cae0f7fbe06d9529e8377728d8",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/kling3_0/eval_overall_alignment.json"
+  },
+  "data/evaluation_results/kling3_0/eval_perceptual_quality.json": {
+    "sha256": "fa7a42890fbc439e65551d6eaa59416fd8078d9b2f7e350852607138abcd8b14",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/kling3_0/eval_perceptual_quality.json"
+  },
+  "data/evaluation_results/kling3_0/eval_warping_error.json": {
+    "sha256": "7b0e879f440cbfc7f5c25ecb46ffc1d8f14c033023d8d3c3b180430323437d6d",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/kling3_0/eval_warping_error.json"
+  },
+  "data/evaluation_results/longcat_video/eval_background_consistency.json": {
+    "sha256": "07d736ff83eaf56e441819dc0611588d3b85e37b878d9e324fa7edc9a67e3dbc",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longcat_video/eval_background_consistency.json"
+  },
+  "data/evaluation_results/longcat_video/eval_character_consistency.json": {
+    "sha256": "479c3758b3faf073a780e3211e0c4da2ef5a9b8679bfde03976c06c76975c57b",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longcat_video/eval_character_consistency.json"
+  },
+  "data/evaluation_results/longcat_video/eval_devil_scores.json": {
+    "sha256": "d39fc35577e6cbdc3646a221fbff68246551a4c22f51b38f1f7013a482c68803",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longcat_video/eval_devil_scores.json"
+  },
+  "data/evaluation_results/longcat_video/eval_dq_scores.json": {
+    "sha256": "b6bea61a7c5c7f5326a5296af9b56815ee9ecc6a05f8a9cdf35c10a7b4474579",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longcat_video/eval_dq_scores.json"
+  },
+  "data/evaluation_results/longcat_video/eval_dynamic_degree.json": {
+    "sha256": "453b481e57d8d5f0e619b911454becca980128b1325bc9f359d05a2fb57efc6d",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longcat_video/eval_dynamic_degree.json"
+  },
+  "data/evaluation_results/longcat_video/eval_fine_grained_alignment.json": {
+    "sha256": "cc6bdfdf94baf0b22b8cd33d86a02281e08bf52e657a9ebdec3c13da1b10872d",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longcat_video/eval_fine_grained_alignment.json"
+  },
+  "data/evaluation_results/longcat_video/eval_herd.json": {
+    "sha256": "abff7ea334000e70dd92372f8f746da7df4bb7ea755a9c9ed9a49148dbd1dce0",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longcat_video/eval_herd.json"
+  },
+  "data/evaluation_results/longcat_video/eval_motion_smoothness.json": {
+    "sha256": "52db6077d97d732d411691057ee1e97056f5ff1779e41a173ff7b2205db0d1ec",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longcat_video/eval_motion_smoothness.json"
+  },
+  "data/evaluation_results/longcat_video/eval_overall_alignment.json": {
+    "sha256": "2269baa5ef2f3400d30fbf7051c0c22cf99630b522d411a8e8749922e38cabed",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longcat_video/eval_overall_alignment.json"
+  },
+  "data/evaluation_results/longcat_video/eval_perceptual_quality.json": {
+    "sha256": "0dacffeaff6614daed7b4ca8b31e0ba9578876198a78517208b764100416de8d",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longcat_video/eval_perceptual_quality.json"
+  },
+  "data/evaluation_results/longcat_video/eval_warping_error.json": {
+    "sha256": "eeba272fcf92efc9a55b03ad8ff91f9744b424e3308c05cd238c92521d6ac579",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longcat_video/eval_warping_error.json"
+  },
+  "data/evaluation_results/longlive/eval_background_consistency.json": {
+    "sha256": "4087b013726173e3230b7d101a4bbdfd043673bbaea593ee3106fcb288cd1711",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longlive/eval_background_consistency.json"
+  },
+  "data/evaluation_results/longlive/eval_character_consistency.json": {
+    "sha256": "859b181265f654a4ca5e8f5cad99622710f0b05f1368ec0799b25a16fc83259b",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longlive/eval_character_consistency.json"
+  },
+  "data/evaluation_results/longlive/eval_devil_scores.json": {
+    "sha256": "840b59f426c0c99d5c241974bff558e70a843190fa6bcefb03f8bde08b4b7ae6",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longlive/eval_devil_scores.json"
+  },
+  "data/evaluation_results/longlive/eval_dq_scores.json": {
+    "sha256": "58a547a8ddf371720ece19a984a2a7522e3aa2ed6d01e63152d6a8d547865906",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longlive/eval_dq_scores.json"
+  },
+  "data/evaluation_results/longlive/eval_dynamic_degree.json": {
+    "sha256": "4acf713c62b61011937f8ea2027b377e11ab18f6866e0451b25e74068213e4ba",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longlive/eval_dynamic_degree.json"
+  },
+  "data/evaluation_results/longlive/eval_fine_grained_alignment.json": {
+    "sha256": "0d7dceafb4dbe5ffca052a59f727d9e041fe8480453975e6a3822e4112994af3",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longlive/eval_fine_grained_alignment.json"
+  },
+  "data/evaluation_results/longlive/eval_herd.json": {
+    "sha256": "bcdb483b03f004d330160aeb1f1a1e370e57545836c3a76fc98880f4762b2287",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longlive/eval_herd.json"
+  },
+  "data/evaluation_results/longlive/eval_motion_smoothness.json": {
+    "sha256": "2a3da92637e6a8181a8ff3b99746cabbfd09710a391f210e97220a38a0a98d97",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longlive/eval_motion_smoothness.json"
+  },
+  "data/evaluation_results/longlive/eval_overall_alignment.json": {
+    "sha256": "952056369c5936a75b475a8d0e58e1d988a0b92a9b77cbc619c83c7c8a822cfa",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longlive/eval_overall_alignment.json"
+  },
+  "data/evaluation_results/longlive/eval_perceptual_quality.json": {
+    "sha256": "83401eecfb8b42579fce41b6d72d8796fdc2d885245621fcda3fc66bf6687c2f",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longlive/eval_perceptual_quality.json"
+  },
+  "data/evaluation_results/longlive/eval_warping_error.json": {
+    "sha256": "da0890947fb8956e3afe0fbdfc5623a0ae8b0dff64b82b1f986e4c7adc780c59",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longlive/eval_warping_error.json"
+  },
+  "data/evaluation_results/longsana/eval_background_consistency.json": {
+    "sha256": "988e7a9dc8611361cfd7178ec4d4bc8f8351555a344ecce469ecd73b2260fa51",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longsana/eval_background_consistency.json"
+  },
+  "data/evaluation_results/longsana/eval_character_consistency.json": {
+    "sha256": "9bbc5f763035e41a344dbfd4487da8fd6550b6546ac1f3f1b5982ad66d864d96",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longsana/eval_character_consistency.json"
+  },
+  "data/evaluation_results/longsana/eval_devil_scores.json": {
+    "sha256": "3c3a109f8868a9ddbf423a1d7d00145623c93a28ccf6bf306c6354b46239d15b",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longsana/eval_devil_scores.json"
+  },
+  "data/evaluation_results/longsana/eval_dq_scores.json": {
+    "sha256": "2b1b07ff571a82b6fffc29fe3f563bc201197399fc36e283460ed2f1f49a38b3",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longsana/eval_dq_scores.json"
+  },
+  "data/evaluation_results/longsana/eval_dynamic_degree.json": {
+    "sha256": "3bca0bfa3072ce4e1c47e56a7e7aa9239b2f4d6aa2b72325ec8dea809b20c5dd",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longsana/eval_dynamic_degree.json"
+  },
+  "data/evaluation_results/longsana/eval_fine_grained_alignment.json": {
+    "sha256": "bb67339915a0ae5dcc1ae97e5332b85e5a9cd851d67ba14d66537f0f650750a8",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longsana/eval_fine_grained_alignment.json"
+  },
+  "data/evaluation_results/longsana/eval_herd.json": {
+    "sha256": "a943a327a120df1e5ab20426ccec542cc9815db0810e36354fd5de78885acec2",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longsana/eval_herd.json"
+  },
+  "data/evaluation_results/longsana/eval_motion_smoothness.json": {
+    "sha256": "a1217d85a51196d1f2f65ea06fc9a2a955dfd55a452f3857cb0a99391980f57c",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longsana/eval_motion_smoothness.json"
+  },
+  "data/evaluation_results/longsana/eval_overall_alignment.json": {
+    "sha256": "dadf9e30499330099db31ef3dc5f7dd17228f1d82c6517806c76f1d83cbd4228",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longsana/eval_overall_alignment.json"
+  },
+  "data/evaluation_results/longsana/eval_perceptual_quality.json": {
+    "sha256": "ba3f9f060484f3abf0ce2fc1efab0e5150498a96b489f80df42584768fa9d159",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longsana/eval_perceptual_quality.json"
+  },
+  "data/evaluation_results/longsana/eval_warping_error.json": {
+    "sha256": "8a3c28557a24f84c8285ef3e6f70b5eea537e9ee96589b015e2cefc8b14a5950",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/longsana/eval_warping_error.json"
+  },
+  "data/evaluation_results/mevg/eval_background_consistency.json": {
+    "sha256": "99042d274461eb32424d31159a3fbe4e00b2b43bb8c0337c052006d72d6e1564",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/mevg/eval_background_consistency.json"
+  },
+  "data/evaluation_results/mevg/eval_character_consistency.json": {
+    "sha256": "3c7a0696107db8c3d56b7c1793d0446a0b90e3230450d261f4e6e0967c5d25ff",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/mevg/eval_character_consistency.json"
+  },
+  "data/evaluation_results/mevg/eval_devil_scores.json": {
+    "sha256": "486b1c0bcc9e5027a2fb0e1e16754b73ee2532a54796311d52863cc6d285d75c",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/mevg/eval_devil_scores.json"
+  },
+  "data/evaluation_results/mevg/eval_dq_scores.json": {
+    "sha256": "4119a5341c5ddfa4e575c2ee4dc54e7fd4549762ac577d9a2aa363453c21b589",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/mevg/eval_dq_scores.json"
+  },
+  "data/evaluation_results/mevg/eval_dynamic_degree.json": {
+    "sha256": "7ea360c14dace62aec6d37098d0aec79d7a779af26cd98282706d2647ffce60a",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/mevg/eval_dynamic_degree.json"
+  },
+  "data/evaluation_results/mevg/eval_fine_grained_alignment.json": {
+    "sha256": "ec81f65d6c96d00af3265de3d12be97a746531c83f03a0f13f7e6fb6f26d354f",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/mevg/eval_fine_grained_alignment.json"
+  },
+  "data/evaluation_results/mevg/eval_herd.json": {
+    "sha256": "8c7719c1e5746fa9b2e15dda047302c93ea729478343a2fa4e6aafb01bb2e22a",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/mevg/eval_herd.json"
+  },
+  "data/evaluation_results/mevg/eval_motion_smoothness.json": {
+    "sha256": "84d1ba25139b8beae6570d7bbbbc64c2edfa1a82ddc7ca76cb3f7ecb9c3b3be7",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/mevg/eval_motion_smoothness.json"
+  },
+  "data/evaluation_results/mevg/eval_overall_alignment.json": {
+    "sha256": "54f5d7698684d02c4735120b7f22a3738c9b206e062d694263c694af995fb11c",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/mevg/eval_overall_alignment.json"
+  },
+  "data/evaluation_results/mevg/eval_perceptual_quality.json": {
+    "sha256": "ef42a89bba6caf6098cc0fd9e4f8dba4e1f19223ff12baada13ea7ea6227d763",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/mevg/eval_perceptual_quality.json"
+  },
+  "data/evaluation_results/mevg/eval_warping_error.json": {
+    "sha256": "1f437678bd7b4e34b86b50d462c39cf4afececf6f8c1d8c0b1a54f2ca3a59f28",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/mevg/eval_warping_error.json"
+  },
+  "data/evaluation_results/sana_video/eval_background_consistency.json": {
+    "sha256": "949f23df8f8a1a3257ed5cd866d7a194e1681c0f88e449e977c0b6dc9c8b03c8",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sana_video/eval_background_consistency.json"
+  },
+  "data/evaluation_results/sana_video/eval_character_consistency.json": {
+    "sha256": "0089b7422f2bb0f2ba8a860d43b0a28bb2657d5c8098708d2a6c02b1d70ef191",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sana_video/eval_character_consistency.json"
+  },
+  "data/evaluation_results/sana_video/eval_devil_scores.json": {
+    "sha256": "1e6eda7a5868e9c9abc87caf2c6082717d601004e68a545cf024c6106b553b94",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sana_video/eval_devil_scores.json"
+  },
+  "data/evaluation_results/sana_video/eval_dq_scores.json": {
+    "sha256": "987ea4d4c807fb97cf6a400bcc3676fdd20326d3cec5f02431173b1976be0586",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sana_video/eval_dq_scores.json"
+  },
+  "data/evaluation_results/sana_video/eval_dynamic_degree.json": {
+    "sha256": "96a1365e149b9b31e53b5c684108e4e64a0ab24bb599d5af86e6338fe0ef3cf9",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sana_video/eval_dynamic_degree.json"
+  },
+  "data/evaluation_results/sana_video/eval_fine_grained_alignment.json": {
+    "sha256": "f4f461b01b54452403bc9bd24cedf14cff936641c041a42511f8d722aa39190e",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sana_video/eval_fine_grained_alignment.json"
+  },
+  "data/evaluation_results/sana_video/eval_herd.json": {
+    "sha256": "98928044a299c4f1aa4ef3f86e6a27faf83cd172f66833be228ae2a324bde756",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sana_video/eval_herd.json"
+  },
+  "data/evaluation_results/sana_video/eval_motion_smoothness.json": {
+    "sha256": "10bda14886a732bcd8f8661a74a5eeea884aca534f7c2058910a0e4a09d18992",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sana_video/eval_motion_smoothness.json"
+  },
+  "data/evaluation_results/sana_video/eval_overall_alignment.json": {
+    "sha256": "74b682eb1330d16f188356296056ff3b67846e71aa7c7a131c27f943274956dc",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sana_video/eval_overall_alignment.json"
+  },
+  "data/evaluation_results/sana_video/eval_perceptual_quality.json": {
+    "sha256": "5742c9112b0a5008c9e15dfb824ef5b98e99506946698149007595f0a8795e6c",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sana_video/eval_perceptual_quality.json"
+  },
+  "data/evaluation_results/sana_video/eval_warping_error.json": {
+    "sha256": "f0efd320fe8f976d82fde16528dbeb1fd3f55465492582a28dcb866b1792e2d4",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sana_video/eval_warping_error.json"
+  },
+  "data/evaluation_results/seedance1_5_pro/eval_background_consistency.json": {
+    "sha256": "7c215ac1859addcfc55589190c568e8c09acae5158a16b02926739b9449fbb92",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/seedance1_5_pro/eval_background_consistency.json"
+  },
+  "data/evaluation_results/seedance1_5_pro/eval_character_consistency.json": {
+    "sha256": "2161eb395503285f051ea5dfe7076227a6555e5e123e5824823f433c4bb17848",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/seedance1_5_pro/eval_character_consistency.json"
+  },
+  "data/evaluation_results/seedance1_5_pro/eval_devil_scores.json": {
+    "sha256": "6c64d39bebae8ddff27b9f5e98b359010f8160d6cb8a6e9394eb862b0f206b64",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/seedance1_5_pro/eval_devil_scores.json"
+  },
+  "data/evaluation_results/seedance1_5_pro/eval_dq_scores.json": {
+    "sha256": "490acdb2b11bc1563a05641873a8ca34d3dc0c076cfe69e4679aff5323b50934",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/seedance1_5_pro/eval_dq_scores.json"
+  },
+  "data/evaluation_results/seedance1_5_pro/eval_dynamic_degree.json": {
+    "sha256": "0eaac5e87d77e605dd201a93c85270ef91eaae7bce43fe627258b2f3c6fa72d6",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/seedance1_5_pro/eval_dynamic_degree.json"
+  },
+  "data/evaluation_results/seedance1_5_pro/eval_fine_grained_alignment.json": {
+    "sha256": "3da435e90d87c6793c3ae97a1691219c1696a1dffd36a9349773602962aed0dd",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/seedance1_5_pro/eval_fine_grained_alignment.json"
+  },
+  "data/evaluation_results/seedance1_5_pro/eval_herd.json": {
+    "sha256": "3355548abb9b4de688ec313400a06e1cbad6eb1488602c051970b2b84562d5b5",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/seedance1_5_pro/eval_herd.json"
+  },
+  "data/evaluation_results/seedance1_5_pro/eval_motion_smoothness.json": {
+    "sha256": "a34f4ba6009e4aff13b6951d0a741ebf9cb1f12ad8eee2c0fb84684cf7787d9b",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/seedance1_5_pro/eval_motion_smoothness.json"
+  },
+  "data/evaluation_results/seedance1_5_pro/eval_overall_alignment.json": {
+    "sha256": "24035e8d4e041a719d5eb834bb54a4aa3f830dd23eff64ca201bbdaf14955972",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/seedance1_5_pro/eval_overall_alignment.json"
+  },
+  "data/evaluation_results/seedance1_5_pro/eval_perceptual_quality.json": {
+    "sha256": "7ac812331760aecc7a3111c60d280ce350501d6c3715bfc7eb510619ce45d6a3",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/seedance1_5_pro/eval_perceptual_quality.json"
+  },
+  "data/evaluation_results/seedance1_5_pro/eval_warping_error.json": {
+    "sha256": "b8074a74ca2248ce9ba174459fc19ac1857f9ba9605a89addf6c392f435aa2f4",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/seedance1_5_pro/eval_warping_error.json"
+  },
+  "data/evaluation_results/skyreels_v2/eval_background_consistency.json": {
+    "sha256": "48197a7ad981a6abc8ad402036d979563fd4d2dbee9434baca0151504822f514",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/skyreels_v2/eval_background_consistency.json"
+  },
+  "data/evaluation_results/skyreels_v2/eval_character_consistency.json": {
+    "sha256": "0e48174e0eefc410a0c3aa17383a0941e3b0c7682473aa69b80876eab1de2751",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/skyreels_v2/eval_character_consistency.json"
+  },
+  "data/evaluation_results/skyreels_v2/eval_devil_scores.json": {
+    "sha256": "8eedb1bb46315d840cc699b3e3e2c3b42b4f529ad909161ad77eb515d1256acd",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/skyreels_v2/eval_devil_scores.json"
+  },
+  "data/evaluation_results/skyreels_v2/eval_dq_scores.json": {
+    "sha256": "a8e481daff63a89659fcc22bdff8906ecac01578628d12c4b3d7d1e1f760b77d",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/skyreels_v2/eval_dq_scores.json"
+  },
+  "data/evaluation_results/skyreels_v2/eval_dynamic_degree.json": {
+    "sha256": "e7a698237f0d4354cf67a0d24834550c701461a4e626af5fe1f68e800a9420eb",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/skyreels_v2/eval_dynamic_degree.json"
+  },
+  "data/evaluation_results/skyreels_v2/eval_fine_grained_alignment.json": {
+    "sha256": "d3b89aa8f932c775b4842cf14f52ee6807b8b1f79f96029691bdd52eef3ac62e",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/skyreels_v2/eval_fine_grained_alignment.json"
+  },
+  "data/evaluation_results/skyreels_v2/eval_herd.json": {
+    "sha256": "0367eff8fce5f874baf2c84d89a2ff13deca58522282d30ea53052e387ac39e5",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/skyreels_v2/eval_herd.json"
+  },
+  "data/evaluation_results/skyreels_v2/eval_motion_smoothness.json": {
+    "sha256": "65416574bf0b6b0293b9a72075eee625162f95406e24a20726423e93f185cb0b",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/skyreels_v2/eval_motion_smoothness.json"
+  },
+  "data/evaluation_results/skyreels_v2/eval_overall_alignment.json": {
+    "sha256": "d0cd7e6e0cda12ae3d4f4b1b5d02de52829bac06d1ecd86929fe5882198a5009",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/skyreels_v2/eval_overall_alignment.json"
+  },
+  "data/evaluation_results/skyreels_v2/eval_perceptual_quality.json": {
+    "sha256": "f5364a8fd5d9a85147a5e2ba5f6ef9c1c5141297bec87471fd01ca4823b08159",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/skyreels_v2/eval_perceptual_quality.json"
+  },
+  "data/evaluation_results/skyreels_v2/eval_warping_error.json": {
+    "sha256": "fce8358d83f6b97a1087e186f2884745a1ce36b7511ff89c9405c0628d41016c",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/skyreels_v2/eval_warping_error.json"
+  },
+  "data/evaluation_results/sora2/eval_background_consistency.json": {
+    "sha256": "3c50aa098f3f98f0f683e76f2dc2b2d95beb334d220fa080d696ed7ed343cee7",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sora2/eval_background_consistency.json"
+  },
+  "data/evaluation_results/sora2/eval_character_consistency.json": {
+    "sha256": "a7f4e0e74b5473889e663d18c199070ffcf2eaeec4c40b2cc88e54ee5e52740a",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sora2/eval_character_consistency.json"
+  },
+  "data/evaluation_results/sora2/eval_devil_scores.json": {
+    "sha256": "534be80a6968fd3b6b35ab1bc9956a427adf9eb8083f7ed50270287c771b1318",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sora2/eval_devil_scores.json"
+  },
+  "data/evaluation_results/sora2/eval_dq_scores.json": {
+    "sha256": "40efeac308af11a88af6db0868fe6cc35b4ddc68d0579d50d8d4ca8c8d0982ec",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sora2/eval_dq_scores.json"
+  },
+  "data/evaluation_results/sora2/eval_dynamic_degree.json": {
+    "sha256": "5f92ce7118867c980f8a374246e3546b063e8e5040d3bf94622ae88687217265",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sora2/eval_dynamic_degree.json"
+  },
+  "data/evaluation_results/sora2/eval_fine_grained_alignment.json": {
+    "sha256": "cb8d3bc6317fa23ee4d142b3ab962cb93a4c65cb941a359e00b316669a5218ff",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sora2/eval_fine_grained_alignment.json"
+  },
+  "data/evaluation_results/sora2/eval_herd.json": {
+    "sha256": "a7de60fe3dd49e7f0977d06a0c51c3a0429c6deb4b892993bc0fd3a209d9cb78",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sora2/eval_herd.json"
+  },
+  "data/evaluation_results/sora2/eval_motion_smoothness.json": {
+    "sha256": "12a14fdf2bf7a3dfa4e3cada9a150565fa5d130170d5f323aa0944e838bd5c90",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sora2/eval_motion_smoothness.json"
+  },
+  "data/evaluation_results/sora2/eval_overall_alignment.json": {
+    "sha256": "77a27c7f6c7d120ede54c269eba5db46543dd1abee3004d7ca0b602ed364edc3",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sora2/eval_overall_alignment.json"
+  },
+  "data/evaluation_results/sora2/eval_perceptual_quality.json": {
+    "sha256": "224d7db67b86817f3188bb5afb46ef89ea183943514878feb441a842d350dc92",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sora2/eval_perceptual_quality.json"
+  },
+  "data/evaluation_results/sora2/eval_warping_error.json": {
+    "sha256": "db9ea1a03c543cae321ef0fdc0b296fa10c0e4533eee6b218cdb0e5436fbb990",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/sora2/eval_warping_error.json"
+  },
+  "data/evaluation_results/storyadapter/eval_background_consistency.json": {
+    "sha256": "a33b6bad506d497183c5a54975bc8605111a88109e8e421b493c52f0f3822951",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/storyadapter/eval_background_consistency.json"
+  },
+  "data/evaluation_results/storyadapter/eval_character_consistency.json": {
+    "sha256": "b212a9161310fef4dc473dd08732de78b7d04c4568ebe01aaee58931549d17c6",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/storyadapter/eval_character_consistency.json"
+  },
+  "data/evaluation_results/storyadapter/eval_devil_scores.json": {
+    "sha256": "b20ebbf4a78b3951d28285cb193cbe67e1b47be5165ddd1f8d9eb06cd96807e6",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/storyadapter/eval_devil_scores.json"
+  },
+  "data/evaluation_results/storyadapter/eval_dq_scores.json": {
+    "sha256": "edc404109bfacc2eb225cca3c9d4707be854ffe909a5d95b09ed8fec9b8d1df3",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/storyadapter/eval_dq_scores.json"
+  },
+  "data/evaluation_results/storyadapter/eval_dynamic_degree.json": {
+    "sha256": "a78fab31c69c583e89c36d25e50711352ae00febe09b5ecb151f0dc6761dc9b6",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/storyadapter/eval_dynamic_degree.json"
+  },
+  "data/evaluation_results/storyadapter/eval_fine_grained_alignment.json": {
+    "sha256": "ff58eced9bd974c892d74fb29d614e2311e0a1ef109bf0c45bea4b344cfeaf80",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/storyadapter/eval_fine_grained_alignment.json"
+  },
+  "data/evaluation_results/storyadapter/eval_herd.json": {
+    "sha256": "7e245b57be7573062b0ae39f369f429c1d5265a1129be117a0c8d2e38ea57f7c",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/storyadapter/eval_herd.json"
+  },
+  "data/evaluation_results/storyadapter/eval_motion_smoothness.json": {
+    "sha256": "ef3e2f98fc29c16b96c7a0bc66084a499cd6bc953bebd5a929047a89234665b7",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/storyadapter/eval_motion_smoothness.json"
+  },
+  "data/evaluation_results/storyadapter/eval_overall_alignment.json": {
+    "sha256": "edad260deda9af3a5477fdeee0e55dd84601c53c852c97ac5aa362f81b913bb1",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/storyadapter/eval_overall_alignment.json"
+  },
+  "data/evaluation_results/storyadapter/eval_perceptual_quality.json": {
+    "sha256": "584e20046c797bbbeba92004e5c79af0f401251cd06b14e704fc884306f27779",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/storyadapter/eval_perceptual_quality.json"
+  },
+  "data/evaluation_results/storyadapter/eval_warping_error.json": {
+    "sha256": "77bf9edb1ba82eea0b5639579271b90a086b477f41ec4a549c36b0f72fef4616",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/storyadapter/eval_warping_error.json"
+  },
+  "data/evaluation_results/vgot/eval_background_consistency.json": {
+    "sha256": "a09e4752edc323e2b352d2113632da58a3d70e62264618d8567fdcd58a536245",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vgot/eval_background_consistency.json"
+  },
+  "data/evaluation_results/vgot/eval_character_consistency.json": {
+    "sha256": "3b4ac9deb549402e508558af026965997a1eb5bf5095807efb5cc491d07bdf1d",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vgot/eval_character_consistency.json"
+  },
+  "data/evaluation_results/vgot/eval_devil_scores.json": {
+    "sha256": "0424212825b2ad337af681f4f419eb7d55488b391db08b99fdcbc07fa230b5e8",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vgot/eval_devil_scores.json"
+  },
+  "data/evaluation_results/vgot/eval_dq_scores.json": {
+    "sha256": "f90df7a7bd636dadee4f4bfbe6ee2fb6493d8a149412ab8bfdaf724989c413c8",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vgot/eval_dq_scores.json"
+  },
+  "data/evaluation_results/vgot/eval_dynamic_degree.json": {
+    "sha256": "7cf477113be88fd0227f6dd00acad1fc458edfb7deef14ea483421b6720095fe",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vgot/eval_dynamic_degree.json"
+  },
+  "data/evaluation_results/vgot/eval_fine_grained_alignment.json": {
+    "sha256": "062105a22ae0dbd8900b09a7e21ab3b3f638c5b67217a9e0fa723d3e2663860b",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vgot/eval_fine_grained_alignment.json"
+  },
+  "data/evaluation_results/vgot/eval_herd.json": {
+    "sha256": "5a1e075d8507fb90e9cbba54cb5d13c7c41d35de23bd68874b128d57e9854833",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vgot/eval_herd.json"
+  },
+  "data/evaluation_results/vgot/eval_motion_smoothness.json": {
+    "sha256": "d2912c0c2223fbe65b17cd894161794f657cdd2722522a80ad3a968e41cdf852",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vgot/eval_motion_smoothness.json"
+  },
+  "data/evaluation_results/vgot/eval_overall_alignment.json": {
+    "sha256": "9b556c81dca8cb7d28867c24da4ad739926b595f78431038eece530c630963fb",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vgot/eval_overall_alignment.json"
+  },
+  "data/evaluation_results/vgot/eval_perceptual_quality.json": {
+    "sha256": "0e4554728275795f79dbac244213400e1174ae79fe781438fe644eb0d142e25b",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vgot/eval_perceptual_quality.json"
+  },
+  "data/evaluation_results/vgot/eval_warping_error.json": {
+    "sha256": "fdeef0fe42d39f42e1ff48cd902992cb41bb145dc9fc3ab82904aab3204f3760",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vgot/eval_warping_error.json"
+  },
+  "data/evaluation_results/vlogger/eval_background_consistency.json": {
+    "sha256": "f44a54ff335c596f16db8c5477085e2a42dd5743526f06a47defbba814c4dca3",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vlogger/eval_background_consistency.json"
+  },
+  "data/evaluation_results/vlogger/eval_character_consistency.json": {
+    "sha256": "f4304f442abaa17791b74e114df5e70aa1fa12444e88eed2e076fe94ffc370b3",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vlogger/eval_character_consistency.json"
+  },
+  "data/evaluation_results/vlogger/eval_devil_scores.json": {
+    "sha256": "ffa08509d1eead849fc82b17fabd825d09f3aca8e43fcb6ececc0296019433a2",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vlogger/eval_devil_scores.json"
+  },
+  "data/evaluation_results/vlogger/eval_dq_scores.json": {
+    "sha256": "ba511e291d12ff93d82b21c773352d051c54c9a43591e6453faeb46c99d6ee0f",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vlogger/eval_dq_scores.json"
+  },
+  "data/evaluation_results/vlogger/eval_dynamic_degree.json": {
+    "sha256": "bc76818501cae197699a80ca74da13f8f4f75d3e5a431bf62fcab33538923896",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vlogger/eval_dynamic_degree.json"
+  },
+  "data/evaluation_results/vlogger/eval_fine_grained_alignment.json": {
+    "sha256": "f7591d2769adfe6cd24aa37d4fcd53cc17b7014a83411b39a910a2bc841f98c0",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vlogger/eval_fine_grained_alignment.json"
+  },
+  "data/evaluation_results/vlogger/eval_herd.json": {
+    "sha256": "14646e6f8a083a57b9f33130e314c8c6fb603da923b2a0f650c00ad071af8c69",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vlogger/eval_herd.json"
+  },
+  "data/evaluation_results/vlogger/eval_motion_smoothness.json": {
+    "sha256": "6ce9e9e8fcf689f59a13e2335d3d2c2cb98f96aac0985dd324656e10fd194f5b",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vlogger/eval_motion_smoothness.json"
+  },
+  "data/evaluation_results/vlogger/eval_overall_alignment.json": {
+    "sha256": "0e692255c055143879668fac89b0c9c0846df66fc0d57663bb5758f6488a2129",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vlogger/eval_overall_alignment.json"
+  },
+  "data/evaluation_results/vlogger/eval_perceptual_quality.json": {
+    "sha256": "667d1b453f9281cf282f6680b40e94aba6860edf479b4a07e3f8f4f2707c0340",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vlogger/eval_perceptual_quality.json"
+  },
+  "data/evaluation_results/vlogger/eval_warping_error.json": {
+    "sha256": "7cb45be7604465848c1ebf931529e56792d5e5fac1a89608526545c92a7eae8b",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/results_organized/vlogger/eval_warping_error.json"
+  },
+  "data/human_alignment/auto.json": {
+    "sha256": "7fb1fee0b303b063d49ddc61c7dd0d4f7a370a897b1425a4773a192021c71dab",
+    "source": "original_submission_ICML_2026/part1/locot2v_eval/experiments/human_annotations/eval_scores_herd_w_video.json"
+  },
+  "data/human_alignment/direct.json": {
+    "sha256": "b3be1b79b31cb05f5566c01a73a39a0f665a49cb554e3408a32a5419cfa27e33",
+    "source": "original_submission_ICML_2026/part1/locot2v_eval/experiments/human_annotations/eval_scores_herd_ds.json"
+  },
+  "data/human_alignment/figure_04/direct.json": {
+    "sha256": "abab4a111bf2345e8657b9a93ecbb03928666cfbead35e3babecb42fc2b05202",
+    "source": "original_submission_ICML_2026/part2/results/{model}/eval_herd_ds.json"
+  },
+  "data/human_alignment/figure_04/mos.json": {
+    "sha256": "716193bcbf1752ccc18134baf5e3f7e3d9010cde63e803c2d917475956fa42b4",
+    "source": "original_submission_ICML_2026/part1/locot2v_eval/experiments/human_annotations/results/annotations_{1,2,3}.json"
+  },
+  "data/human_alignment/figure_04/qa.json": {
+    "sha256": "ace57313944cdeb3072047d2304141cf698940a76b545d92a8c896956500ae75",
+    "source": "original_submission_ICML_2026/part2/results/{model}/eval_herd_prev.json"
+  },
+  "data/human_alignment/mos.json": {
+    "sha256": "786d7716b6dd85e769ac15f341ec25473744627b09bdaec1b259de683d9aa057",
+    "source": "original_submission_ICML_2026/part1/locot2v_eval/experiments/human_annotations/human_scores.json"
+  },
+  "data/human_alignment/qa.json": {
+    "sha256": "60d2df393003ef062433ad6a29b8551c124b4beadb85d604c69f59f78e75cf74",
+    "source": "original_submission_ICML_2026/part1/locot2v_eval/experiments/human_annotations/eval_scores_herd_qa.json"
+  },
+  "data/human_alignment/removal.json": {
+    "sha256": "6a734ed4b12374793907c092891ecf8433380e9d1d25ff4ca72c79e933cba0ed",
+    "source": "original_submission_ICML_2026/part1/locot2v_eval/experiments/human_annotations/eval_scores_orig_bc.json"
+  },
+  "data/prompt_complexity/animaker_scores.json": {
+    "sha256": "77d4482e122d366c674666c6daa31bb2d62a645ca8c905c2e916526dd5f092dd",
+    "source": "original_submission_ICML_2026/part1/locot2v_eval/experiments/related_benchmark_complexity_scores/animaker_scores.json"
+  },
+  "data/prompt_complexity/evalcrafter_scores.json": {
+    "sha256": "3ecd07591284fe16094aff90a118d2632fea084699efac5f087132e685f408d3",
+    "source": "original_submission_ICML_2026/part1/locot2v_eval/experiments/related_benchmark_complexity_scores/evalcrafter_scores.json"
+  },
+  "data/prompt_complexity/filmaster_complex_scores.json": {
+    "sha256": "dea58f7f64bf08d4112fc018549237156bacfcbbdd02b18aa053e1e17f8cfafa",
+    "source": "original_submission_ICML_2026/part1/locot2v_eval/experiments/related_benchmark_complexity_scores/filmaster_complex_scores.json"
+  },
+  "data/prompt_complexity/locot2v_bench_scores.json": {
+    "sha256": "e848968669408571d2d9556c90f3f27a33585bcc6406d63fa9df37d8995d37cf",
+    "source": "original_submission_ICML_2026/part1/locot2v_eval/experiments/data_statistic/complexity_comparison/locot2v_bench_scores.json"
+  },
+  "data/prompt_complexity/prompts/animaker.txt": {
+    "sha256": "4f369250c359debe2e7ab5d1cdb8cd2f3e6d2e853f60710a9f0366185d1d1ffa",
+    "source": "camera_ready_ICML_2026/temporal_complexity/animaker.txt"
+  },
+  "data/prompt_complexity/prompts/evalcrafter.txt": {
+    "sha256": "c652eceaf1fe040c2827e58d867242056828d71644280c4695a46f633a249ec0",
+    "source": "camera_ready_ICML_2026/temporal_complexity/evalcrafter.txt"
+  },
+  "data/prompt_complexity/prompts/filmaster.txt": {
+    "sha256": "cf55960279a838cc713bd75a4f0a562fc61ff9cb4a649bd10a15974bbc25c644",
+    "source": "camera_ready_ICML_2026/temporal_complexity/filmaster.txt"
+  },
+  "data/prompt_complexity/prompts/storyeval.txt": {
+    "sha256": "1c75ab1c0237dc52735306d24c208b7d3ca5391917b73978eae02402115b7b6c",
+    "source": "camera_ready_ICML_2026/temporal_complexity/storyeval.txt"
+  },
+  "data/prompt_complexity/prompts/vbench2.txt": {
+    "sha256": "1a980f7267f66adbfce5faa1497a1600c6d08d336c045300289eb6c8ffbca448",
+    "source": "camera_ready_ICML_2026/temporal_complexity/vbench2.txt"
+  },
+  "data/prompt_complexity/prompts/vbench_long.txt": {
+    "sha256": "f9b50654f81ab732b9235d5bb91f0c3a4d152fac19249ce3a3a9185b2d80d8c3",
+    "source": "camera_ready_ICML_2026/temporal_complexity/vbench_long.txt"
+  },
+  "data/prompt_complexity/prompts/vmbench.txt": {
+    "sha256": "a2f1596c16631f3284c9870b0060a244997ececa5035df6b77c31789038cde74",
+    "source": "camera_ready_ICML_2026/temporal_complexity/vmbench.txt"
+  },
+  "data/prompt_complexity/vbench_complex_landscape_scores.json": {
+    "sha256": "3b1b27b720714f51991c405b776a25a29aee5d147c088de692a29e95419dc7ec",
+    "source": "original_submission_ICML_2026/part1/locot2v_eval/experiments/related_benchmark_complexity_scores/vbench_complex_landscape_scores.json"
+  },
+  "data/prompt_complexity/vbench_complex_plot_scores.json": {
+    "sha256": "adc12073cea14c12b45fa982d1813b8a4ddd96197c62b17b0a8d87c810b76d5f",
+    "source": "original_submission_ICML_2026/part1/locot2v_eval/experiments/related_benchmark_complexity_scores/vbench_complex_plot_scores.json"
+  },
+  "data/prompt_complexity/vbench_scores.json": {
+    "sha256": "b158e0322428ff2b68967670c5d0af4d83f6f2f90622a450b1e6c2d185d5f9f5",
+    "source": "original_submission_ICML_2026/part1/locot2v_eval/experiments/related_benchmark_complexity_scores/vbench_scores.json"
+  },
+  "data/prompt_complexity/vmbench_scores.json": {
+    "sha256": "9bfc4ea7795db1e39b2bac726b4af5c2ccf4e4b21fa527e1c938ac37b936ab7f",
+    "source": "original_submission_ICML_2026/part1/locot2v_eval/experiments/related_benchmark_complexity_scores/vmbench_scores.json"
+  },
+  "data/temporal_complexity/locot2v_bench_temporal_complexity.json": {
+    "sha256": "f83cac6dc8c2cebb466a4e7dff46c0ee5e1932297e29c5a7b302821744a12daa",
+    "source": "camera_ready_ICML_2026/temporal_complexity/results/locot2v_bench_temporal_complexity.json"
+  },
+  "data/temporal_complexity/storyeval_temporal_complexity.json": {
+    "sha256": "e083ea1c5cc76081caa99196611f9b47df8fed8465f24ba1c4932f03777be963",
+    "source": "camera_ready_ICML_2026/temporal_complexity/results/storyeval_temporal_complexity.json"
+  },
+  "data/vbench_results/eval_aesthetic_quality.json": {
+    "sha256": "a9ab934abbea77d461e772eac2c15a132b81ff57d38513443928fa19ae5e62f1",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/vbench_eval/eval_aesthetic_quality.json"
+  },
+  "data/vbench_results/eval_background_consistency.json": {
+    "sha256": "c15fcd72990554b35162250857418e8b6876243c7dac8766c50519879cf7fb44",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/vbench_eval/eval_background_consistency.json"
+  },
+  "data/vbench_results/eval_imaging_quality.json": {
+    "sha256": "e0108b7f30fca0609f7fa6e093587b3a2573b7cc2bc574a370418f5f2eb2812f",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/vbench_eval/eval_imaging_quality.json"
+  },
+  "data/vbench_results/eval_overall_consistency.json": {
+    "sha256": "cc09a38034e65369b32886d64cec35d479f10c0b718abe642d97533366923537",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/vbench_eval/eval_overall_consistency.json"
+  },
+  "data/vbench_results/eval_perceptual_quality.json": {
+    "sha256": "0671532b2f435977ec4c35d6c6166b3b4c2156e46d03340277d0011d4648a013",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/vbench_eval/eval_perceptual_quality.json"
+  },
+  "data/vbench_results/eval_subject_consistency.json": {
+    "sha256": "1ab7217b256f5b5fdc4a79f9f68e899c41ed0bfef5ee3ceb0363f359d8d76674",
+    "source": "rebuttal_ICML_2026/locot2v_bench/results/vbench_eval/eval_subject_consistency.json"
+  }
+}

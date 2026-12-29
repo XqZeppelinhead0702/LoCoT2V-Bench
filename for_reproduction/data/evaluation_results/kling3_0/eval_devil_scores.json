@@ -1,0 +1,1874 @@
+{
+    "overall_segment_score": 0.6777,
+    "overall_video_score": 0.4725,
+    "overall_segment_dino_score": 0.8313,
+    "overall_segment_viclip_score": 0.5241,
+    "overall_video_info_variance_score": 0.5497,
+    "overall_video_temporal_entropy_score": 0.3953,
+    "sample_scores": {
+        "soap_opera_16": {
+            "segment_score": 0.6844411610691254,
+            "video_score": 0.4293903540422812,
+            "segment_dino_score": 0.8686005607891342,
+            "segment_viclip_score": 0.5002817613491166,
+            "video_info_variance_score": 0.49969577398678305,
+            "video_temporal_entropy_score": 0.3590849340977793
+        },
+        "film_6": {
+            "segment_score": 0.4283124318151015,
+            "video_score": 0.18473606650489663,
+            "segment_dino_score": 0.5872633852742334,
+            "segment_viclip_score": 0.26936147835596963,
+            "video_info_variance_score": 0.27259199214913526,
+            "video_temporal_entropy_score": 0.09688014086065799
+        },
+        "technology_15": {
+            "segment_score": 0.4350343571741939,
+            "video_score": 0.22023703912022663,
+            "segment_dino_score": 0.6464371298011661,
+            "segment_viclip_score": 0.22363158454722173,
+            "video_info_variance_score": 0.2948505632912415,
+            "video_temporal_entropy_score": 0.14562351494921177
+        },
+        "natural_phenomena_10": {
+            "segment_score": 0.6660177980042743,
+            "video_score": 0.4663401087589025,
+            "segment_dino_score": 0.8142454383917265,
+            "segment_viclip_score": 0.517790157616822,
+            "video_info_variance_score": 0.544709592062261,
+            "video_temporal_entropy_score": 0.38797062545554406
+        },
+        "marine_5": {
+            "segment_score": 0.6496478058108524,
+            "video_score": 0.4398725760332143,
+            "segment_dino_score": 0.787374312738859,
+            "segment_viclip_score": 0.5119212988828458,
+            "video_info_variance_score": 0.5424338066652945,
+            "video_temporal_entropy_score": 0.33731134540113406
+        },
+        "sports_11": {
+            "segment_score": 0.6434068776878155,
+            "video_score": 0.4181315117361511,
+            "segment_dino_score": 0.8295252787092678,
+            "segment_viclip_score": 0.4572884766663632,
+            "video_info_variance_score": 0.47130606528777264,
+            "video_temporal_entropy_score": 0.36495695818452956
+        },
+        "sci_fi_8": {
+            "segment_score": 0.6660381406787212,
+            "video_score": 0.43810456649569307,
+            "segment_dino_score": 0.8836202899532276,
+            "segment_viclip_score": 0.4484559914042148,
+            "video_info_variance_score": 0.5033635434464524,
+            "video_temporal_entropy_score": 0.37284558954493374
+        },
+        "sci_fi_11": {
+            "segment_score": 0.7397575225472712,
+            "video_score": 0.525159505617348,
+            "segment_dino_score": 0.8583429245987326,
+            "segment_viclip_score": 0.6211721204958099,
+            "video_info_variance_score": 0.6171608262737178,
+            "video_temporal_entropy_score": 0.43315818496097824
+        },
+        "sci_fi_12": {
+            "segment_score": 0.7632476214033208,
+            "video_score": 0.5529679105147179,
+            "segment_dino_score": 0.8887195777935223,
+            "segment_viclip_score": 0.6377756650131192,
+            "video_info_variance_score": 0.5905510719220323,
+            "video_temporal_entropy_score": 0.5153847491074036
+        },
+        "wildlife_8": {
+            "segment_score": 0.3808178531428753,
+            "video_score": 0.23896280516901566,
+            "segment_dino_score": 0.5618680247384571,
+            "segment_viclip_score": 0.19976768154729346,
+            "video_info_variance_score": 0.26840752574882715,
+            "video_temporal_entropy_score": 0.20951808458920418
+        },
+        "pets_7": {
+            "segment_score": 0.8230367815971888,
+            "video_score": 0.5808934558364103,
+            "segment_dino_score": 0.9346008773848015,
+            "segment_viclip_score": 0.7114726858095762,
+            "video_info_variance_score": 0.7752562465381512,
+            "video_temporal_entropy_score": 0.38653066513466927
+        },
+        "wildlife_13": {
+            "segment_score": 0.6611359736885033,
+            "video_score": 0.44023018322215596,
+            "segment_dino_score": 0.8073327145956744,
+            "segment_viclip_score": 0.5149392327813322,
+            "video_info_variance_score": 0.5715833444394719,
+            "video_temporal_entropy_score": 0.30887702200484
+        },
+        "film_4": {
+            "segment_score": 0.7701307605225893,
+            "video_score": 0.5747490486359336,
+            "segment_dino_score": 0.9295780874538436,
+            "segment_viclip_score": 0.610683433591335,
+            "video_info_variance_score": 0.668589654775443,
+            "video_temporal_entropy_score": 0.48090844249642417
+        },
+        "pets_15": {
+            "segment_score": 0.7007163315934672,
+            "video_score": 0.5444815031215076,
+            "segment_dino_score": 0.8242661692714677,
+            "segment_viclip_score": 0.5771664939154669,
+            "video_info_variance_score": 0.63022599621781,
+            "video_temporal_entropy_score": 0.45873701002520506
+        },
+        "minivlog_3": {
+            "segment_score": 0.5328826408010322,
+            "video_score": 0.4057440201138188,
+            "segment_dino_score": 0.6226888958448706,
+            "segment_viclip_score": 0.4430763857571938,
+            "video_info_variance_score": 0.45835637908499494,
+            "video_temporal_entropy_score": 0.3531316611426427
+        },
+        "pets_6": {
+            "segment_score": 0.7839496540591451,
+            "video_score": 0.5356923832622393,
+            "segment_dino_score": 0.9098602145827892,
+            "segment_viclip_score": 0.6580390935355008,
+            "video_info_variance_score": 0.6700291744527617,
+            "video_temporal_entropy_score": 0.401355592071717
+        },
+        "technology_9": {
+            "segment_score": 0.6444631268413342,
+            "video_score": 0.4299786098555253,
+            "segment_dino_score": 0.827883389799256,
+            "segment_viclip_score": 0.4610428638834124,
+            "video_info_variance_score": 0.4679073031459379,
+            "video_temporal_entropy_score": 0.3920499165651127
+        },
+        "soap_opera_14": {
+            "segment_score": 0.6606421970398099,
+            "video_score": 0.40163198337017125,
+            "segment_dino_score": 0.8243784874744539,
+            "segment_viclip_score": 0.49690590660516587,
+            "video_info_variance_score": 0.4630926819849997,
+            "video_temporal_entropy_score": 0.34017128475534275
+        },
+        "space_5": {
+            "segment_score": 0.6819939961537484,
+            "video_score": 0.4979394244993607,
+            "segment_dino_score": 0.8062588568846418,
+            "segment_viclip_score": 0.5577291354228552,
+            "video_info_variance_score": 0.5947178479789141,
+            "video_temporal_entropy_score": 0.40116100101980723
+        },
+        "food_19": {
+            "segment_score": 0.4223562869729666,
+            "video_score": 0.32019320949469227,
+            "segment_dino_score": 0.6070897810258358,
+            "segment_viclip_score": 0.23762279292009747,
+            "video_info_variance_score": 0.329189398654132,
+            "video_temporal_entropy_score": 0.31119702033525254
+        },
+        "wildlife_12": {
+            "segment_score": 0.6676882446037362,
+            "video_score": 0.4367040073483732,
+            "segment_dino_score": 0.8552457890753882,
+            "segment_viclip_score": 0.48013070013208414,
+            "video_info_variance_score": 0.5971164606459105,
+            "video_temporal_entropy_score": 0.27629155405083594
+        },
+        "sports_5": {
+            "segment_score": 0.5961228225173325,
+            "video_score": 0.4702800732858202,
+            "segment_dino_score": 0.7188595278623942,
+            "segment_viclip_score": 0.4733861171722709,
+            "video_info_variance_score": 0.4841283994676359,
+            "video_temporal_entropy_score": 0.4564317471040046
+        },
+        "sports_4": {
+            "segment_score": 0.5871937442980973,
+            "video_score": 0.31373284032647514,
+            "segment_dino_score": 0.8094041405497427,
+            "segment_viclip_score": 0.3649833480464519,
+            "video_info_variance_score": 0.3777210284502539,
+            "video_temporal_entropy_score": 0.24974465220269637
+        },
+        "sports_3": {
+            "segment_score": 0.6857928295169788,
+            "video_score": 0.5140201865381444,
+            "segment_dino_score": 0.8631431783325635,
+            "segment_viclip_score": 0.5084424807013942,
+            "video_info_variance_score": 0.5391991597074028,
+            "video_temporal_entropy_score": 0.488841213368886
+        },
+        "pets_4": {
+            "segment_score": 0.7024128698048276,
+            "video_score": 0.5579121543569198,
+            "segment_dino_score": 0.895010071797537,
+            "segment_viclip_score": 0.5098156678121183,
+            "video_info_variance_score": 0.6128256768998204,
+            "video_temporal_entropy_score": 0.5029986318140192
+        },
+        "natural_phenomena_3": {
+            "segment_score": 0.8116069354925559,
+            "video_score": 0.541535520506595,
+            "segment_dino_score": 0.903106003071553,
+            "segment_viclip_score": 0.720107867913559,
+            "video_info_variance_score": 0.6961800684949448,
+            "video_temporal_entropy_score": 0.3868909725182452
+        },
+        "pets_11": {
+            "segment_score": 0.8042579724728232,
+            "video_score": 0.5096929620507824,
+            "segment_dino_score": 0.912960052326269,
+            "segment_viclip_score": 0.6955558926193772,
+            "video_info_variance_score": 0.7476893673360505,
+            "video_temporal_entropy_score": 0.2716965567655144
+        },
+        "soap_opera_15": {
+            "segment_score": 0.5275247373931766,
+            "video_score": 0.34664056747119437,
+            "segment_dino_score": 0.6621564086151812,
+            "segment_viclip_score": 0.3928930661711719,
+            "video_info_variance_score": 0.3843609191012455,
+            "video_temporal_entropy_score": 0.30892021584114326
+        },
+        "sci_fi_4": {
+            "segment_score": 0.5510862673135675,
+            "video_score": 0.3571914998046155,
+            "segment_dino_score": 0.7840184123967998,
+            "segment_viclip_score": 0.31815412223033507,
+            "video_info_variance_score": 0.4661810809068577,
+            "video_temporal_entropy_score": 0.2482019187023733
+        },
+        "pets_14": {
+            "segment_score": 0.7523771127881083,
+            "video_score": 0.48995201241424746,
+            "segment_dino_score": 0.8939694519606072,
+            "segment_viclip_score": 0.6107847736156095,
+            "video_info_variance_score": 0.6892584378675677,
+            "video_temporal_entropy_score": 0.29064558696092724
+        },
+        "landscape_7": {
+            "segment_score": 0.7648042476811894,
+            "video_score": 0.5928577323518514,
+            "segment_dino_score": 0.8859723181207688,
+            "segment_viclip_score": 0.6436361772416098,
+            "video_info_variance_score": 0.6699129151447493,
+            "video_temporal_entropy_score": 0.5158025495589533
+        },
+        "animation_3": {
+            "segment_score": 0.6749521066014798,
+            "video_score": 0.5170615772170193,
+            "segment_dino_score": 0.852818719788999,
+            "segment_viclip_score": 0.49708549341396047,
+            "video_info_variance_score": 0.5367787721475311,
+            "video_temporal_entropy_score": 0.49734438228650757
+        },
+        "animation_8": {
+            "segment_score": 0.6610990406522894,
+            "video_score": 0.48840735959917586,
+            "segment_dino_score": 0.7929802068110138,
+            "segment_viclip_score": 0.5292178744935649,
+            "video_info_variance_score": 0.5650004572048296,
+            "video_temporal_entropy_score": 0.4118142619935221
+        },
+        "soap_opera_6": {
+            "segment_score": 0.4387509328397433,
+            "video_score": 0.2644739291819333,
+            "segment_dino_score": 0.5865638302866039,
+            "segment_viclip_score": 0.2909380353928828,
+            "video_info_variance_score": 0.2510418256226701,
+            "video_temporal_entropy_score": 0.2779060327411965
+        },
+        "natural_phenomena_16": {
+            "segment_score": 0.7755444835749685,
+            "video_score": 0.4714992864747129,
+            "segment_dino_score": 0.9219640673373107,
+            "segment_viclip_score": 0.6291248998126264,
+            "video_info_variance_score": 0.6476161973824903,
+            "video_temporal_entropy_score": 0.2953823755669355
+        },
+        "local_culture_12": {
+            "segment_score": 0.7902607804766448,
+            "video_score": 0.6086894174586817,
+            "segment_dino_score": 0.9296939009293395,
+            "segment_viclip_score": 0.6508276600239501,
+            "video_info_variance_score": 0.6669606176754774,
+            "video_temporal_entropy_score": 0.5504182172418859
+        },
+        "sci_fi_6": {
+            "segment_score": 0.6663384515559847,
+            "video_score": 0.5390844935942054,
+            "segment_dino_score": 0.7778482660153218,
+            "segment_viclip_score": 0.5548286370966475,
+            "video_info_variance_score": 0.5769939603234641,
+            "video_temporal_entropy_score": 0.5011750268649466
+        },
+        "game_8": {
+            "segment_score": 0.7550961775292464,
+            "video_score": 0.5300027679794919,
+            "segment_dino_score": 0.9111332167092576,
+            "segment_viclip_score": 0.5990591383492352,
+            "video_info_variance_score": 0.6271521103703332,
+            "video_temporal_entropy_score": 0.4328534255886506
+        },
+        "space_11": {
+            "segment_score": 0.711481407026781,
+            "video_score": 0.4797014440848512,
+            "segment_dino_score": 0.7864467068278549,
+            "segment_viclip_score": 0.6365161072257072,
+            "video_info_variance_score": 0.6298486309976794,
+            "video_temporal_entropy_score": 0.329554257172023
+        },
+        "sports_16": {
+            "segment_score": 0.6774013523871945,
+            "video_score": 0.4771032285651064,
+            "segment_dino_score": 0.8702885328522525,
+            "segment_viclip_score": 0.48451417192213647,
+            "video_info_variance_score": 0.5017846551811828,
+            "video_temporal_entropy_score": 0.45242180194903003
+        },
+        "natural_phenomena_9": {
+            "segment_score": 0.6285776098965674,
+            "video_score": 0.44387451872847156,
+            "segment_dino_score": 0.8037997591106268,
+            "segment_viclip_score": 0.4533554606825081,
+            "video_info_variance_score": 0.5270531617284515,
+            "video_temporal_entropy_score": 0.3606958757284916
+        },
+        "natural_phenomena_14": {
+            "segment_score": 0.6396564835663422,
+            "video_score": 0.38928617936969745,
+            "segment_dino_score": 0.8330855539908595,
+            "segment_viclip_score": 0.44622741314182496,
+            "video_info_variance_score": 0.5183171714100023,
+            "video_temporal_entropy_score": 0.26025518732939257
+        },
+        "sci_fi_3": {
+            "segment_score": 0.6558595250624502,
+            "video_score": 0.4313164772385836,
+            "segment_dino_score": 0.8301286269244492,
+            "segment_viclip_score": 0.4815904232004511,
+            "video_info_variance_score": 0.48666721964024967,
+            "video_temporal_entropy_score": 0.3759657348369174
+        },
+        "game_5": {
+            "segment_score": 0.701880248567617,
+            "video_score": 0.42570146096569667,
+            "segment_dino_score": 0.8632773774410359,
+            "segment_viclip_score": 0.5404831196941979,
+            "video_info_variance_score": 0.5231321191545913,
+            "video_temporal_entropy_score": 0.328270802776802
+        },
+        "sports_10": {
+            "segment_score": 0.6317598567864842,
+            "video_score": 0.4628000288115879,
+            "segment_dino_score": 0.7779174088626065,
+            "segment_viclip_score": 0.48560230471036175,
+            "video_info_variance_score": 0.4790480459193784,
+            "video_temporal_entropy_score": 0.44655201170379744
+        },
+        "local_culture_8": {
+            "segment_score": 0.5844215922706957,
+            "video_score": 0.5201729403203476,
+            "segment_dino_score": 0.7771221184640584,
+            "segment_viclip_score": 0.3917210660773329,
+            "video_info_variance_score": 0.4004903587360096,
+            "video_temporal_entropy_score": 0.6398555219046855
+        },
+        "natural_phenomena_11": {
+            "segment_score": 0.5577720636883865,
+            "video_score": 0.31709095747270644,
+            "segment_dino_score": 0.7111172137020678,
+            "segment_viclip_score": 0.4044269136747051,
+            "video_info_variance_score": 0.3935451845551828,
+            "video_temporal_entropy_score": 0.24063673039023004
+        },
+        "game_13": {
+            "segment_score": 0.7136428085641184,
+            "video_score": 0.5297677523898283,
+            "segment_dino_score": 0.8979896921239217,
+            "segment_viclip_score": 0.5292959250043152,
+            "video_info_variance_score": 0.5894246257705973,
+            "video_temporal_entropy_score": 0.47011087900905923
+        },
+        "local_culture_1": {
+            "segment_score": 0.6711180991821126,
+            "video_score": 0.37310969372772484,
+            "segment_dino_score": 0.8626358522476119,
+            "segment_viclip_score": 0.4796003461166134,
+            "video_info_variance_score": 0.5029295313000731,
+            "video_temporal_entropy_score": 0.24328985615537657
+        },
+        "marine_14": {
+            "segment_score": 0.6035080835895639,
+            "video_score": 0.4686694889392493,
+            "segment_dino_score": 0.8134389508276961,
+            "segment_viclip_score": 0.3935772163514316,
+            "video_info_variance_score": 0.5393075745689396,
+            "video_temporal_entropy_score": 0.398031403309559
+        },
+        "food_14": {
+            "segment_score": 0.6014390783569455,
+            "video_score": 0.4596848438184058,
+            "segment_dino_score": 0.8082151988266947,
+            "segment_viclip_score": 0.3946629578871964,
+            "video_info_variance_score": 0.4939444818879433,
+            "video_temporal_entropy_score": 0.42542520574886833
+        },
+        "minivlog_6": {
+            "segment_score": 0.7552675548988695,
+            "video_score": 0.541190745031229,
+            "segment_dino_score": 0.9086591971664835,
+            "segment_viclip_score": 0.6018759126312556,
+            "video_info_variance_score": 0.587878831403124,
+            "video_temporal_entropy_score": 0.49450265865933407
+        },
+        "marine_17": {
+            "segment_score": 0.55834098745813,
+            "video_score": 0.45764126483398965,
+            "segment_dino_score": 0.7741989581298412,
+            "segment_viclip_score": 0.3424830167864188,
+            "video_info_variance_score": 0.5011421932660807,
+            "video_temporal_entropy_score": 0.4141403364018986
+        },
+        "sci_fi_9": {
+            "segment_score": 0.6118333848045929,
+            "video_score": 0.4272447577271968,
+            "segment_dino_score": 0.7477619124942377,
+            "segment_viclip_score": 0.47590485711494823,
+            "video_info_variance_score": 0.5299740612597403,
+            "video_temporal_entropy_score": 0.3245154541946532
+        },
+        "food_17": {
+            "segment_score": 0.6444615879032645,
+            "video_score": 0.5140948904886005,
+            "segment_dino_score": 0.7789746222131908,
+            "segment_viclip_score": 0.5099485535933381,
+            "video_info_variance_score": 0.5775230358552091,
+            "video_temporal_entropy_score": 0.4506667451219919
+        },
+        "landscape_11": {
+            "segment_score": 0.7868563234643737,
+            "video_score": 0.5221267077961693,
+            "segment_dino_score": 0.9127165219418987,
+            "segment_viclip_score": 0.6609961249868487,
+            "video_info_variance_score": 0.7373055864520379,
+            "video_temporal_entropy_score": 0.30694782914030083
+        },
+        "food_1": {
+            "segment_score": 0.4537215486855827,
+            "video_score": 0.3533889884971055,
+            "segment_dino_score": 0.6437668743410047,
+            "segment_viclip_score": 0.26367622303016064,
+            "video_info_variance_score": 0.2879839908679531,
+            "video_temporal_entropy_score": 0.41879398612625784
+        },
+        "animation_20": {
+            "segment_score": 0.5191338513718475,
+            "video_score": 0.2926815950784133,
+            "segment_dino_score": 0.6480600991332501,
+            "segment_viclip_score": 0.3902076036104448,
+            "video_info_variance_score": 0.32543171198919313,
+            "video_temporal_entropy_score": 0.2599314781676334
+        },
+        "soap_opera_9": {
+            "segment_score": 0.7018011231289698,
+            "video_score": 0.4599367891777467,
+            "segment_dino_score": 0.8774606454791439,
+            "segment_viclip_score": 0.5261416007787958,
+            "video_info_variance_score": 0.5333122405209048,
+            "video_temporal_entropy_score": 0.3865613378345887
+        },
+        "space_9": {
+            "segment_score": 0.6897040298017586,
+            "video_score": 0.3935076253843285,
+            "segment_dino_score": 0.8464331292721223,
+            "segment_viclip_score": 0.5329749303313949,
+            "video_info_variance_score": 0.5060827833267029,
+            "video_temporal_entropy_score": 0.2809324674419541
+        },
+        "soap_opera_7": {
+            "segment_score": 0.6666781803681706,
+            "video_score": 0.5940505627646042,
+            "segment_dino_score": 0.8376296593657417,
+            "segment_viclip_score": 0.4957267013705995,
+            "video_info_variance_score": 0.559519930010836,
+            "video_temporal_entropy_score": 0.6285811955183723
+        },
+        "natural_phenomena_1": {
+            "segment_score": 0.7484172523310042,
+            "video_score": 0.4642403877445779,
+            "segment_dino_score": 0.8882234454557142,
+            "segment_viclip_score": 0.6086110592062943,
+            "video_info_variance_score": 0.6250417119880807,
+            "video_temporal_entropy_score": 0.3034390635010751
+        },
+        "technology_4": {
+            "segment_score": 0.5302474023684284,
+            "video_score": 0.42436330525152716,
+            "segment_dino_score": 0.7075527981376197,
+            "segment_viclip_score": 0.352942006599237,
+            "video_info_variance_score": 0.45796996147533997,
+            "video_temporal_entropy_score": 0.39075664902771434
+        },
+        "sports_7": {
+            "segment_score": 0.5174751168358395,
+            "video_score": 0.41124001433148316,
+            "segment_dino_score": 0.7087413206916513,
+            "segment_viclip_score": 0.3262089129800276,
+            "video_info_variance_score": 0.4726395686991069,
+            "video_temporal_entropy_score": 0.3498404599638594
+        },
+        "natural_phenomena_5": {
+            "segment_score": 0.8165675490528373,
+            "video_score": 0.667728996878365,
+            "segment_dino_score": 0.9308772888610142,
+            "segment_viclip_score": 0.7022578092446605,
+            "video_info_variance_score": 0.7063386312372264,
+            "video_temporal_entropy_score": 0.6291193625195035
+        },
+        "wildlife_4": {
+            "segment_score": 0.5168881487107505,
+            "video_score": 0.37652122669822263,
+            "segment_dino_score": 0.6346948631010083,
+            "segment_viclip_score": 0.3990814343204927,
+            "video_info_variance_score": 0.5032071508161273,
+            "video_temporal_entropy_score": 0.24983530258031794
+        },
+        "food_10": {
+            "segment_score": 0.7126355624937566,
+            "video_score": 0.5754899204525564,
+            "segment_dino_score": 0.8253711491110884,
+            "segment_viclip_score": 0.5998999758764247,
+            "video_info_variance_score": 0.6488392763214268,
+            "video_temporal_entropy_score": 0.502140564583686
+        },
+        "local_culture_2": {
+            "segment_score": 0.5561785723758356,
+            "video_score": 0.4570554730481494,
+            "segment_dino_score": 0.8005586280320538,
+            "segment_viclip_score": 0.3117985167196173,
+            "video_info_variance_score": 0.38579895973457323,
+            "video_temporal_entropy_score": 0.5283119863617256
+        },
+        "sports_14": {
+            "segment_score": 0.6469062320007162,
+            "video_score": 0.5757025265742859,
+            "segment_dino_score": 0.7989278963039284,
+            "segment_viclip_score": 0.4948845676975039,
+            "video_info_variance_score": 0.5398660532704875,
+            "video_temporal_entropy_score": 0.6115389998780842
+        },
+        "natural_phenomena_6": {
+            "segment_score": 0.7104277862874545,
+            "video_score": 0.4927451922816371,
+            "segment_dino_score": 0.8836009115020396,
+            "segment_viclip_score": 0.5372546610728695,
+            "video_info_variance_score": 0.5538079059082808,
+            "video_temporal_entropy_score": 0.43168247865499343
+        },
+        "local_culture_4": {
+            "segment_score": 0.586506353655263,
+            "video_score": 0.42123772143564153,
+            "segment_dino_score": 0.8338074019996068,
+            "segment_viclip_score": 0.33920530531091925,
+            "video_info_variance_score": 0.4315293949918207,
+            "video_temporal_entropy_score": 0.41094604787946243
+        },
+        "street_9": {
+            "segment_score": 0.6739322911349519,
+            "video_score": 0.4906648964470661,
+            "segment_dino_score": 0.8400482791811421,
+            "segment_viclip_score": 0.5078163030887616,
+            "video_info_variance_score": 0.5209039761600927,
+            "video_temporal_entropy_score": 0.4604258167340396
+        },
+        "street_13": {
+            "segment_score": 0.6396781701210269,
+            "video_score": 0.6228722923630924,
+            "segment_dino_score": 0.8253201288987904,
+            "segment_viclip_score": 0.4540362113432635,
+            "video_info_variance_score": 0.48775488272904693,
+            "video_temporal_entropy_score": 0.7579897019971379
+        },
+        "food_12": {
+            "segment_score": 0.5732655669886362,
+            "video_score": 0.3902387765413574,
+            "segment_dino_score": 0.7860830153897895,
+            "segment_viclip_score": 0.3604481185874828,
+            "video_info_variance_score": 0.41878354465429146,
+            "video_temporal_entropy_score": 0.36169400842842336
+        },
+        "minivlog_10": {
+            "segment_score": 0.7956420231528073,
+            "video_score": 0.5357834642658866,
+            "segment_dino_score": 0.9259769694270653,
+            "segment_viclip_score": 0.6653070768785493,
+            "video_info_variance_score": 0.6854428214889501,
+            "video_temporal_entropy_score": 0.3861241070428232
+        },
+        "human_nature_7": {
+            "segment_score": 0.806978498373522,
+            "video_score": 0.5452770143805636,
+            "segment_dino_score": 0.9232867884891102,
+            "segment_viclip_score": 0.6906702082579337,
+            "video_info_variance_score": 0.7227220903185437,
+            "video_temporal_entropy_score": 0.36783193844258366
+        },
+        "local_culture_13": {
+            "segment_score": 0.6981121446353737,
+            "video_score": 0.4895266968101677,
+            "segment_dino_score": 0.826565362152521,
+            "segment_viclip_score": 0.5696589271182265,
+            "video_info_variance_score": 0.5726012108338927,
+            "video_temporal_entropy_score": 0.4064521827864427
+        },
+        "landscape_10": {
+            "segment_score": 0.6540606222823058,
+            "video_score": 0.4254019546651521,
+            "segment_dino_score": 0.8004636159474561,
+            "segment_viclip_score": 0.5076576286171555,
+            "video_info_variance_score": 0.5190575339034814,
+            "video_temporal_entropy_score": 0.33174637542682284
+        },
+        "game_9": {
+            "segment_score": 0.7270896784543126,
+            "video_score": 0.45645617116099835,
+            "segment_dino_score": 0.8602457573662167,
+            "segment_viclip_score": 0.5939335995424087,
+            "video_info_variance_score": 0.54963252091214,
+            "video_temporal_entropy_score": 0.3632798214098567
+        },
+        "marine_6": {
+            "segment_score": 0.6816817533372929,
+            "video_score": 0.4958423169354562,
+            "segment_dino_score": 0.8377747947893793,
+            "segment_viclip_score": 0.5255887118852064,
+            "video_info_variance_score": 0.5953411045529307,
+            "video_temporal_entropy_score": 0.3963435293179818
+        },
+        "local_culture_5": {
+            "segment_score": 0.7059620628889711,
+            "video_score": 0.5095668534661468,
+            "segment_dino_score": 0.8865035562203295,
+            "segment_viclip_score": 0.5254205695576127,
+            "video_info_variance_score": 0.5153281037367955,
+            "video_temporal_entropy_score": 0.5038056031954982
+        },
+        "sports_13": {
+            "segment_score": 0.7270823874155825,
+            "video_score": 0.5014639165282195,
+            "segment_dino_score": 0.8501364885940856,
+            "segment_viclip_score": 0.6040282862370794,
+            "video_info_variance_score": 0.5749514500525181,
+            "video_temporal_entropy_score": 0.4279763830039208
+        },
+        "wildlife_14": {
+            "segment_score": 0.6750124121122196,
+            "video_score": 0.4499890165248284,
+            "segment_dino_score": 0.7822545580801851,
+            "segment_viclip_score": 0.5677702661442543,
+            "video_info_variance_score": 0.6706152899867118,
+            "video_temporal_entropy_score": 0.22936274306294502
+        },
+        "minivlog_15": {
+            "segment_score": 0.7132815866321457,
+            "video_score": 0.5388764872109659,
+            "segment_dino_score": 0.8799532114344579,
+            "segment_viclip_score": 0.5466099618298335,
+            "video_info_variance_score": 0.5611340306916753,
+            "video_temporal_entropy_score": 0.5166189437302564
+        },
+        "landscape_17": {
+            "segment_score": 0.6418073803308206,
+            "video_score": 0.38971804605102933,
+            "segment_dino_score": 0.7655029076444997,
+            "segment_viclip_score": 0.5181118530171415,
+            "video_info_variance_score": 0.4927383673173739,
+            "video_temporal_entropy_score": 0.2866977247846848
+        },
+        "marine_7": {
+            "segment_score": 0.630133948693696,
+            "video_score": 0.4322317291945552,
+            "segment_dino_score": 0.8507397428142297,
+            "segment_viclip_score": 0.4095281545731623,
+            "video_info_variance_score": 0.4996335215146516,
+            "video_temporal_entropy_score": 0.36482993687445886
+        },
+        "minivlog_8": {
+            "segment_score": 0.7182736864117174,
+            "video_score": 0.5300623421380029,
+            "segment_dino_score": 0.9027862163196424,
+            "segment_viclip_score": 0.5337611565037923,
+            "video_info_variance_score": 0.6040599696022154,
+            "video_temporal_entropy_score": 0.4560647146737904
+        },
+        "sports_1": {
+            "segment_score": 0.6475484054695473,
+            "video_score": 0.4560863616940948,
+            "segment_dino_score": 0.8572130966851605,
+            "segment_viclip_score": 0.43788371425393396,
+            "video_info_variance_score": 0.48304630047088043,
+            "video_temporal_entropy_score": 0.4291264229173092
+        },
+        "street_11": {
+            "segment_score": 0.7197939142687013,
+            "video_score": 0.4534540125160976,
+            "segment_dino_score": 0.8618849683951079,
+            "segment_viclip_score": 0.5777028601422948,
+            "video_info_variance_score": 0.5521208857584644,
+            "video_temporal_entropy_score": 0.35478713927373084
+        },
+        "marine_11": {
+            "segment_score": 0.5091606601266462,
+            "video_score": 0.3209785633252026,
+            "segment_dino_score": 0.7237152601491474,
+            "segment_viclip_score": 0.294606060104145,
+            "video_info_variance_score": 0.3879357506586683,
+            "video_temporal_entropy_score": 0.2540213759917368
+        },
+        "game_12": {
+            "segment_score": 0.6573163296922673,
+            "video_score": 0.4761781607194966,
+            "segment_dino_score": 0.8164620400189612,
+            "segment_viclip_score": 0.4981706193655734,
+            "video_info_variance_score": 0.5475609613168074,
+            "video_temporal_entropy_score": 0.40479536012218575
+        },
+        "marine_18": {
+            "segment_score": 0.6579482455857109,
+            "video_score": 0.5114519593547204,
+            "segment_dino_score": 0.7869100455256302,
+            "segment_viclip_score": 0.5289864456457916,
+            "video_info_variance_score": 0.6146293796937284,
+            "video_temporal_entropy_score": 0.4082745390157123
+        },
+        "minivlog_13": {
+            "segment_score": 0.793162303731797,
+            "video_score": 0.5239656063363867,
+            "segment_dino_score": 0.9218725689052165,
+            "segment_viclip_score": 0.6644520385583773,
+            "video_info_variance_score": 0.6749210167006338,
+            "video_temporal_entropy_score": 0.37301019597213947
+        },
+        "local_culture_10": {
+            "segment_score": 0.7532886447047558,
+            "video_score": 0.6003027014914404,
+            "segment_dino_score": 0.908941873528621,
+            "segment_viclip_score": 0.5976354158808905,
+            "video_info_variance_score": 0.6003118035360916,
+            "video_temporal_entropy_score": 0.6002935994467891
+        },
+        "technology_18": {
+            "segment_score": 0.6776019172168233,
+            "video_score": 0.434426902969334,
+            "segment_dino_score": 0.8649940379210246,
+            "segment_viclip_score": 0.4902097965126219,
+            "video_info_variance_score": 0.49864780417178656,
+            "video_temporal_entropy_score": 0.37020600176688145
+        },
+        "soap_opera_4": {
+            "segment_score": 0.7360413691936671,
+            "video_score": 0.6150595835730439,
+            "segment_dino_score": 0.8957102230215502,
+            "segment_viclip_score": 0.576372515365784,
+            "video_info_variance_score": 0.5737198848832693,
+            "video_temporal_entropy_score": 0.6563992822628186
+        },
+        "sci_fi_2": {
+            "segment_score": 0.7860291003358487,
+            "video_score": 0.623588906405282,
+            "segment_dino_score": 0.9193844085396282,
+            "segment_viclip_score": 0.6526737921320692,
+            "video_info_variance_score": 0.633860829462166,
+            "video_temporal_entropy_score": 0.613316983348398
+        },
+        "marine_4": {
+            "segment_score": 0.6961462508664006,
+            "video_score": 0.490378310352187,
+            "segment_dino_score": 0.863579209811545,
+            "segment_viclip_score": 0.5287132919212562,
+            "video_info_variance_score": 0.6016241736977617,
+            "video_temporal_entropy_score": 0.3791324470066123
+        },
+        "technology_12": {
+            "segment_score": 0.7863660449994345,
+            "video_score": 0.5848713575180855,
+            "segment_dino_score": 0.9354125649567795,
+            "segment_viclip_score": 0.6373195250420897,
+            "video_info_variance_score": 0.7218571193431015,
+            "video_temporal_entropy_score": 0.4478855956930694
+        },
+        "pets_13": {
+            "segment_score": 0.7104561425576386,
+            "video_score": 0.519709822153708,
+            "segment_dino_score": 0.8170993049584626,
+            "segment_viclip_score": 0.6038129801568146,
+            "video_info_variance_score": 0.6625886623315986,
+            "video_temporal_entropy_score": 0.3768309819758172
+        },
+        "soap_opera_5": {
+            "segment_score": 0.5382226370199241,
+            "video_score": 0.3301351755211702,
+            "segment_dino_score": 0.7317249269164735,
+            "segment_viclip_score": 0.34472034712337485,
+            "video_info_variance_score": 0.3971818329248384,
+            "video_temporal_entropy_score": 0.2630885181175021
+        },
+        "sports_12": {
+            "segment_score": 0.6981409661763156,
+            "video_score": 0.4811041577291745,
+            "segment_dino_score": 0.8595075940330079,
+            "segment_viclip_score": 0.5367743383196232,
+            "video_info_variance_score": 0.5330961645588663,
+            "video_temporal_entropy_score": 0.4291121508994826
+        },
+        "wildlife_10": {
+            "segment_score": 0.7681748369031834,
+            "video_score": 0.5685902631052849,
+            "segment_dino_score": 0.9042357965830287,
+            "segment_viclip_score": 0.6321138772233382,
+            "video_info_variance_score": 0.6711455183298575,
+            "video_temporal_entropy_score": 0.4660350078807124
+        },
+        "space_10": {
+            "segment_score": 0.7129173119558726,
+            "video_score": 0.4066899164002919,
+            "segment_dino_score": 0.8670791818057664,
+            "segment_viclip_score": 0.5587554421059788,
+            "video_info_variance_score": 0.539773986535397,
+            "video_temporal_entropy_score": 0.2736058462651868
+        },
+        "film_5": {
+            "segment_score": 0.7153781204258555,
+            "video_score": 0.5652960758395101,
+            "segment_dino_score": 0.8502365979484906,
+            "segment_viclip_score": 0.5805196429032203,
+            "video_info_variance_score": 0.6507229311731865,
+            "video_temporal_entropy_score": 0.4798692205058338
+        },
+        "technology_10": {
+            "segment_score": 0.665140618549839,
+            "video_score": 0.5307639676952722,
+            "segment_dino_score": 0.861601172092767,
+            "segment_viclip_score": 0.468680065006911,
+            "video_info_variance_score": 0.5931951616001476,
+            "video_temporal_entropy_score": 0.46833277379039673
+        },
+        "animation_2": {
+            "segment_score": 0.7785529266002231,
+            "video_score": 0.6441126836347129,
+            "segment_dino_score": 0.9074493301069834,
+            "segment_viclip_score": 0.6496565230934628,
+            "video_info_variance_score": 0.6651302212861224,
+            "video_temporal_entropy_score": 0.6230951459833034
+        },
+        "animation_11": {
+            "segment_score": 0.7910929036912644,
+            "video_score": 0.5995062190008629,
+            "segment_dino_score": 0.9162639545512038,
+            "segment_viclip_score": 0.6659218528313249,
+            "video_info_variance_score": 0.6681074250606586,
+            "video_temporal_entropy_score": 0.5309050129410673
+        },
+        "food_4": {
+            "segment_score": 0.8017320562404335,
+            "video_score": 0.6015290181032501,
+            "segment_dino_score": 0.9342039061304357,
+            "segment_viclip_score": 0.6692602063504315,
+            "video_info_variance_score": 0.7054309896418102,
+            "video_temporal_entropy_score": 0.49762704656469003
+        },
+        "human_nature_9": {
+            "segment_score": 0.6663495529431699,
+            "video_score": 0.3917699204366477,
+            "segment_dino_score": 0.8440360435098403,
+            "segment_viclip_score": 0.48866306237649954,
+            "video_info_variance_score": 0.44994163224520467,
+            "video_temporal_entropy_score": 0.33359820862809075
+        },
+        "minivlog_9": {
+            "segment_score": 0.6621452540806763,
+            "video_score": 0.4372022080970166,
+            "segment_dino_score": 0.8538854857467745,
+            "segment_viclip_score": 0.47040502241457804,
+            "video_info_variance_score": 0.5222761784288432,
+            "video_temporal_entropy_score": 0.35212823776519
+        },
+        "space_14": {
+            "segment_score": 0.8270693560679558,
+            "video_score": 0.49101850455371987,
+            "segment_dino_score": 0.9344874552428821,
+            "segment_viclip_score": 0.7196512568930294,
+            "video_info_variance_score": 0.7181567367910434,
+            "video_temporal_entropy_score": 0.2638802723163963
+        },
+        "sci_fi_5": {
+            "segment_score": 0.7439042347963513,
+            "video_score": 0.449488513572284,
+            "segment_dino_score": 0.8556074461006482,
+            "segment_viclip_score": 0.6322010234920543,
+            "video_info_variance_score": 0.5672278673334435,
+            "video_temporal_entropy_score": 0.3317491598111244
+        },
+        "wildlife_5": {
+            "segment_score": 0.45035952362200005,
+            "video_score": 0.2623258282634401,
+            "segment_dino_score": 0.6468655099847388,
+            "segment_viclip_score": 0.25385353725926124,
+            "video_info_variance_score": 0.27697618071493046,
+            "video_temporal_entropy_score": 0.2476754758119497
+        },
+        "sci_fi_14": {
+            "segment_score": 0.7718896037813728,
+            "video_score": 0.503715363918007,
+            "segment_dino_score": 0.9112453936752088,
+            "segment_viclip_score": 0.6325338138875368,
+            "video_info_variance_score": 0.6407218841544242,
+            "video_temporal_entropy_score": 0.3667088436815896
+        },
+        "food_11": {
+            "segment_score": 0.7507666288821488,
+            "video_score": 0.5865732006811664,
+            "segment_dino_score": 0.8841676184887248,
+            "segment_viclip_score": 0.6173656392755728,
+            "video_info_variance_score": 0.6428692227370607,
+            "video_temporal_entropy_score": 0.530277178625272
+        },
+        "film_16": {
+            "segment_score": 0.7138603777749234,
+            "video_score": 0.5456804575197037,
+            "segment_dino_score": 0.8640494131422458,
+            "segment_viclip_score": 0.563671342407601,
+            "video_info_variance_score": 0.6226826698423451,
+            "video_temporal_entropy_score": 0.46867824519706236
+        },
+        "wildlife_3": {
+            "segment_score": 0.4964044885636989,
+            "video_score": 0.3482529451518547,
+            "segment_dino_score": 0.6422019701072076,
+            "segment_viclip_score": 0.35060700702019015,
+            "video_info_variance_score": 0.44952663662973025,
+            "video_temporal_entropy_score": 0.2469792536739791
+        },
+        "minivlog_11": {
+            "segment_score": 0.6191090529683648,
+            "video_score": 0.4380619833948868,
+            "segment_dino_score": 0.7941073596988377,
+            "segment_viclip_score": 0.4441107462378919,
+            "video_info_variance_score": 0.5158117886336057,
+            "video_temporal_entropy_score": 0.3603121781561679
+        },
+        "pets_12": {
+            "segment_score": 0.6847263361304483,
+            "video_score": 0.48042254638125365,
+            "segment_dino_score": 0.8328003956042999,
+            "segment_viclip_score": 0.5366522766565968,
+            "video_info_variance_score": 0.5921445205578487,
+            "video_temporal_entropy_score": 0.36870057220465857
+        },
+        "soap_opera_3": {
+            "segment_score": 0.5775349376634089,
+            "video_score": 0.32469042636086376,
+            "segment_dino_score": 0.7526955432413285,
+            "segment_viclip_score": 0.40237433208548923,
+            "video_info_variance_score": 0.32962738435267064,
+            "video_temporal_entropy_score": 0.31975346836905694
+        },
+        "pets_2": {
+            "segment_score": 0.783584865591926,
+            "video_score": 0.582054494297807,
+            "segment_dino_score": 0.9226586942844088,
+            "segment_viclip_score": 0.644511036899443,
+            "video_info_variance_score": 0.6835900107983235,
+            "video_temporal_entropy_score": 0.48051897779729047
+        },
+        "marine_2": {
+            "segment_score": 0.7487792928154688,
+            "video_score": 0.5767675432095469,
+            "segment_dino_score": 0.8997681777170335,
+            "segment_viclip_score": 0.5977904079139043,
+            "video_info_variance_score": 0.6658772955491788,
+            "video_temporal_entropy_score": 0.4876577908699151
+        },
+        "technology_16": {
+            "segment_score": 0.6291776638937894,
+            "video_score": 0.4277099866197389,
+            "segment_dino_score": 0.8527836516231383,
+            "segment_viclip_score": 0.4055716761644405,
+            "video_info_variance_score": 0.49883680749132164,
+            "video_temporal_entropy_score": 0.3565831657481562
+        },
+        "space_1": {
+            "segment_score": 0.711246569915513,
+            "video_score": 0.412797403717975,
+            "segment_dino_score": 0.8588865299546605,
+            "segment_viclip_score": 0.5636066098763657,
+            "video_info_variance_score": 0.5157681443642181,
+            "video_temporal_entropy_score": 0.3098266630717319
+        },
+        "animation_23": {
+            "segment_score": 0.7021365322237781,
+            "video_score": 0.598207830692767,
+            "segment_dino_score": 0.8977447983881708,
+            "segment_viclip_score": 0.5065282660593855,
+            "video_info_variance_score": 0.5688479623712072,
+            "video_temporal_entropy_score": 0.6275676990143269
+        },
+        "human_nature_1": {
+            "segment_score": 0.7440372247178693,
+            "video_score": 0.5316009248054729,
+            "segment_dino_score": 0.8967965348090844,
+            "segment_viclip_score": 0.5912779146266541,
+            "video_info_variance_score": 0.6271319334458969,
+            "video_temporal_entropy_score": 0.436069916165049
+        },
+        "game_6": {
+            "segment_score": 0.8049548282858568,
+            "video_score": 0.595962400417263,
+            "segment_dino_score": 0.9305460862369055,
+            "segment_viclip_score": 0.6793635703348082,
+            "video_info_variance_score": 0.6986494607502653,
+            "video_temporal_entropy_score": 0.49327534008426066
+        },
+        "natural_phenomena_8": {
+            "segment_score": 0.6089329601764248,
+            "video_score": 0.30921700005812436,
+            "segment_dino_score": 0.7855888872685218,
+            "segment_viclip_score": 0.43227703308432797,
+            "video_info_variance_score": 0.3798217683491901,
+            "video_temporal_entropy_score": 0.2386122317670586
+        },
+        "sports_15": {
+            "segment_score": 0.5063357852951998,
+            "video_score": 0.3080031378294156,
+            "segment_dino_score": 0.6994725102665,
+            "segment_viclip_score": 0.3131990603238997,
+            "video_info_variance_score": 0.2672638861551563,
+            "video_temporal_entropy_score": 0.34874238950367487
+        },
+        "sports_8": {
+            "segment_score": 0.6621117116826575,
+            "video_score": 0.4403706257013946,
+            "segment_dino_score": 0.8237762941177789,
+            "segment_viclip_score": 0.5004471292475361,
+            "video_info_variance_score": 0.48904861045112963,
+            "video_temporal_entropy_score": 0.39169264095165957
+        },
+        "landscape_19": {
+            "segment_score": 0.6609173167338984,
+            "video_score": 0.4160385941852316,
+            "segment_dino_score": 0.8029045983872394,
+            "segment_viclip_score": 0.5189300350805574,
+            "video_info_variance_score": 0.5737292985253274,
+            "video_temporal_entropy_score": 0.2583478898451358
+        },
+        "human_nature_5": {
+            "segment_score": 0.7029690864612717,
+            "video_score": 0.49704962198493935,
+            "segment_dino_score": 0.8638547046036499,
+            "segment_viclip_score": 0.5420834683188935,
+            "video_info_variance_score": 0.6152462502343836,
+            "video_temporal_entropy_score": 0.3788529937354951
+        },
+        "food_8": {
+            "segment_score": 0.62327443305979,
+            "video_score": 0.4217437248398882,
+            "segment_dino_score": 0.7976328333944369,
+            "segment_viclip_score": 0.4489160327251431,
+            "video_info_variance_score": 0.5131263499763669,
+            "video_temporal_entropy_score": 0.33036109970340954
+        },
+        "wildlife_11": {
+            "segment_score": 0.6811049794429062,
+            "video_score": 0.48837659221007185,
+            "segment_dino_score": 0.7754842696407931,
+            "segment_viclip_score": 0.5867256892450192,
+            "video_info_variance_score": 0.6126541132855321,
+            "video_temporal_entropy_score": 0.3640990711346116
+        },
+        "natural_phenomena_12": {
+            "segment_score": 0.7348150947369767,
+            "video_score": 0.4763191034875721,
+            "segment_dino_score": 0.9075108972878313,
+            "segment_viclip_score": 0.5621192921861221,
+            "video_info_variance_score": 0.5714138640372297,
+            "video_temporal_entropy_score": 0.3812243429379145
+        },
+        "marine_12": {
+            "segment_score": 0.6292754025548424,
+            "video_score": 0.4248748633012009,
+            "segment_dino_score": 0.8126826873148134,
+            "segment_viclip_score": 0.44586811779487123,
+            "video_info_variance_score": 0.5410887142779399,
+            "video_temporal_entropy_score": 0.30866101232446186
+        },
+        "sci_fi_10": {
+            "segment_score": 0.6162229006940633,
+            "video_score": 0.3678888076370706,
+            "segment_dino_score": 0.8050737749491024,
+            "segment_viclip_score": 0.4273720264390242,
+            "video_info_variance_score": 0.4740997889097428,
+            "video_temporal_entropy_score": 0.2616778263643984
+        },
+        "sports_6": {
+            "segment_score": 0.6923072052869677,
+            "video_score": 0.3779714941537626,
+            "segment_dino_score": 0.8397767025658972,
+            "segment_viclip_score": 0.5448377080080382,
+            "video_info_variance_score": 0.5313342680106726,
+            "video_temporal_entropy_score": 0.22460872029685253
+        },
+        "animation_22": {
+            "segment_score": 0.7424906354934766,
+            "video_score": 0.5117510450090094,
+            "segment_dino_score": 0.9011399855478436,
+            "segment_viclip_score": 0.5838412854391095,
+            "video_info_variance_score": 0.5809910938001495,
+            "video_temporal_entropy_score": 0.44251099621786927
+        },
+        "local_culture_14": {
+            "segment_score": 0.7706486903948201,
+            "video_score": 0.5458804674484683,
+            "segment_dino_score": 0.8996905394015902,
+            "segment_viclip_score": 0.64160684138805,
+            "video_info_variance_score": 0.6361383472322486,
+            "video_temporal_entropy_score": 0.455622587664688
+        },
+        "wildlife_7": {
+            "segment_score": 0.5332549032856273,
+            "video_score": 0.31181540300832233,
+            "segment_dino_score": 0.6554878970597576,
+            "segment_viclip_score": 0.4110219095114971,
+            "video_info_variance_score": 0.414564083668204,
+            "video_temporal_entropy_score": 0.2090667223484406
+        },
+        "local_culture_3": {
+            "segment_score": 0.5727470334278277,
+            "video_score": 0.3523653655437001,
+            "segment_dino_score": 0.7589085714968973,
+            "segment_viclip_score": 0.3865854953587583,
+            "video_info_variance_score": 0.41234935302688136,
+            "video_temporal_entropy_score": 0.2923813780605189
+        },
+        "sci_fi_7": {
+            "segment_score": 0.8041714480063278,
+            "video_score": 0.6186014246798751,
+            "segment_dino_score": 0.9286637869195711,
+            "segment_viclip_score": 0.6796791090930846,
+            "video_info_variance_score": 0.7325977774442889,
+            "video_temporal_entropy_score": 0.5046050719154613
+        },
+        "space_7": {
+            "segment_score": 0.6523017241624136,
+            "video_score": 0.40443201366194015,
+            "segment_dino_score": 0.7953861429341419,
+            "segment_viclip_score": 0.5092173053906854,
+            "video_info_variance_score": 0.45225673389683646,
+            "video_temporal_entropy_score": 0.3566072934270438
+        },
+        "pets_10": {
+            "segment_score": 0.7762663842307487,
+            "video_score": 0.5785050032556398,
+            "segment_dino_score": 0.9198556336619441,
+            "segment_viclip_score": 0.6326771347995531,
+            "video_info_variance_score": 0.6917230731495119,
+            "video_temporal_entropy_score": 0.46528693336176763
+        },
+        "street_14": {
+            "segment_score": 0.7411205199506172,
+            "video_score": 0.49151371439818536,
+            "segment_dino_score": 0.897754427385503,
+            "segment_viclip_score": 0.5844866125157314,
+            "video_info_variance_score": 0.5994022651105203,
+            "video_temporal_entropy_score": 0.3836251636858504
+        },
+        "street_17": {
+            "segment_score": 0.6734931574101558,
+            "video_score": 0.5463545291598979,
+            "segment_dino_score": 0.7733942290703103,
+            "segment_viclip_score": 0.5735920857500013,
+            "video_info_variance_score": 0.5352156137997166,
+            "video_temporal_entropy_score": 0.5574934445200793
+        },
+        "animation_14": {
+            "segment_score": 0.7320832702291892,
+            "video_score": 0.44526384673415875,
+            "segment_dino_score": 0.879110742973332,
+            "segment_viclip_score": 0.5850557974850463,
+            "video_info_variance_score": 0.5789003057745834,
+            "video_temporal_entropy_score": 0.3116273876937341
+        },
+        "marine_3": {
+            "segment_score": 0.6763004186756423,
+            "video_score": 0.5470423925746328,
+            "segment_dino_score": 0.8637696627243726,
+            "segment_viclip_score": 0.48883117462691206,
+            "video_info_variance_score": 0.6110007300958455,
+            "video_temporal_entropy_score": 0.48308405505342
+        },
+        "pets_3": {
+            "segment_score": 0.7587528031489978,
+            "video_score": 0.5122355348058667,
+            "segment_dino_score": 0.9136585666223147,
+            "segment_viclip_score": 0.6038470396756809,
+            "video_info_variance_score": 0.6844317637968936,
+            "video_temporal_entropy_score": 0.34003930581483965
+        },
+        "street_16": {
+            "segment_score": 0.6169593482589468,
+            "video_score": 0.35225452902079124,
+            "segment_dino_score": 0.765831882219797,
+            "segment_viclip_score": 0.4680868142980965,
+            "video_info_variance_score": 0.35976786254992604,
+            "video_temporal_entropy_score": 0.3447411954916564
+        },
+        "food_5": {
+            "segment_score": 0.7922861880687437,
+            "video_score": 0.6106862462468751,
+            "segment_dino_score": 0.904479182959558,
+            "segment_viclip_score": 0.6800931931779295,
+            "video_info_variance_score": 0.682312444694179,
+            "video_temporal_entropy_score": 0.5390600477995712
+        },
+        "technology_1": {
+            "segment_score": 0.6388724740639209,
+            "video_score": 0.4352975204331697,
+            "segment_dino_score": 0.7705537530715512,
+            "segment_viclip_score": 0.5071911950562905,
+            "video_info_variance_score": 0.4935382010606934,
+            "video_temporal_entropy_score": 0.3770568398056461
+        },
+        "soap_opera_10": {
+            "segment_score": 0.6985134586464741,
+            "video_score": 0.4282532890756343,
+            "segment_dino_score": 0.8092705418847748,
+            "segment_viclip_score": 0.5877563754081733,
+            "video_info_variance_score": 0.4982767674302585,
+            "video_temporal_entropy_score": 0.3582298107210101
+        },
+        "film_14": {
+            "segment_score": 0.6708856896824908,
+            "video_score": 0.4356117378044615,
+            "segment_dino_score": 0.7857156411971932,
+            "segment_viclip_score": 0.5560557381677886,
+            "video_info_variance_score": 0.5739411984773206,
+            "video_temporal_entropy_score": 0.2972822771316024
+        },
+        "soap_opera_2": {
+            "segment_score": 0.7416167895142065,
+            "video_score": 0.49143256256808954,
+            "segment_dino_score": 0.8805450761395627,
+            "segment_viclip_score": 0.6026885028888503,
+            "video_info_variance_score": 0.5544241617048056,
+            "video_temporal_entropy_score": 0.4284409634313735
+        },
+        "sci_fi_1": {
+            "segment_score": 0.8123280851723228,
+            "video_score": 0.6312824680456105,
+            "segment_dino_score": 0.9397382062898652,
+            "segment_viclip_score": 0.6849179640547804,
+            "video_info_variance_score": 0.7306290485564633,
+            "video_temporal_entropy_score": 0.5319358875347577
+        },
+        "film_2": {
+            "segment_score": 0.6869405401778554,
+            "video_score": 0.47597588119345347,
+            "segment_dino_score": 0.8361722310566297,
+            "segment_viclip_score": 0.5377088492990812,
+            "video_info_variance_score": 0.5487208669058972,
+            "video_temporal_entropy_score": 0.40323089548100977
+        },
+        "local_culture_16": {
+            "segment_score": 0.7657620925476947,
+            "video_score": 0.583102191174287,
+            "segment_dino_score": 0.910332675430541,
+            "segment_viclip_score": 0.6211915096648483,
+            "video_info_variance_score": 0.6485352273397091,
+            "video_temporal_entropy_score": 0.5176691550088648
+        },
+        "marine_9": {
+            "segment_score": 0.6492032275042844,
+            "video_score": 0.41780753973541007,
+            "segment_dino_score": 0.8202359346418909,
+            "segment_viclip_score": 0.4781705203666779,
+            "video_info_variance_score": 0.5005607101804906,
+            "video_temporal_entropy_score": 0.3350543692903295
+        },
+        "space_6": {
+            "segment_score": 0.6750040959982027,
+            "video_score": 0.45163812305256307,
+            "segment_dino_score": 0.8523679416516988,
+            "segment_viclip_score": 0.4976402503447065,
+            "video_info_variance_score": 0.45343411917447884,
+            "video_temporal_entropy_score": 0.4498421269306473
+        },
+        "animation_19": {
+            "segment_score": 0.7896189851089546,
+            "video_score": 0.5208923585468517,
+            "segment_dino_score": 0.9255686806452726,
+            "segment_viclip_score": 0.6536692895726365,
+            "video_info_variance_score": 0.687982278075688,
+            "video_temporal_entropy_score": 0.3538024390180152
+        },
+        "technology_8": {
+            "segment_score": 0.6309374955919189,
+            "video_score": 0.419694215430345,
+            "segment_dino_score": 0.7613758444231424,
+            "segment_viclip_score": 0.5004991467606954,
+            "video_info_variance_score": 0.4547932409038559,
+            "video_temporal_entropy_score": 0.38459518995683417
+        },
+        "food_20": {
+            "segment_score": 0.7343753110957478,
+            "video_score": 0.549594398442447,
+            "segment_dino_score": 0.8363003582033139,
+            "segment_viclip_score": 0.6324502639881818,
+            "video_info_variance_score": 0.6431716786308825,
+            "video_temporal_entropy_score": 0.45601711825401126
+        },
+        "game_17": {
+            "segment_score": 0.7368513074424938,
+            "video_score": 0.7464229707022112,
+            "segment_dino_score": 0.9039998207440012,
+            "segment_viclip_score": 0.5697027941409863,
+            "video_info_variance_score": 0.6873893422931041,
+            "video_temporal_entropy_score": 0.8054565991113182
+        },
+        "minivlog_14": {
+            "segment_score": 0.6756507549751869,
+            "video_score": 0.47189548345565563,
+            "segment_dino_score": 0.80543724692847,
+            "segment_viclip_score": 0.5458642630219039,
+            "video_info_variance_score": 0.6018569989825251,
+            "video_temporal_entropy_score": 0.34193396792878616
+        },
+        "space_12": {
+            "segment_score": 0.7243059844358307,
+            "video_score": 0.4662637419172485,
+            "segment_dino_score": 0.8708090611878202,
+            "segment_viclip_score": 0.5778029076838412,
+            "video_info_variance_score": 0.5610631528198401,
+            "video_temporal_entropy_score": 0.3714643310146569
+        },
+        "film_17": {
+            "segment_score": 0.8201575726744956,
+            "video_score": 0.5889606481031546,
+            "segment_dino_score": 0.9280987791440797,
+            "segment_viclip_score": 0.7122163662049116,
+            "video_info_variance_score": 0.7463667033802346,
+            "video_temporal_entropy_score": 0.43155459282607456
+        },
+        "food_13": {
+            "segment_score": 0.47683954511147086,
+            "video_score": 0.2996029044195646,
+            "segment_dino_score": 0.6408983480981022,
+            "segment_viclip_score": 0.3127807421248396,
+            "video_info_variance_score": 0.3160476835982142,
+            "video_temporal_entropy_score": 0.283158125240915
+        },
+        "street_12": {
+            "segment_score": 0.6457858096431388,
+            "video_score": 0.41702469362385813,
+            "segment_dino_score": 0.8122383397787757,
+            "segment_viclip_score": 0.47933327950750204,
+            "video_info_variance_score": 0.4965309839964942,
+            "video_temporal_entropy_score": 0.33751840325122207
+        },
+        "landscape_2": {
+            "segment_score": 0.693401376381326,
+            "video_score": 0.47314985268613974,
+            "segment_dino_score": 0.8520312049600014,
+            "segment_viclip_score": 0.5347715478026507,
+            "video_info_variance_score": 0.5173231564390544,
+            "video_temporal_entropy_score": 0.4289765489332251
+        },
+        "natural_phenomena_17": {
+            "segment_score": 0.6997898728482327,
+            "video_score": 0.3511621816217079,
+            "segment_dino_score": 0.8434906746184984,
+            "segment_viclip_score": 0.556089071077967,
+            "video_info_variance_score": 0.42834633535412747,
+            "video_temporal_entropy_score": 0.2739780278892884
+        },
+        "street_5": {
+            "segment_score": 0.5939863609217513,
+            "video_score": 0.40382017598192715,
+            "segment_dino_score": 0.7406722710612149,
+            "segment_viclip_score": 0.4473004507822877,
+            "video_info_variance_score": 0.43259574683420887,
+            "video_temporal_entropy_score": 0.37504460512964544
+        },
+        "marine_8": {
+            "segment_score": 0.5522507516493623,
+            "video_score": 0.36294385358021636,
+            "segment_dino_score": 0.7260882561123428,
+            "segment_viclip_score": 0.37841324718638175,
+            "video_info_variance_score": 0.43765802992304237,
+            "video_temporal_entropy_score": 0.28822967723739035
+        },
+        "pets_5": {
+            "segment_score": 0.7241239569509755,
+            "video_score": 0.5037659584472161,
+            "segment_dino_score": 0.9016988224182279,
+            "segment_viclip_score": 0.5465490914837232,
+            "video_info_variance_score": 0.5607170798221606,
+            "video_temporal_entropy_score": 0.44681483707227143
+        },
+        "food_16": {
+            "segment_score": 0.70147407223165,
+            "video_score": 0.5405104806771308,
+            "segment_dino_score": 0.8154235075465948,
+            "segment_viclip_score": 0.5875246369167053,
+            "video_info_variance_score": 0.6228932148392443,
+            "video_temporal_entropy_score": 0.4581277465150172
+        },
+        "technology_3": {
+            "segment_score": 0.5366293504938129,
+            "video_score": 0.37283835837894963,
+            "segment_dino_score": 0.7969844783310706,
+            "segment_viclip_score": 0.2762742226565553,
+            "video_info_variance_score": 0.3441939262648083,
+            "video_temporal_entropy_score": 0.4014827904930909
+        },
+        "space_15": {
+            "segment_score": 0.723230347792106,
+            "video_score": 0.4395005157155316,
+            "segment_dino_score": 0.8599733169450452,
+            "segment_viclip_score": 0.586487378639167,
+            "video_info_variance_score": 0.5821844590385226,
+            "video_temporal_entropy_score": 0.29681657239254067
+        },
+        "film_1": {
+            "segment_score": 0.6525599534678637,
+            "video_score": 0.4652880711269497,
+            "segment_dino_score": 0.8293958385753908,
+            "segment_viclip_score": 0.4757240683603364,
+            "video_info_variance_score": 0.49609451192963416,
+            "video_temporal_entropy_score": 0.43448163032426523
+        },
+        "street_4": {
+            "segment_score": 0.5814810077203018,
+            "video_score": 0.37192142372735176,
+            "segment_dino_score": 0.7582381850166321,
+            "segment_viclip_score": 0.40472383042397136,
+            "video_info_variance_score": 0.3880725084487071,
+            "video_temporal_entropy_score": 0.3557703390059964
+        },
+        "natural_phenomena_2": {
+            "segment_score": 0.3555511514034865,
+            "video_score": 0.15906833466858372,
+            "segment_dino_score": 0.4829774339653044,
+            "segment_viclip_score": 0.22812486884166852,
+            "video_info_variance_score": 0.19251540021207636,
+            "video_temporal_entropy_score": 0.12562126912509108
+        },
+        "food_9": {
+            "segment_score": 0.7348655191339388,
+            "video_score": 0.5293129038890632,
+            "segment_dino_score": 0.855693592382678,
+            "segment_viclip_score": 0.6140374458851998,
+            "video_info_variance_score": 0.6280241588768047,
+            "video_temporal_entropy_score": 0.43060164890132147
+        },
+        "food_7": {
+            "segment_score": 0.7816103310075551,
+            "video_score": 0.5546311472174987,
+            "segment_dino_score": 0.9238430473802814,
+            "segment_viclip_score": 0.6393776146348287,
+            "video_info_variance_score": 0.6271872088997863,
+            "video_temporal_entropy_score": 0.48207508553521106
+        },
+        "pets_9": {
+            "segment_score": 0.8154873130956006,
+            "video_score": 0.5391725373920707,
+            "segment_dino_score": 0.923574522139591,
+            "segment_viclip_score": 0.7074001040516101,
+            "video_info_variance_score": 0.7600727527841625,
+            "video_temporal_entropy_score": 0.3182723219999789
+        },
+        "animation_16": {
+            "segment_score": 0.67936722279831,
+            "video_score": 0.5425656213569804,
+            "segment_dino_score": 0.8562233273881265,
+            "segment_viclip_score": 0.5025111182084935,
+            "video_info_variance_score": 0.5460366257143358,
+            "video_temporal_entropy_score": 0.539094616999625
+        },
+        "space_13": {
+            "segment_score": 0.8250619566075839,
+            "video_score": 0.5223747192781386,
+            "segment_dino_score": 0.933753851118418,
+            "segment_viclip_score": 0.7163700620967496,
+            "video_info_variance_score": 0.6820986888758245,
+            "video_temporal_entropy_score": 0.36265074968045274
+        },
+        "street_7": {
+            "segment_score": 0.49517722118471263,
+            "video_score": 0.23011646914296902,
+            "segment_dino_score": 0.6918851167938733,
+            "segment_viclip_score": 0.298469325575552,
+            "video_info_variance_score": 0.3098666073219557,
+            "video_temporal_entropy_score": 0.15036633096398233
+        },
+        "minivlog_4": {
+            "segment_score": 0.7213758488294202,
+            "video_score": 0.5076198283450601,
+            "segment_dino_score": 0.8943244226386264,
+            "segment_viclip_score": 0.548427275020214,
+            "video_info_variance_score": 0.5392664309765398,
+            "video_temporal_entropy_score": 0.4759732257135806
+        },
+        "technology_13": {
+            "segment_score": 0.7610723188220663,
+            "video_score": 0.7105363843271593,
+            "segment_dino_score": 0.9074256734231619,
+            "segment_viclip_score": 0.6147189642209707,
+            "video_info_variance_score": 0.6942867435429313,
+            "video_temporal_entropy_score": 0.7267860251113871
+        },
+        "minivlog_5": {
+            "segment_score": 0.6758233915349312,
+            "video_score": 0.502239243002055,
+            "segment_dino_score": 0.8427021020312809,
+            "segment_viclip_score": 0.5089446810385816,
+            "video_info_variance_score": 0.5896940582874226,
+            "video_temporal_entropy_score": 0.41478442771668755
+        },
+        "landscape_9": {
+            "segment_score": 0.6555402947838773,
+            "video_score": 0.3726430064069101,
+            "segment_dino_score": 0.7899806567738274,
+            "segment_viclip_score": 0.5210999327939271,
+            "video_info_variance_score": 0.5248075198930306,
+            "video_temporal_entropy_score": 0.22047849292078958
+        },
+        "human_nature_6": {
+            "segment_score": 0.4321961369629582,
+            "video_score": 0.26295662644414364,
+            "segment_dino_score": 0.5801169750374799,
+            "segment_viclip_score": 0.2842752988884365,
+            "video_info_variance_score": 0.29459749671918184,
+            "video_temporal_entropy_score": 0.2313157561691055
+        },
+        "food_3": {
+            "segment_score": 0.6658275262126427,
+            "video_score": 0.5385120814921196,
+            "segment_dino_score": 0.8208664162287492,
+            "segment_viclip_score": 0.5107886361965362,
+            "video_info_variance_score": 0.5610945282752006,
+            "video_temporal_entropy_score": 0.5159296347090385
+        },
+        "sci_fi_13": {
+            "segment_score": 0.783045309167208,
+            "video_score": 0.5066458271899252,
+            "segment_dino_score": 0.9023944199777849,
+            "segment_viclip_score": 0.6636961983566311,
+            "video_info_variance_score": 0.6929772140549476,
+            "video_temporal_entropy_score": 0.32031444032490297
+        },
+        "wildlife_16": {
+            "segment_score": 0.7247829696912513,
+            "video_score": 0.5015489736511085,
+            "segment_dino_score": 0.8360830892719668,
+            "segment_viclip_score": 0.6134828501105359,
+            "video_info_variance_score": 0.6648098566622492,
+            "video_temporal_entropy_score": 0.3382880906399679
+        },
+        "marine_16": {
+            "segment_score": 0.7862568865824651,
+            "video_score": 0.5545027289182461,
+            "segment_dino_score": 0.9194856829171737,
+            "segment_viclip_score": 0.6530280902477564,
+            "video_info_variance_score": 0.7147329966101268,
+            "video_temporal_entropy_score": 0.3942724612263655
+        },
+        "film_15": {
+            "segment_score": 0.7802801080783159,
+            "video_score": 0.5209186763603859,
+            "segment_dino_score": 0.9135091255271106,
+            "segment_viclip_score": 0.6470510906295212,
+            "video_info_variance_score": 0.672537330843386,
+            "video_temporal_entropy_score": 0.369300021877386
+        },
+        "animation_7": {
+            "segment_score": 0.7287663334306524,
+            "video_score": 0.5328612363439666,
+            "segment_dino_score": 0.881167492622339,
+            "segment_viclip_score": 0.5763651742389658,
+            "video_info_variance_score": 0.6094062461112905,
+            "video_temporal_entropy_score": 0.45631622657664284
+        },
+        "street_8": {
+            "segment_score": 0.6498278652488978,
+            "video_score": 0.44044768998511186,
+            "segment_dino_score": 0.8287073458893973,
+            "segment_viclip_score": 0.4709483846083984,
+            "video_info_variance_score": 0.4857528109466833,
+            "video_temporal_entropy_score": 0.3951425690235404
+        },
+        "technology_7": {
+            "segment_score": 0.5811010657602792,
+            "video_score": 0.33845491373428643,
+            "segment_dino_score": 0.8076822807616787,
+            "segment_viclip_score": 0.3545198507588797,
+            "video_info_variance_score": 0.39430747001279554,
+            "video_temporal_entropy_score": 0.28260235745577733
+        },
+        "game_11": {
+            "segment_score": 0.7319213419670338,
+            "video_score": 0.5269828783915528,
+            "segment_dino_score": 0.8805569150897478,
+            "segment_viclip_score": 0.5832857688443198,
+            "video_info_variance_score": 0.6539511312209587,
+            "video_temporal_entropy_score": 0.40001462556214684
+        },
+        "wildlife_15": {
+            "segment_score": 0.7757055734598449,
+            "video_score": 0.532959069825595,
+            "segment_dino_score": 0.9207035108095608,
+            "segment_viclip_score": 0.630707636110129,
+            "video_info_variance_score": 0.7107681701988553,
+            "video_temporal_entropy_score": 0.3551499694523348
+        },
+        "game_10": {
+            "segment_score": 0.7084670626259592,
+            "video_score": 0.4815909627941072,
+            "segment_dino_score": 0.87341900485239,
+            "segment_viclip_score": 0.5435151203995283,
+            "video_info_variance_score": 0.5463455340450535,
+            "video_temporal_entropy_score": 0.4168363915431609
+        },
+        "film_19": {
+            "segment_score": 0.8023520744812584,
+            "video_score": 0.6961230520079333,
+            "segment_dino_score": 0.9301469979419644,
+            "segment_viclip_score": 0.6745571510205524,
+            "video_info_variance_score": 0.726986494957818,
+            "video_temporal_entropy_score": 0.6652596090580487
+        },
+        "street_2": {
+            "segment_score": 0.6969195605618828,
+            "video_score": 0.46946678356283017,
+            "segment_dino_score": 0.8476793075898241,
+            "segment_viclip_score": 0.5461598135339413,
+            "video_info_variance_score": 0.5280906127082339,
+            "video_temporal_entropy_score": 0.41084295441742646
+        },
+        "game_16": {
+            "segment_score": 0.7396146819344744,
+            "video_score": 0.5417105202369897,
+            "segment_dino_score": 0.90126886120523,
+            "segment_viclip_score": 0.577960502663719,
+            "video_info_variance_score": 0.5571476011287244,
+            "video_temporal_entropy_score": 0.5262734393452551
+        },
+        "minivlog_12": {
+            "segment_score": 0.79422979781705,
+            "video_score": 0.5916768700691497,
+            "segment_dino_score": 0.9213998649523735,
+            "segment_viclip_score": 0.6670597306817266,
+            "video_info_variance_score": 0.6492522306990025,
+            "video_temporal_entropy_score": 0.5341015094392969
+        },
+        "local_culture_6": {
+            "segment_score": 0.8064326448288192,
+            "video_score": 0.5978768855255734,
+            "segment_dino_score": 0.9284749263953186,
+            "segment_viclip_score": 0.6843903632623197,
+            "video_info_variance_score": 0.7186747072296354,
+            "video_temporal_entropy_score": 0.4770790638215112
+        },
+        "space_2": {
+            "segment_score": 0.8232337851097399,
+            "video_score": 0.4737867202042308,
+            "segment_dino_score": 0.9206736676714576,
+            "segment_viclip_score": 0.7257939025480221,
+            "video_info_variance_score": 0.7130359807285418,
+            "video_temporal_entropy_score": 0.2345374596799198
+        },
+        "film_20": {
+            "segment_score": 0.7437632271969322,
+            "video_score": 0.5309463854312522,
+            "segment_dino_score": 0.8870305783243199,
+            "segment_viclip_score": 0.6004958760695446,
+            "video_info_variance_score": 0.6296919390039004,
+            "video_temporal_entropy_score": 0.43220083185860403
+        },
+        "local_culture_17": {
+            "segment_score": 0.8096299084096283,
+            "video_score": 0.596718830020954,
+            "segment_dino_score": 0.9276946293007676,
+            "segment_viclip_score": 0.6915651875184892,
+            "video_info_variance_score": 0.710954869191594,
+            "video_temporal_entropy_score": 0.4824827908503142
+        },
+        "sci_fi_15": {
+            "segment_score": 0.7856260260998771,
+            "video_score": 0.6235779703066313,
+            "segment_dino_score": 0.926233095314213,
+            "segment_viclip_score": 0.6450189568855412,
+            "video_info_variance_score": 0.7140396820400996,
+            "video_temporal_entropy_score": 0.533116258573163
+        },
+        "space_8": {
+            "segment_score": 0.779801125861633,
+            "video_score": 0.4899202503756173,
+            "segment_dino_score": 0.8972572283307256,
+            "segment_viclip_score": 0.6623450233925403,
+            "video_info_variance_score": 0.6359270919306549,
+            "video_temporal_entropy_score": 0.34391340882057975
+        },
+        "minivlog_2": {
+            "segment_score": 0.7746947133038182,
+            "video_score": 0.5584025846809324,
+            "segment_dino_score": 0.9161098560494226,
+            "segment_viclip_score": 0.6332795705582139,
+            "video_info_variance_score": 0.6544470982989287,
+            "video_temporal_entropy_score": 0.46235807106293625
+        },
+        "pets_1": {
+            "segment_score": 0.49253365212368694,
+            "video_score": 0.3333935438705368,
+            "segment_dino_score": 0.6564086015898105,
+            "segment_viclip_score": 0.3286587026575634,
+            "video_info_variance_score": 0.38358416128303874,
+            "video_temporal_entropy_score": 0.2832029264580349
+        },
+        "landscape_3": {
+            "segment_score": 0.6871949575555568,
+            "video_score": 0.41819981041555115,
+            "segment_dino_score": 0.8569356030647836,
+            "segment_viclip_score": 0.5174543120463301,
+            "video_info_variance_score": 0.45479639384832105,
+            "video_temporal_entropy_score": 0.38160322698278126
+        },
+        "game_3": {
+            "segment_score": 0.7308053289257987,
+            "video_score": 0.6165790160179965,
+            "segment_dino_score": 0.8907216595863842,
+            "segment_viclip_score": 0.5708889982652134,
+            "video_info_variance_score": 0.6070970681115341,
+            "video_temporal_entropy_score": 0.626060963924459
+        },
+        "landscape_14": {
+            "segment_score": 0.7212623720487771,
+            "video_score": 0.4607114502039621,
+            "segment_dino_score": 0.758056306235716,
+            "segment_viclip_score": 0.6844684378618382,
+            "video_info_variance_score": 0.6480804197555996,
+            "video_temporal_entropy_score": 0.2733424806523246
+        },
+        "film_9": {
+            "segment_score": 0.6547371734626847,
+            "video_score": 0.4725394153319037,
+            "segment_dino_score": 0.837247710014892,
+            "segment_viclip_score": 0.4722266369104774,
+            "video_info_variance_score": 0.4879748338871196,
+            "video_temporal_entropy_score": 0.4571039967766878
+        },
+        "human_nature_10": {
+            "segment_score": 0.6893516430669968,
+            "video_score": 0.43531905538307775,
+            "segment_dino_score": 0.8547176081422768,
+            "segment_viclip_score": 0.5239856779917168,
+            "video_info_variance_score": 0.5831116538803961,
+            "video_temporal_entropy_score": 0.2875264568857594
+        },
+        "animation_12": {
+            "segment_score": 0.7805450803482988,
+            "video_score": 0.6059172995227439,
+            "segment_dino_score": 0.9093218269607101,
+            "segment_viclip_score": 0.6517683337358876,
+            "video_info_variance_score": 0.6535840105387245,
+            "video_temporal_entropy_score": 0.5582505885067632
+        },
+        "minivlog_1": {
+            "segment_score": 0.6281251426264786,
+            "video_score": 0.3171914179351054,
+            "segment_dino_score": 0.7274146461711459,
+            "segment_viclip_score": 0.5288356390818112,
+            "video_info_variance_score": 0.3584833967491369,
+            "video_temporal_entropy_score": 0.27589943912107395
+        },
+        "street_6": {
+            "segment_score": 0.5648175765619484,
+            "video_score": 0.38396585829305196,
+            "segment_dino_score": 0.7687636067010403,
+            "segment_viclip_score": 0.36087154642285657,
+            "video_info_variance_score": 0.37149010106135644,
+            "video_temporal_entropy_score": 0.39644161552474744
+        },
+        "marine_1": {
+            "segment_score": 0.6908384660589478,
+            "video_score": 0.473177826897711,
+            "segment_dino_score": 0.834945240444117,
+            "segment_viclip_score": 0.5467316916737787,
+            "video_info_variance_score": 0.5566813720324532,
+            "video_temporal_entropy_score": 0.3896742817629688
+        },
+        "game_18": {
+            "segment_score": 0.7075647249580137,
+            "video_score": 0.5097580053018753,
+            "segment_dino_score": 0.8123998339139339,
+            "segment_viclip_score": 0.6027296160020934,
+            "video_info_variance_score": 0.6192389488523895,
+            "video_temporal_entropy_score": 0.400277061751361
+        },
+        "sports_9": {
+            "segment_score": 0.6035248116876846,
+            "video_score": 0.3740900443384564,
+            "segment_dino_score": 0.7850296706656305,
+            "segment_viclip_score": 0.4220199527097388,
+            "video_info_variance_score": 0.38502762403802665,
+            "video_temporal_entropy_score": 0.36315246463888606
+        },
+        "local_culture_11": {
+            "segment_score": 0.5918277188835639,
+            "video_score": 0.558094325627603,
+            "segment_dino_score": 0.7831071943074029,
+            "segment_viclip_score": 0.4005482434597248,
+            "video_info_variance_score": 0.4787632631318647,
+            "video_temporal_entropy_score": 0.6374253881233412
+        },
+        "space_3": {
+            "segment_score": 0.6600978084604563,
+            "video_score": 0.4865095789082119,
+            "segment_dino_score": 0.7478642833879525,
+            "segment_viclip_score": 0.57233133353296,
+            "video_info_variance_score": 0.5651959815248818,
+            "video_temporal_entropy_score": 0.40782317629154197
+        },
+        "wildlife_17": {
+            "segment_score": 0.5254611175844519,
+            "video_score": 0.33426715902793175,
+            "segment_dino_score": 0.7685067305831919,
+            "segment_viclip_score": 0.2824155045857121,
+            "video_info_variance_score": 0.4157790707488549,
+            "video_temporal_entropy_score": 0.2527552473070086
+        },
+        "film_13": {
+            "segment_score": 0.7054073755763903,
+            "video_score": 0.4722154860184258,
+            "segment_dino_score": 0.825150750697926,
+            "segment_viclip_score": 0.5856640004548546,
+            "video_info_variance_score": 0.5750836494349056,
+            "video_temporal_entropy_score": 0.3693473226019459
+        },
+        "landscape_13": {
+            "segment_score": 0.6603879777683852,
+            "video_score": 0.4144117954121765,
+            "segment_dino_score": 0.7982351283467618,
+            "segment_viclip_score": 0.5225408271900086,
+            "video_info_variance_score": 0.6070113097047972,
+            "video_temporal_entropy_score": 0.22181228111955575
+        },
+        "wildlife_2": {
+            "segment_score": 0.5977154209838493,
+            "video_score": 0.3526918140746431,
+            "segment_dino_score": 0.8022967555325671,
+            "segment_viclip_score": 0.39313408643513165,
+            "video_info_variance_score": 0.4677999639962679,
+            "video_temporal_entropy_score": 0.23758366415301835
+        }
+    }
+}

@@ -1,0 +1,908 @@
+{
+    "sample_scores": [
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (runners, teams A/B/C), complex interactions (handoffs, overtaking, chasing), temporal progression, and emotional states (determination, nervousness)."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative with multiple sequential events, causal relationships between actions, and hierarchical description of race phases and team performances."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong temporal dynamics with specific race phases, consistent character/team continuity requirements, and implicit athletic/sports aesthetic constraints."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (teams, players, positions), complex interactions (passes, shots, defensive plays), temporal progression, and detailed game dynamics with cause-effect relationships."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative with hierarchical structure (multiple game phases), chronological sequencing, causal relationships between actions, and rich scene transitions throughout the match."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong temporal dynamics with specific game actions, consistency requirements for team identities and ball movement, and implicit technical constraints (camera angles for different plays like corner kicks and penalty shots)."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 8,
+                "explanation": "Multiple entities (runners from two teams), complex temporal interactions, emotional states (feeling unwell, determination), and competitive dynamics throughout the narrative."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Extensive narrative structure with multiple temporal phases, causal relationships, and detailed progression of events across different race segments and kilometer marks."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong temporal dynamics with specific distance markers (25km, 30km, 35km, 200m), action sequences, and consistency requirements for character identity and race progression."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 8,
+                "explanation": "Multiple entities (three team runners), complex temporal interactions and strategic behaviors, psychological states (willpower, gritting teeth), and dynamic race progression with cause-effect relationships."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Extensive narrative with chronological progression, multiple causal relationships, nested actions across multiple laps, and detailed sequence of events with strategic explanations."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong temporal dynamics with specific lap-by-lap progression, character consistency requirements, action sequencing, and explicit distance measurement (50 meters) for precise timing."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple teams and player roles, complex game actions and interactions, temporal progression with cause-effect relationships, and specific game events with strategic implications."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Narrative structure with chronological progression, multiple quarters/scenes, complex logical relations (tactical adjustments, injury consequences), and rich temporal sequencing."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong temporal dynamics with quarter-by-quarter progression, specific game actions (three-pointers, fast breaks), scoring constraints (1-point victory), and implied sports cinematography requirements."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 8,
+                "explanation": "Multiple entities (Team A, Team B, players), dynamic interactions (kills, smashes, net control), temporal progression through match phases, and competitive relationships between teams."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Complex narrative structure with chronological progression through three sets, cause-effect relationships, match statistics integration, and detailed play-by-play description."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Specific sports terminology (serving quality, smashes, net control), temporal dynamics of match progression, implied athletic action sequences, and explicit numeric scoring constraints."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 8,
+                "explanation": "Multiple entities (Team A, Team B) with complex interactions, numerous actions (serving, blocking, smashing), and temporal progression across multiple sets with changing dynamics."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Extensive narrative structure with chronological progression, causal relationships between actions, multiple nested game phases, and detailed match outcome description."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong temporal dynamics across multiple sets, specific sports actions requiring accurate depiction, numerical score constraints (25-23, 15-12), and consistency in team identity throughout the narrative."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 7,
+                "explanation": "Multiple entities (three teams) with dynamic interactions, temporal progression, and competitive relationships throughout the race narrative."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Complex narrative structure with sequential events, causal relationships between race segments, and detailed progression through multiple stages of the race."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Strong temporal dynamics with specific race segments (downhill/uphill), consistent character/team continuity requirements, and implied athletic/sports thematic constraints."
+            },
+            "average_complexity": 7.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (girl, turtle, guardian spirit, beast, god of lightning, guards, sorcerer), five distinct artifacts with attributes, complex narrative relationships and sequential interactions across multiple settings."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Extremely long and dense narrative with hierarchical structure (five sequential quests), complex logical progression with causality, and multiple detailed sub-scenes within one overarching story."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative and thematic constraints (adventure/fantasy genre), multiple specific action sequences, and consistency requirements for character and artifact continuity throughout the entire journey."
+            },
+            "average_complexity": 8.333333333333334
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (apprentice, witch, elf guardian), five distinct rune types, complex narrative with sequential interactions and transformations."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, multi-paragraph narrative with hierarchical structure (five sequential quests), causal relationships, and temporal progression."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong fantasy genre constraints, specific environmental settings (fire land, ice lake, forest, desert, tower), and narrative consistency requirements across multiple scenes."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (5 warriors, demon king, 4 guardians), complex attributes (legendary artifacts with specific origins), detailed interactions and sequential narrative with cause-effect relationships."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, highly structured narrative with parallel sub-stories, temporal sequencing, and hierarchical organization of multiple quests within an overarching plot."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong thematic constraints (fantasy epic), specific location descriptions, sequential temporal dynamics, and consistency requirements for character and artifact continuity throughout the narrative."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (sorcerer, volcanic beast, elf), five distinct locations, five magical crystals with specific properties, complex narrative progression with multiple interactions and achievements."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, structured narrative with sequential progression through five distinct quests, each with specific challenges and outcomes, creating a rich hierarchical story structure."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong thematic constraints (magical fantasy genre), specific environmental settings (volcano, snow kingdom, celestial tower, forest, desert), and narrative consistency requirements across multiple scenes."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (adventurer, five different mythical beings), complex attributes and interactions, sequential narrative with cause-effect relationships, and abstract concepts (riddles, trials, symbols)."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, structured narrative with hierarchical progression through five distinct locations and challenges, clear temporal sequencing, and multiple nested sub-elements within each trial."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative and thematic constraints (fantasy adventure genre), consistent character identity throughout multiple scenes, implied stylistic elements (mythical creatures, elemental themes), and temporal progression requirements."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (hero, gods, monsters), complex attributes (wisdom, courage, power of nature), abstract concepts (realms, keys, world's power), and sequential interactions across five distinct realms."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative with hierarchical structure (five sequential quests), causal relationships between actions, and rich scene descriptions across multiple settings."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative constraints requiring consistent character identity, specific sequential actions, and thematic consistency across five distinct fantasy realms with different challenges."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 8,
+                "explanation": "Multiple entities (adventurer, five stars, kingdom), complex narrative with sequential interactions, abstract concepts (legend, power, riddle), and explicit relationships between locations and celestial objects."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Extremely dense narrative structure with five sequential quests, hierarchical description of different environments, strong logical progression and causality, and rich scene transitions."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Strong thematic constraints (fantasy adventure genre), multiple distinct environmental settings requiring consistency, and narrative progression with specific sequence of actions and outcomes."
+            },
+            "average_complexity": 7.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (girl, key, door, books, witch, cookies, mirror, seed, tree), complex attributes (ancient time key, magic cookies, unrecognizable reflection), abstract concepts (time manipulation, alternate reality), and progressive narrative relationships."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Extensive narrative structure with temporal progression across multiple days, hierarchical descriptions of different rooms/experiences, and complex logical relations culminating in a philosophical revelation."
+            },
+            "control_complexity": {
+                "score": 8,
+                "explanation": "Strong thematic constraints (fantasy/magical realism), temporal dynamics across multiple scenes, consistency requirements for character identity, and specific environmental details that must be maintained throughout the narrative."
+            },
+            "average_complexity": 8.666666666666666
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (girl, invisible friend, fox, lake), complex temporal progression across five nights, abstract concepts (destiny, guardian), and metaphorical transformations."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Extremely dense narrative with hierarchical structure (five sequential nights), complex causality, and rich scene transitions with multiple settings."
+            },
+            "control_complexity": {
+                "score": 8,
+                "explanation": "Strong temporal constraints (specific nightly progression), atmospheric conditions (moonlight, glowing footprints), metaphorical transformations, and narrative consistency requirements across multiple scenes."
+            },
+            "average_complexity": 8.666666666666666
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple complex entities (girl, old man, flute), deep metaphorical concepts (soul's voice, true language), emotional transformations, and magical realism elements with cause-effect relationships across temporal progression."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Extremely dense narrative with five distinct temporal stages, complex causality, character development arc, and rich scene transitions between market, stream, and emotional transformations."
+            },
+            "control_complexity": {
+                "score": 8,
+                "explanation": "Strong narrative continuity requirements, magical realism style constraints, emotional tone control (calming effect), and specific object consistency (silver flute) across multiple temporal stages."
+            },
+            "average_complexity": 8.666666666666666
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (painter, figure/girl), complex temporal progression across five days, abstract concepts (dreams, unfulfilled desires, existence/non-existence), and deep psychological/metaphysical relationships."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Extremely dense narrative structure with five sequential temporal phases, nested story elements, causal relationships between days, and complex logical progression from observation to metaphysical realization."
+            },
+            "control_complexity": {
+                "score": 8,
+                "explanation": "Strong temporal constraints (five-day structure), specific setting (ancient city, studio), narrative continuity requirements, and complex metaphysical transitions (painting coming to life, reality/dream ambiguity) that demand precise execution."
+            },
+            "average_complexity": 8.666666666666666
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (boy, letter, book, map, castle, clock) with complex relationships, abstract concepts (time perception, world-changing secret), and temporal progression across five days."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Extremely dense narrative structure with sequential timeline, causal relationships between events, and nested story elements across multiple temporal stages."
+            },
+            "control_complexity": {
+                "score": 8,
+                "explanation": "Strong narrative constraints requiring temporal consistency, specific object continuity (book, map, clock), and complex mechanical interactions with symbolic meaning."
+            },
+            "average_complexity": 8.666666666666666
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities with complex relationships (man, cabin, seasons, time loop), abstract concepts (temporal paradox, psychological test), and evolving narrative progression."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Highly structured chronological narrative with five distinct temporal stages, nested causal relationships, and complex logical progression through time."
+            },
+            "control_complexity": {
+                "score": 8,
+                "explanation": "Strong temporal dynamics (time loop mechanics), environmental consistency requirements (unchanging seasons), and narrative constraints (psychological transformation arc)."
+            },
+            "average_complexity": 8.666666666666666
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (artist, sculpture, living person), complex temporal progression, abstract concepts (lost memory, unresolved inner struggles), and deep metaphorical relationships between restoration and psychological healing."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Extremely dense narrative with five distinct temporal stages, causal progression, and layered metaphorical meaning that builds upon each sequential day's events."
+            },
+            "control_complexity": {
+                "score": 8,
+                "explanation": "Strong narrative constraints with specific temporal sequencing, transformation requirements (stone to living person), emotional tone, and metaphorical consistency throughout the multi-day progression."
+            },
+            "average_complexity": 8.666666666666666
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (child, tree, animals, people), complex emotional and metaphysical concepts (loneliness, understanding, guardianship), evolving relationships and interactions across time."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Extremely dense narrative with five distinct temporal stages, hierarchical progression of events, and complex causal relationships between days."
+            },
+            "control_complexity": {
+                "score": 8,
+                "explanation": "Strong narrative continuity requirements across five sequential scenes, specific sensory details (warm energy, strange fragrance, fresh air), and emotional/abstract constraints that must be visually represented."
+            },
+            "average_complexity": 8.666666666666666
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (Little Red Riding Hood, wolf, grandmother, letters), complex attributes (cunning, sick, ancient tree hollow), metaphorical concepts (secrets, deception), and intricate narrative relationships with character development."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Extensive narrative with multiple sequential events, causal relationships, nested story elements (backstory through letters), and rich scene transitions between forest path, tree hollow, and grandmother's house."
+            },
+            "control_complexity": {
+                "score": 8,
+                "explanation": "Strong narrative consistency requirements, temporal sequencing of multiple plot points, implied fairy tale style, and specific environmental details (dark forest, ancient tree hollow) that constrain the visual representation."
+            },
+            "average_complexity": 8.666666666666666
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple characters with distinct attributes, sequential interactions, metaphorical meaning (patience/effort lesson), and complex narrative relationships."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative with temporal progression, causal relationships, multiple scenes, and hierarchical story structure with beginning, middle, and end."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Implied narrative/storybook style, requires character consistency, sequential action coherence, and specific object properties (sturdy brick vs weak straw/wood)."
+            },
+            "average_complexity": 7.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (Sleeping Beauty, evil witch, king, queen, fairies, prince), complex relationships (cursing, prophesying, spell-casting, awakening), and temporal progression spanning centuries."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative with multiple sequential events, causal relationships, and hierarchical story structure with beginning, middle, and end."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Strong narrative constraints requiring specific story beats, character interactions, and temporal progression, though no explicit technical or stylistic specifications."
+            },
+            "average_complexity": 7.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (pirate captain, crew, treasure, ship, map, chest), complex narrative progression across five days, abstract concepts (final wish, life's purpose), and evolving character motivations."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, multi-paragraph narrative with temporal sequencing, causal relationships between events, and layered storytelling with a complete narrative arc."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative constraints requiring temporal consistency, character continuity, environmental details (island, storm, sea), and emotional/thematic progression throughout the multi-day sequence."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple characters (Snow White, queen, seven dwarfs, prince) with complex relationships, motivations (jealousy, revenge), and sequential interactions spanning multiple narrative events."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, dense narrative with temporal progression, causal relationships (betrayal → revenge), and multiple scene transitions (forest → palace). Complete story arc with beginning, middle, and end."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Strong narrative consistency requirements, character identity preservation, and sequential action continuity. Implied fairy tale style but no explicit technical parameters."
+            },
+            "average_complexity": 7.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities with complex relationships (duck family, other ducklings, swans), emotional states (loneliness, sadness), abstract concepts (rejection, self-discovery, transformation), and metaphorical journey of identity."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Narrative structure with temporal progression (birth, rejection, journey, winter, spring, transformation), causal relationships, and layered emotional arc spanning multiple scenes and time periods."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative and emotional constraints requiring consistent character identity through transformation, seasonal changes, emotional tone shifts, and specific story progression with moral conclusion."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple complex entities (Cinderella, stepmother, stepsisters, fairy godmother, prince), rich attributes and interactions, metaphorical elements of transformation and liberation, and evolving relationships throughout the narrative."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Extensive narrative with multiple sequential events, causal relationships, temporal progression, and a complete story arc with character development and resolution."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative and thematic constraints (fairy tale setting, character identities, specific objects like glass slippers), temporal sequence of events, and consistency requirements for character continuity throughout the story."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (girl, ghost, townspeople, wizard), complex narrative with character development, backstory (cursed princess), and evolving relationships across time."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Complete narrative arc with multiple scenes, temporal progression, causality, and layered storytelling with embedded history and resolution."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Strong narrative and thematic constraints (fantasy/mystery genre), character transformation requirements, and consistency needed across multiple story elements."
+            },
+            "average_complexity": 7.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities with complex relationships (warrior, family, enemy kingdom, treasure, various forces). Rich narrative with character development, abstract concepts (fate, honor, wisdom), and metaphorical meaning about power vs. virtue."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Complete narrative arc with multiple sequential events, causal relationships, and character transformation. Dense description spanning different settings (swamps, mountains, home) with temporal progression."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Strong narrative and thematic constraints requiring consistent character identity, emotional tone, and story coherence. Implied fantasy/adventure genre styling, though no explicit technical parameters."
+            },
+            "average_complexity": 7.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (prince, princess, kingdom, dark magic, relic), complex relationships and interactions, abstract concepts (curse, wisdom, trials), and narrative progression with cause-effect relationships."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with multiple sequential events, hierarchical storytelling (discovery, decision, action, resolution), and rich scene transitions with logical causality."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Strong thematic constraints (fantasy, dark magic kingdom), implied stylistic elements, and narrative consistency requirements for character identities and story continuity."
+            },
+            "average_complexity": 7.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (villagers, archaeologist, ghosts/deities), complex relationships and interactions, abstract concepts (legends, evil forces, rebellion), and narrative transformation with character development."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression, causal relationships (fear → investigation → discovery → transformation), and multiple nested story elements with logical sequencing."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative and thematic constraints (mystery, transformation arc), implied visual style (ancient temple, supernatural elements), and consistency requirements for character identity and transformation."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 8,
+                "explanation": "Multiple entities (guardian, Volcano God, mysterious enemy), abstract concepts (legend, immortal power, trial), and complex relationships including a narrative arc with character development and conflict resolution."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with hierarchical storytelling, temporal progression, causality (trial leads to decision leads to outcome), and rich scene descriptions spanning multiple settings."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Strong thematic constraints (legendary/mythological setting), implied cinematic style, temporal narrative progression, and consistency requirements for character and environment continuity throughout the story."
+            },
+            "average_complexity": 7.333333333333333
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (Allen, father, cat, illusions), complex narrative with character development, metaphorical concepts (wisdom/courage tests, self-illusion), and evolving relationships throughout the story."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Extensive narrative structure with temporal progression, hierarchical levels, causal relationships, character arc, and multiple scene transitions across five distinct stages."
+            },
+            "control_complexity": {
+                "score": 8,
+                "explanation": "Strong narrative constraints requiring character consistency, specific plot progression, thematic elements (ancient maze, illusions), and emotional storytelling with a twist ending."
+            },
+            "average_complexity": 8.666666666666666
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (Lily, light, observatory, time machine, ancestors, disaster), complex attributes (astronomy enthusiast, mysterious, ancient), and sophisticated narrative relationships including causality and temporal paradoxes."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with multiple sequential events, temporal transitions, and layered storytelling with clear beginning, middle, and end progression."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong temporal dynamics (time travel sequences), consistency requirements for character identity, environmental transitions between time periods, and implied cinematic storytelling approach."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (Emily, guardian, creatures, civilizations), complex relationships (curiosity-driven exploration, revelation of secrets), abstract concepts (legends, mystery, humanity's future), and metaphorical elements (rainbow bridge as portal)."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Narrative structure with temporal progression, multiple scene transitions (town → bridge → city → return), causal relationships (curiosity leads to discovery), and rich world-building with layered descriptions."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative constraints requiring visual storytelling, specific character identity (young artist), environmental conditions (after rain), and consistency in depicting both real and mystical worlds with coherent transitions."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 8,
+                "explanation": "Multiple entities (Oscar, mother, fairies, violet flower), complex attributes (mystical, healing), narrative relationships, and abstract concepts (pure hearts, cherish life)."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with multiple scenes (grasslands, mountains, fairy village, home), temporal progression, and causal relationships between events."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Strong narrative and thematic constraints (fantasy/magical realism genre), specific setting requirements, and consistency needed for character and object continuity throughout the story."
+            },
+            "average_complexity": 7.333333333333333
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (Princess Elsa, wizard, kingdom), complex narrative with cause-effect relationships, abstract concepts (curse, magical powers), and multiple locations with specific challenges."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression, multiple nested story elements, and complex logical relationships between events and locations."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative constraints requiring consistent character identity, specific environmental settings (glaciers, volcanoes, etc.), and temporal progression with clear beginning-middle-end structure."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (Ella, friends, Star Guardian, meteors), complex relationships and interactions, abstract concepts (wishes, exiled stars, promise), and narrative progression with cause-effect relationships."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, narrative-rich prompt with temporal progression, multiple scenes (mountaintop, journey, resolution), and layered storytelling with logical causality and transformation of elements."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative constraints requiring sequential storytelling, specific atmospheric conditions (night, falling stars), character consistency, and metaphorical/symbolic elements that must be visually represented."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (Lucas, fire dragon, giant beasts, dragon scholar), complex narrative with sequential events, abstract concepts (trials, legacy, riddle), and character development with moral choice."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal sequencing, multiple nested scenes (three distinct trials), causal relationships between events, and rich world-building elements."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong thematic constraints (fantasy adventure genre), implied cinematic storytelling, character consistency requirements, and specific narrative progression with clear beginning, middle, and end."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 8,
+                "explanation": "Multiple entities (princess, dragon, kingdom, lotus), rich attributes (mysterious Flame Mountain, scorching desert, towering volcano), metaphorical concepts (lotus representing vows), and complex narrative relationships."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with multiple sequential events (journey, battle, return), hierarchical storytelling, and causal relationships between actions and outcomes."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Strong narrative and thematic constraints (fantasy kingdom setting, battle scene, specific environmental elements), though lacks explicit technical camera or style specifications."
+            },
+            "average_complexity": 7.333333333333333
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (archaeologist, raiders, symbols, artifact, curse, conspiracy), rich attributes (mysterious ancient tomb, strange symbols, forbidden areas, powerful gust), complex narrative relationships and abstract concepts (curse, conspiracy, power to change history)."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with multiple sequential events, causal relationships (traps leading to danger, artifact causing wind), and hierarchical story elements with beginning, middle, and end."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong genre constraints (adventure/archaeological mystery), environmental details (ancient tomb setting), temporal progression through multiple events, and consistency requirements for character and artifact continuity."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (tomb, raiders, Li Yang, wooden box, treasure, relics, gods), complex attributes (ancient, abandoned, legendary), abstract concepts (curses, control of life/death), and rich narrative relationships/interactions."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative with temporal progression, multiple scenes (entry, discovery, darkness, revelation, decision, consequence), and causal relationships between events."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong thematic constraints (ancient tomb, treasure hunting), specific narrative requirements (lighting change from lit to darkness), character continuity, and supernatural/mythological elements that require consistent visual representation."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 8,
+                "explanation": "Multiple entities (tomb raiders, dragon bone structure, ancient dragon god, Captain Old Li, evil force), complex attributes and relationships, abstract concepts (legend, seal, imprisonment), and narrative progression."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal progression, causal relationships (action-consequence), nested descriptions, and multiple scene elements with logical sequencing."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Strong thematic constraints (ancient tomb, dragon mythology), implied cinematic style, temporal dynamics (discovery, activation, progression), and narrative consistency requirements."
+            },
+            "average_complexity": 7.333333333333333
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (tomb raiders, Captain Wang Kai, stone tablet, totems, monster), complex attributes (blood-red, ancient sorcery), abstract concepts (myth, hallucinations, evil spirits), and dynamic narrative relationships with cause-effect progression."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, dense narrative with multiple sequential events, causal relationships (breaking tablet → consequences), and rich scene descriptions with temporal progression and psychological elements."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong thematic constraints (ancient tomb exploration, supernatural horror), specific lighting conditions (blood-red glow), atmospheric requirements (heavy, suffocating air), and narrative consistency needed for the unfolding story."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (Huang Fei, team, spirits), complex attributes (forgotten tomb, strange symbols, vast underground lake), metaphorical concepts (realm of the dead), and evolving relationships/interactions throughout narrative."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, dense narrative with hierarchical progression (entry → discovery → realization → consequence), multiple scene transitions, and causal relationships between actions and outcomes."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong thematic constraints (tomb raiding adventure, supernatural horror), implied cinematic atmosphere, temporal progression with cause-effect sequence, and consistency requirements for character identity and environmental continuity."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (team, tomb, king, souls, captain), complex relationships (warning, inheritance, consequences), abstract concepts (underworld rule, magical sealing), and narrative progression."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative with temporal progression, causal relationships (warning → consequences → realization → decision), and multiple scene transitions (entering → discovering → unraveling → revealing)."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong thematic constraints (ancient tomb, mystical magic, underworld mythology), atmospheric requirements (rising souls, underworld scenes), and narrative consistency needed for character actions and consequences."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (raiders, jade box, jade stone, evil spirit), rich attributes (ancient tomb, mystical symbols, malevolent spirit), complex temporal sequence, and abstract metaphysical concepts (sealing power, endless darkness)."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Narrative-driven structure with multiple sequential events, causal relationships (opening box triggers mist, storm accompanies awakening), and layered scene descriptions with temporal progression."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong atmospheric constraints (ancient tomb setting, eerie sounds, violent storm), supernatural thematic elements, and specific narrative continuity requirements for the sequence of events."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (raiders, Xiao Wang, mirror, spirits), complex attributes (shiny copper, twisted visions), abstract concepts (future, death, sanity), and deep narrative relationships including causality and revelation."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, dense narrative with temporal progression, multiple events, causal chains, and layered storytelling with beginning, middle, and end structure."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative constraints (specific story progression), thematic requirements (tomb setting, supernatural elements), and temporal dynamics (visions changing over time, final destruction scene)."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (raiders, statues, Captain Zhao Fei, treasure), complex relationships (discovery, study, activation, realization, destruction), abstract concepts (elemental power, balance, catastrophe), and narrative progression."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with temporal sequence, causal relationships (if-then condition), and layered scene descriptions with multiple events and consequences."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong thematic constraints (ancient tomb, elemental magic), narrative progression requirements, and consistency needed for character actions and environmental effects."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (raiders, coffin, corpse, evil spirit), complex attributes (ancient royal tomb, perfectly preserved corpse, invisible evil spirit), metaphorical concepts (prophecy, curse), and dynamic narrative interactions with causality."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Long, dense narrative with multiple sequential events, causal relationships (dismissal leads to consequences), temporal progression, and rich scene description with multiple sub-elements."
+            },
+            "control_complexity": {
+                "score": 8,
+                "explanation": "Strong narrative constraints requiring specific sequence of events, atmospheric conditions (foul stench), transformation effects (reanimation), action sequences (attacking, fending off), and consistent environmental changes (tomb collapse)."
+            },
+            "average_complexity": 8.666666666666666
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (Li Hao, team, zombies, military), complex attributes (global outbreak, higher intelligence, failed experiment), and layered narrative relationships with plot twists."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long narrative structure with multiple plot points, causal relationships (outbreak → survival → mission → discovery), and temporal progression."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong genre constraints (post-apocalyptic, zombie thriller), environmental details (wasteland, infested city), and narrative consistency requirements for character and plot continuity."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (Emily, village, forest, lake, sea monster, prince, relics), complex relationships and interactions, narrative progression with multiple stages, and abstract concepts (curse, mystical glow)."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, dense narrative with hierarchical story structure, temporal progression, causality (if-then conditions), and multiple scene transitions spanning different locations and time periods."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative consistency requirements, character identity continuity, specific object attributes (silver lake, blue gemstone, royal relics), and implied fantasy/mystical style constraints throughout the story."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (Kyle, sage, stone, tower), complex narrative with character development, metaphorical concepts (sincerity, courage), and evolving relationships throughout the story."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, dense narrative with complete story arc, hierarchical structure (five trials, multiple obstacles), causal relationships, and temporal progression from beginning to end."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Strong narrative and thematic constraints (legendary setting, moral lesson), implied fantasy aesthetic, and consistency requirements for character and object continuity throughout the story."
+            },
+            "average_complexity": 7.666666666666667
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple complex entities (village, clocks, villagers, Daniel, mechanical bird, monsters, traps), rich attributes (forgotten ancient, perpetual idleness, giant mechanical), abstract concepts (time standing still, memory loss), and deep narrative relationships including causality and sacrifice."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, dense narrative with hierarchical structure (multiple scenes and sub-elements), complex logical relations including causality (discovery → action → consequence) and temporal progression (beginning, middle, end with twist)."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative and thematic constraints (ancient village, mechanical bird, underground palace), implied stylistic requirements (fantasy/steampunk aesthetic), and consistency requirements for character identity and object continuity throughout the story."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (Snow Queen, Nora, father, ice wolf), complex relationships (search, imprisonment, battle, rescue), and narrative progression with character development."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Complete narrative structure with beginning, middle, and end; multiple scenes (kingdom, wilderness, palace); causal relationships and temporal progression."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong thematic constraints (legendary, fantasy setting), environmental conditions (eternal snow, frozen wilderness), and narrative consistency requirements for character identity and story continuity."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 9,
+                "explanation": "Multiple entities (prince, gemstone, elves, beasts, plants), complex attributes (shiny green, powerful natural energy, cursed), abstract concepts (curse, harmony), and narrative relationships with causality and transformation."
+            },
+            "structural_complexity": {
+                "score": 8,
+                "explanation": "Long, narrative structure with temporal progression, multiple scenes (discovery, dialogue, journey, resolution), and logical causality connecting events."
+            },
+            "control_complexity": {
+                "score": 7,
+                "explanation": "Strong narrative and thematic constraints (fantasy story arc), implied stylistic elements (magical realism), and consistency requirements for character and object continuity throughout the journey."
+            },
+            "average_complexity": 8.0
+        },
+        {
+            "semantic_complexity": {
+                "score": 8,
+                "explanation": "Multiple entities (dragon, Leon, egg, kingdom), complex attributes (legendary red dragon, golden egg), metaphorical concepts (wealth explosion), and narrative relationships spanning cause/effect and character development."
+            },
+            "structural_complexity": {
+                "score": 9,
+                "explanation": "Extensive narrative structure with complete story arc, multiple scenes, temporal progression, causality (actions leading to consequences), and complex logical relations between events."
+            },
+            "control_complexity": {
+                "score": 6,
+                "explanation": "Strong narrative constraints requiring visual storytelling consistency, character continuity, and sequential scene transitions, though lacking explicit technical parameters."
+            },
+            "average_complexity": 7.666666666666667
+        }
+    ],
+    "average_semantic_complexity": 8.8,
+    "average_structural_complexity": 8.3,
+    "average_control_complexity": 6.95,
+    "average_complexity": 8.016666666666666
+}

@@ -1,0 +1,2117 @@
+{
+    "overall_score": 0.7068,
+    "overall_er_score": 0.7026,
+    "overall_nf_score": 0.6932,
+    "overall_cd_score": 0.5872,
+    "overall_vs_score": 0.8282,
+    "overall_te_score": 0.7188,
+    "overall_oi_score": 0.7111,
+    "sample_scores": {
+        "food_19": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "pets_3": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "natural_phenomena_17": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "wildlife_5": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "natural_phenomena_8": {
+            "sample_score": 0.7000000000000001,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.2,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "pets_1": {
+            "sample_score": 0.8333333333333334,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "natural_phenomena_16": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.6,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "marine_2": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "space_15": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "natural_phenomena_11": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "technology_12": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "pets_10": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "space_6": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "local_culture_12": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "soap_opera_3": {
+            "sample_score": 0.6999999999999998,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.4,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.6
+        },
+        "street_17": {
+            "sample_score": 0.7666666666666666,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "local_culture_3": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "wildlife_8": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "minivlog_10": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "wildlife_7": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "local_culture_4": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "human_nature_9": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "animation_22": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "landscape_3": {
+            "sample_score": 0.9333333333333332,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "food_1": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "sports_12": {
+            "sample_score": 0.6,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "animation_20": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "human_nature_6": {
+            "sample_score": 0.6666666666666666,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "food_7": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "landscape_2": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "marine_9": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "animation_14": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "food_4": {
+            "sample_score": 0.43333333333333335,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "pets_4": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.4,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "food_3": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "landscape_17": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "marine_5": {
+            "sample_score": 0.9,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "minivlog_2": {
+            "sample_score": 0.6666666666666666,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "wildlife_10": {
+            "sample_score": 0.43333333333333335,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "food_16": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "soap_opera_16": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "food_20": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "pets_7": {
+            "sample_score": 0.43333333333333335,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "film_9": {
+            "sample_score": 0.6333333333333334,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.6,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "food_14": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "marine_3": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "sports_9": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "sci_fi_7": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "space_7": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "soap_opera_9": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "film_2": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "local_culture_5": {
+            "sample_score": 0.9666666666666667,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 0.8,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "game_10": {
+            "sample_score": 0.5333333333333333,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "game_16": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "sci_fi_3": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "human_nature_1": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "sci_fi_13": {
+            "sample_score": 0.6999999999999998,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.4,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.6
+        },
+        "wildlife_2": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.8,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "soap_opera_7": {
+            "sample_score": 0.7666666666666666,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "technology_16": {
+            "sample_score": 0.9,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "natural_phenomena_6": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.6,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "food_9": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "soap_opera_6": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "minivlog_6": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "landscape_13": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "technology_4": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "soap_opera_10": {
+            "sample_score": 0.5,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.4
+        },
+        "animation_23": {
+            "sample_score": 0.7333333333333333,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "street_9": {
+            "sample_score": 0.6666666666666666,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "human_nature_7": {
+            "sample_score": 0.5333333333333333,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "space_14": {
+            "sample_score": 0.7666666666666666,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "natural_phenomena_2": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.8,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "sports_6": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "landscape_9": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "game_9": {
+            "sample_score": 0.7666666666666666,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "local_culture_6": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "street_14": {
+            "sample_score": 0.9333333333333332,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "space_8": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "sports_8": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "landscape_7": {
+            "sample_score": 0.4333333333333333,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "technology_9": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "animation_7": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "food_13": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "natural_phenomena_5": {
+            "sample_score": 0.5,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.4
+        },
+        "pets_14": {
+            "sample_score": 0.43333333333333335,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "space_9": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "animation_8": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "animation_11": {
+            "sample_score": 0.9666666666666667,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "street_13": {
+            "sample_score": 0.9333333333333332,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "soap_opera_14": {
+            "sample_score": 0.6666666666666666,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "minivlog_9": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "sports_7": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "marine_16": {
+            "sample_score": 0.6666666666666666,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "natural_phenomena_1": {
+            "sample_score": 0.6333333333333333,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "wildlife_13": {
+            "sample_score": 0.6666666666666666,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "pets_2": {
+            "sample_score": 0.5,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.4
+        },
+        "minivlog_3": {
+            "sample_score": 0.6666666666666666,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "landscape_11": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "pets_12": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "space_2": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "animation_3": {
+            "sample_score": 0.5,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.4
+        },
+        "game_11": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "natural_phenomena_3": {
+            "sample_score": 0.7666666666666666,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "pets_6": {
+            "sample_score": 0.6333333333333333,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "street_11": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "game_6": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "animation_12": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "film_19": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "marine_18": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "film_4": {
+            "sample_score": 0.7666666666666666,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "pets_5": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "soap_opera_5": {
+            "sample_score": 0.9,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "minivlog_5": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.8,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "food_17": {
+            "sample_score": 0.9333333333333332,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "sports_16": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "sports_14": {
+            "sample_score": 0.7000000000000001,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "space_5": {
+            "sample_score": 0.5333333333333333,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "game_13": {
+            "sample_score": 0.5333333333333333,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "food_10": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "sci_fi_1": {
+            "sample_score": 0.4333333333333333,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "film_1": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "sci_fi_11": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "food_11": {
+            "sample_score": 0.43333333333333335,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "sci_fi_5": {
+            "sample_score": 0.7333333333333334,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.8
+        },
+        "street_2": {
+            "sample_score": 0.9333333333333332,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "sci_fi_12": {
+            "sample_score": 0.6,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.6,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "local_culture_16": {
+            "sample_score": 0.9666666666666667,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 0.8,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "minivlog_15": {
+            "sample_score": 0.6333333333333333,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "natural_phenomena_9": {
+            "sample_score": 0.4333333333333333,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "landscape_19": {
+            "sample_score": 0.8333333333333334,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "sci_fi_10": {
+            "sample_score": 0.9333333333333332,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "sci_fi_9": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "minivlog_4": {
+            "sample_score": 0.7333333333333333,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "technology_8": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "sports_4": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "marine_11": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "minivlog_8": {
+            "sample_score": 0.9333333333333332,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "marine_7": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "marine_17": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "food_5": {
+            "sample_score": 0.6333333333333333,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "sci_fi_8": {
+            "sample_score": 0.9333333333333332,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "sci_fi_6": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "animation_2": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "space_1": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "local_culture_11": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "sports_1": {
+            "sample_score": 0.7333333333333333,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "film_20": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "film_5": {
+            "sample_score": 0.6666666666666666,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "marine_4": {
+            "sample_score": 0.9,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.4,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "technology_14": {
+            "sample_score": 0.9333333333333332,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "soap_opera_15": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "street_12": {
+            "sample_score": 0.9333333333333332,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "wildlife_17": {
+            "sample_score": 0.4666666666666666,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.4
+        },
+        "landscape_10": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "street_7": {
+            "sample_score": 0.9,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "game_3": {
+            "sample_score": 0.7666666666666666,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "natural_phenomena_12": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "sports_15": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "sci_fi_15": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "sci_fi_2": {
+            "sample_score": 0.7666666666666666,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "human_nature_10": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "space_13": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "film_14": {
+            "sample_score": 0.7666666666666666,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "wildlife_11": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "technology_18": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "sports_3": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "space_3": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "animation_16": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "film_6": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "sports_5": {
+            "sample_score": 0.9333333333333332,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "film_16": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "space_11": {
+            "sample_score": 0.9333333333333332,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "marine_8": {
+            "sample_score": 0.6,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "wildlife_14": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "film_17": {
+            "sample_score": 0.4333333333333333,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "game_17": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "space_10": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "film_13": {
+            "sample_score": 0.6333333333333333,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "minivlog_11": {
+            "sample_score": 0.9333333333333332,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "soap_opera_4": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "natural_phenomena_14": {
+            "sample_score": 0.5,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.4
+        },
+        "local_culture_17": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "soap_opera_2": {
+            "sample_score": 0.4666666666666666,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "game_5": {
+            "sample_score": 0.6333333333333333,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "street_8": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "marine_1": {
+            "sample_score": 0.7666666666666666,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "wildlife_4": {
+            "sample_score": 0.6666666666666666,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.4,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "technology_3": {
+            "sample_score": 0.7666666666666666,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "technology_7": {
+            "sample_score": 0.43333333333333335,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "game_18": {
+            "sample_score": 0.8333333333333334,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "local_culture_2": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "pets_13": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "technology_10": {
+            "sample_score": 0.8333333333333334,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "natural_phenomena_10": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "street_6": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "sci_fi_4": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "pets_15": {
+            "sample_score": 0.5333333333333333,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "game_12": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "human_nature_5": {
+            "sample_score": 0.6333333333333333,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "technology_15": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "space_12": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "marine_14": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "local_culture_8": {
+            "sample_score": 0.9,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "local_culture_14": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "minivlog_12": {
+            "sample_score": 0.19999999999999998,
+            "Emotional Response": 0.2,
+            "Narrative Flow": 0.2,
+            "Character Development": 0.2,
+            "Visual Style": 0.2,
+            "Themes Expression": 0.2,
+            "Overall Impression": 0.2
+        },
+        "pets_11": {
+            "sample_score": 0.43333333333333335,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "wildlife_3": {
+            "sample_score": 0.6666666666666666,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "minivlog_14": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "sports_13": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "local_culture_13": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "local_culture_1": {
+            "sample_score": 0.8666666666666667,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 0.8,
+            "Themes Expression": 1.0,
+            "Overall Impression": 0.8
+        },
+        "food_12": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "local_culture_10": {
+            "sample_score": 0.8666666666666667,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 0.8
+        },
+        "street_4": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "street_5": {
+            "sample_score": 0.9333333333333332,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "technology_1": {
+            "sample_score": 0.9666666666666667,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "minivlog_13": {
+            "sample_score": 0.9333333333333332,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "pets_9": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "food_8": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "film_15": {
+            "sample_score": 0.5666666666666668,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "wildlife_15": {
+            "sample_score": 0.5333333333333333,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.4,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "landscape_14": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "sports_10": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "sports_11": {
+            "sample_score": 0.4333333333333333,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "game_8": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "technology_13": {
+            "sample_score": 0.9333333333333332,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "street_16": {
+            "sample_score": 0.9333333333333332,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 1.0,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "animation_19": {
+            "sample_score": 0.7999999999999999,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "marine_6": {
+            "sample_score": 0.6000000000000001,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.6,
+            "Character Development": 0.4,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "sci_fi_14": {
+            "sample_score": 0.6666666666666666,
+            "Emotional Response": 0.6,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.6,
+            "Visual Style": 0.8,
+            "Themes Expression": 0.6,
+            "Overall Impression": 0.6
+        },
+        "wildlife_16": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        },
+        "marine_12": {
+            "sample_score": 1.0,
+            "Emotional Response": 1.0,
+            "Narrative Flow": 1.0,
+            "Character Development": 1.0,
+            "Visual Style": 1.0,
+            "Themes Expression": 1.0,
+            "Overall Impression": 1.0
+        },
+        "minivlog_1": {
+            "sample_score": 0.8333333333333334,
+            "Emotional Response": 0.8,
+            "Narrative Flow": 0.8,
+            "Character Development": 0.8,
+            "Visual Style": 1.0,
+            "Themes Expression": 0.8,
+            "Overall Impression": 0.8
+        },
+        "wildlife_12": {
+            "sample_score": 0.39999999999999997,
+            "Emotional Response": 0.4,
+            "Narrative Flow": 0.4,
+            "Character Development": 0.2,
+            "Visual Style": 0.6,
+            "Themes Expression": 0.4,
+            "Overall Impression": 0.4
+        }
+    }
+}

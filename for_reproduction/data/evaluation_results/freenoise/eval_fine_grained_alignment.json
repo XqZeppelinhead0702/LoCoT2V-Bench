@@ -1,0 +1,2117 @@
+{
+    "overall_score": 0.1038,
+    "overall_scene_existence_score": 0.1684,
+    "overall_character_attr_score": 0.0764,
+    "overall_character_action_score": 0.0806,
+    "overall_background_type_score": 0.1359,
+    "overall_background_conformity_score": 0.1177,
+    "overall_camera_movement_score": 0.0719,
+    "sample_scores": {
+        "sports_7": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "food_19": {
+            "sample_score": 0.21875,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.25,
+            "background_conformity_score": 0.125,
+            "camera_movement_score": 0.25
+        },
+        "local_culture_14": {
+            "sample_score": 0.1875,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.15,
+            "camera_movement_score": 0.2
+        },
+        "sci_fi_12": {
+            "sample_score": 0.14285714285714285,
+            "scene_existence_score": 0.14285714285714285,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.14285714285714285,
+            "background_conformity_score": 0.14285714285714285,
+            "camera_movement_score": 0.14285714285714285
+        },
+        "sports_5": {
+            "sample_score": 0.28055555555555556,
+            "scene_existence_score": 0.4,
+            "character_attr_score": 0.15,
+            "character_action_score": 0.1,
+            "background_type_score": 0.4,
+            "background_conformity_score": 0.26666666666666666,
+            "camera_movement_score": 0.2
+        },
+        "marine_9": {
+            "sample_score": 0.16666666666666666,
+            "scene_existence_score": 0.16666666666666666,
+            "character_attr_score": 0.16666666666666666,
+            "character_action_score": 0.16666666666666666,
+            "background_type_score": 0.16666666666666666,
+            "background_conformity_score": 0.16666666666666666,
+            "camera_movement_score": 0.16666666666666666
+        },
+        "human_nature_1": {
+            "sample_score": 0.03858024691358024,
+            "scene_existence_score": 0.1111111111111111,
+            "character_attr_score": 0.037037037037037035,
+            "character_action_score": 0.1111111111111111,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.08333333333333333,
+            "camera_movement_score": 0.0
+        },
+        "sports_8": {
+            "sample_score": 0.027777777777777776,
+            "scene_existence_score": 0.16666666666666666,
+            "character_attr_score": 0.08333333333333333,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.08333333333333333,
+            "camera_movement_score": 0.0
+        },
+        "local_culture_16": {
+            "sample_score": 0.11979166666666667,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.125,
+            "character_action_score": 0.0625,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.21875,
+            "camera_movement_score": 0.125
+        },
+        "space_1": {
+            "sample_score": 0.11388888888888889,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.13333333333333333,
+            "character_action_score": 0.2,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.15,
+            "camera_movement_score": 0.0
+        },
+        "sports_11": {
+            "sample_score": 0.13055555555555556,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.1,
+            "character_action_score": 0.13333333333333333,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.15,
+            "camera_movement_score": 0.2
+        },
+        "film_4": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "film_16": {
+            "sample_score": 0.278125,
+            "scene_existence_score": 0.375,
+            "character_attr_score": 0.2,
+            "character_action_score": 0.25,
+            "background_type_score": 0.375,
+            "background_conformity_score": 0.34375,
+            "camera_movement_score": 0.125
+        },
+        "pets_5": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "minivlog_8": {
+            "sample_score": 0.065625,
+            "scene_existence_score": 0.125,
+            "character_attr_score": 0.05,
+            "character_action_score": 0.125,
+            "background_type_score": 0.125,
+            "background_conformity_score": 0.09375,
+            "camera_movement_score": 0.0
+        },
+        "pets_9": {
+            "sample_score": 0.08333333333333334,
+            "scene_existence_score": 0.14285714285714285,
+            "character_attr_score": 0.14285714285714285,
+            "character_action_score": 0.07142857142857142,
+            "background_type_score": 0.14285714285714285,
+            "background_conformity_score": 0.14285714285714285,
+            "camera_movement_score": 0.0
+        },
+        "space_11": {
+            "sample_score": 0.16666666666666666,
+            "scene_existence_score": 0.16666666666666666,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.16666666666666666,
+            "background_conformity_score": 0.16666666666666666,
+            "camera_movement_score": 0.16666666666666666
+        },
+        "marine_7": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "sci_fi_13": {
+            "sample_score": 0.09444444444444446,
+            "scene_existence_score": 0.16666666666666666,
+            "character_attr_score": 0.09999999999999999,
+            "character_action_score": 0.16666666666666666,
+            "background_type_score": 0.16666666666666666,
+            "background_conformity_score": 0.13333333333333333,
+            "camera_movement_score": 0.0
+        },
+        "pets_14": {
+            "sample_score": 0.16666666666666666,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.25,
+            "background_conformity_score": 0.25,
+            "camera_movement_score": 0.25
+        },
+        "marine_2": {
+            "sample_score": 0.1875,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.15,
+            "camera_movement_score": 0.2
+        },
+        "wildlife_17": {
+            "sample_score": 0.1611111111111111,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.1,
+            "character_action_score": 0.2,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.06666666666666667,
+            "camera_movement_score": 0.2
+        },
+        "minivlog_15": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "animation_14": {
+            "sample_score": 0.07291666666666667,
+            "scene_existence_score": 0.125,
+            "character_attr_score": 0.125,
+            "character_action_score": 0.0625,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.125
+        },
+        "game_5": {
+            "sample_score": 0.1488095238095238,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.14285714285714285,
+            "character_action_score": 0.25,
+            "background_type_score": 0.25,
+            "background_conformity_score": 0.25,
+            "camera_movement_score": 0.0
+        },
+        "sci_fi_15": {
+            "sample_score": 0.08636363636363636,
+            "scene_existence_score": 0.09090909090909091,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.09090909090909091,
+            "background_conformity_score": 0.07272727272727274,
+            "camera_movement_score": 0.09090909090909091
+        },
+        "marine_6": {
+            "sample_score": 0.15277777777777776,
+            "scene_existence_score": 0.3333333333333333,
+            "character_attr_score": 0.16666666666666666,
+            "character_action_score": 0.05555555555555555,
+            "background_type_score": 0.3333333333333333,
+            "background_conformity_score": 0.2222222222222222,
+            "camera_movement_score": 0.0
+        },
+        "sci_fi_2": {
+            "sample_score": 0.3683333333333333,
+            "scene_existence_score": 0.6,
+            "character_attr_score": 0.16,
+            "character_action_score": 0.2,
+            "background_type_score": 0.4,
+            "background_conformity_score": 0.45,
+            "camera_movement_score": 0.2
+        },
+        "game_8": {
+            "sample_score": 0.03333333333333333,
+            "scene_existence_score": 0.1,
+            "character_attr_score": 0.05,
+            "character_action_score": 0.1,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.05,
+            "camera_movement_score": 0.0
+        },
+        "food_8": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "soap_opera_6": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "game_6": {
+            "sample_score": 0.08875000000000001,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.057499999999999996,
+            "character_action_score": 0.05,
+            "background_type_score": 0.1,
+            "background_conformity_score": 0.05,
+            "camera_movement_score": 0.1
+        },
+        "minivlog_12": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "street_8": {
+            "sample_score": 0.0611111111111111,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.1,
+            "character_action_score": 0.2,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.06666666666666667,
+            "camera_movement_score": 0.0
+        },
+        "human_nature_10": {
+            "sample_score": 0.06875,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.125,
+            "background_conformity_score": 0.15,
+            "camera_movement_score": 0.0
+        },
+        "wildlife_8": {
+            "sample_score": 0.2881944444444444,
+            "scene_existence_score": 0.5,
+            "character_attr_score": 0.4583333333333333,
+            "character_action_score": 0.4375,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.3333333333333333,
+            "camera_movement_score": 0.25
+        },
+        "space_15": {
+            "sample_score": 0.2416666666666667,
+            "scene_existence_score": 0.4,
+            "character_attr_score": 0.2,
+            "character_action_score": 0.1,
+            "background_type_score": 0.4,
+            "background_conformity_score": 0.2,
+            "camera_movement_score": 0.2
+        },
+        "soap_opera_5": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "marine_8": {
+            "sample_score": 0.08564814814814814,
+            "scene_existence_score": 0.3333333333333333,
+            "character_attr_score": 0.20833333333333334,
+            "character_action_score": 0.08333333333333333,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.2222222222222222,
+            "camera_movement_score": 0.0
+        },
+        "sports_13": {
+            "sample_score": 0.061507936507936505,
+            "scene_existence_score": 0.14285714285714285,
+            "character_attr_score": 0.047619047619047616,
+            "character_action_score": 0.03571428571428571,
+            "background_type_score": 0.14285714285714285,
+            "background_conformity_score": 0.14285714285714285,
+            "camera_movement_score": 0.0
+        },
+        "natural_phenomena_11": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "local_culture_2": {
+            "sample_score": 0.09722222222222221,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.08333333333333333,
+            "character_action_score": 0.125,
+            "background_type_score": 0.25,
+            "background_conformity_score": 0.125,
+            "camera_movement_score": 0.0
+        },
+        "landscape_7": {
+            "sample_score": 0.07638888888888888,
+            "scene_existence_score": 0.16666666666666666,
+            "character_attr_score": 0.125,
+            "character_action_score": 0.0,
+            "background_type_score": 0.16666666666666666,
+            "background_conformity_score": 0.16666666666666666,
+            "camera_movement_score": 0.0
+        },
+        "space_9": {
+            "sample_score": 0.14583333333333334,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.1875,
+            "character_action_score": 0.25,
+            "background_type_score": 0.25,
+            "background_conformity_score": 0.1875,
+            "camera_movement_score": 0.0
+        },
+        "film_15": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "street_13": {
+            "sample_score": 0.49333333333333335,
+            "scene_existence_score": 0.6,
+            "character_attr_score": 0.2,
+            "character_action_score": 0.2,
+            "background_type_score": 0.6,
+            "background_conformity_score": 0.4,
+            "camera_movement_score": 0.6
+        },
+        "animation_8": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "natural_phenomena_9": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "landscape_11": {
+            "sample_score": 0.058333333333333334,
+            "scene_existence_score": 0.1,
+            "character_attr_score": 0.1,
+            "character_action_score": 0.05,
+            "background_type_score": 0.1,
+            "background_conformity_score": 0.1,
+            "camera_movement_score": 0.0
+        },
+        "local_culture_11": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "local_culture_13": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "animation_12": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "marine_1": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "human_nature_5": {
+            "sample_score": 0.19791666666666669,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.08333333333333333,
+            "character_action_score": 0.10416666666666667,
+            "background_type_score": 0.25,
+            "background_conformity_score": 0.25,
+            "camera_movement_score": 0.125
+        },
+        "minivlog_5": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "pets_13": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "space_13": {
+            "sample_score": 0.325,
+            "scene_existence_score": 0.4,
+            "character_attr_score": 0.15,
+            "character_action_score": 0.2,
+            "background_type_score": 0.4,
+            "background_conformity_score": 0.4,
+            "camera_movement_score": 0.2
+        },
+        "pets_11": {
+            "sample_score": 0.08333333333333333,
+            "scene_existence_score": 0.16666666666666666,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.16666666666666666,
+            "camera_movement_score": 0.16666666666666666
+        },
+        "film_14": {
+            "sample_score": 0.08333333333333333,
+            "scene_existence_score": 0.125,
+            "character_attr_score": 0.125,
+            "character_action_score": 0.125,
+            "background_type_score": 0.125,
+            "background_conformity_score": 0.125,
+            "camera_movement_score": 0.0
+        },
+        "pets_12": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "pets_3": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "technology_13": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "technology_12": {
+            "sample_score": 0.06944444444444445,
+            "scene_existence_score": 0.1111111111111111,
+            "character_attr_score": 0.08333333333333333,
+            "character_action_score": 0.1111111111111111,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.1111111111111111
+        },
+        "food_17": {
+            "sample_score": 0.10952380952380951,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.2,
+            "character_action_score": 0.05714285714285714,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.2,
+            "camera_movement_score": 0.0
+        },
+        "landscape_19": {
+            "sample_score": 0.20833333333333334,
+            "scene_existence_score": 0.2857142857142857,
+            "character_attr_score": 0.07142857142857142,
+            "character_action_score": 0.14285714285714285,
+            "background_type_score": 0.2857142857142857,
+            "background_conformity_score": 0.21428571428571427,
+            "camera_movement_score": 0.14285714285714285
+        },
+        "minivlog_6": {
+            "sample_score": 0.09027777777777776,
+            "scene_existence_score": 0.1,
+            "character_attr_score": 0.075,
+            "character_action_score": 0.1,
+            "background_type_score": 0.1,
+            "background_conformity_score": 0.06666666666666667,
+            "camera_movement_score": 0.1
+        },
+        "wildlife_15": {
+            "sample_score": 0.06349206349206349,
+            "scene_existence_score": 0.14285714285714285,
+            "character_attr_score": 0.09523809523809523,
+            "character_action_score": 0.0,
+            "background_type_score": 0.14285714285714285,
+            "background_conformity_score": 0.14285714285714285,
+            "camera_movement_score": 0.0
+        },
+        "space_2": {
+            "sample_score": 0.04861111111111111,
+            "scene_existence_score": 0.1111111111111111,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.1111111111111111,
+            "background_conformity_score": 0.08333333333333333,
+            "camera_movement_score": 0.0
+        },
+        "wildlife_14": {
+            "sample_score": 0.14814814814814814,
+            "scene_existence_score": 0.16666666666666666,
+            "character_attr_score": 0.16666666666666666,
+            "character_action_score": 0.05555555555555555,
+            "background_type_score": 0.16666666666666666,
+            "background_conformity_score": 0.16666666666666666,
+            "camera_movement_score": 0.16666666666666666
+        },
+        "sports_16": {
+            "sample_score": 0.08571428571428572,
+            "scene_existence_score": 0.14285714285714285,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.14285714285714285,
+            "background_conformity_score": 0.08571428571428572,
+            "camera_movement_score": 0.14285714285714285
+        },
+        "wildlife_4": {
+            "sample_score": 0.2583333333333333,
+            "scene_existence_score": 0.4,
+            "character_attr_score": 0.2,
+            "character_action_score": 0.2,
+            "background_type_score": 0.4,
+            "background_conformity_score": 0.2,
+            "camera_movement_score": 0.2
+        },
+        "landscape_13": {
+            "sample_score": 0.16666666666666669,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.05,
+            "character_action_score": 0.2,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.15,
+            "camera_movement_score": 0.2
+        },
+        "sports_12": {
+            "sample_score": 0.31481481481481477,
+            "scene_existence_score": 0.3333333333333333,
+            "character_attr_score": 0.2222222222222222,
+            "character_action_score": 0.3333333333333333,
+            "background_type_score": 0.3333333333333333,
+            "background_conformity_score": 0.3333333333333333,
+            "camera_movement_score": 0.3333333333333333
+        },
+        "wildlife_11": {
+            "sample_score": 0.1,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.1,
+            "character_action_score": 0.1,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.2,
+            "camera_movement_score": 0.0
+        },
+        "pets_10": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "marine_16": {
+            "sample_score": 0.1111111111111111,
+            "scene_existence_score": 0.16666666666666666,
+            "character_attr_score": 0.16666666666666666,
+            "character_action_score": 0.16666666666666666,
+            "background_type_score": 0.16666666666666666,
+            "background_conformity_score": 0.16666666666666666,
+            "camera_movement_score": 0.0
+        },
+        "animation_20": {
+            "sample_score": 0.17976190476190476,
+            "scene_existence_score": 0.2857142857142857,
+            "character_attr_score": 0.2571428571428572,
+            "character_action_score": 0.2857142857142857,
+            "background_type_score": 0.2857142857142857,
+            "background_conformity_score": 0.25,
+            "camera_movement_score": 0.0
+        },
+        "landscape_9": {
+            "sample_score": 0.23958333333333334,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.1875,
+            "character_action_score": 0.25,
+            "background_type_score": 0.25,
+            "background_conformity_score": 0.25,
+            "camera_movement_score": 0.25
+        },
+        "technology_4": {
+            "sample_score": 0.06597222222222222,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.08333333333333333,
+            "character_action_score": 0.125,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.1875,
+            "camera_movement_score": 0.0
+        },
+        "animation_3": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "marine_3": {
+            "sample_score": 0.2037037037037037,
+            "scene_existence_score": 0.3333333333333333,
+            "character_attr_score": 0.3333333333333333,
+            "character_action_score": 0.3333333333333333,
+            "background_type_score": 0.3333333333333333,
+            "background_conformity_score": 0.2222222222222222,
+            "camera_movement_score": 0.0
+        },
+        "street_12": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "human_nature_6": {
+            "sample_score": 0.41875000000000007,
+            "scene_existence_score": 0.75,
+            "character_attr_score": 0.45,
+            "character_action_score": 0.3125,
+            "background_type_score": 0.75,
+            "background_conformity_score": 0.75,
+            "camera_movement_score": 0.0
+        },
+        "wildlife_2": {
+            "sample_score": 0.5046296296296297,
+            "scene_existence_score": 0.6666666666666666,
+            "character_attr_score": 0.5833333333333334,
+            "character_action_score": 0.6666666666666666,
+            "background_type_score": 0.6666666666666666,
+            "background_conformity_score": 0.4444444444444444,
+            "camera_movement_score": 0.3333333333333333
+        },
+        "game_9": {
+            "sample_score": 0.16666666666666666,
+            "scene_existence_score": 0.3333333333333333,
+            "character_attr_score": 0.3333333333333333,
+            "character_action_score": 0.08333333333333333,
+            "background_type_score": 0.3333333333333333,
+            "background_conformity_score": 0.25,
+            "camera_movement_score": 0.0
+        },
+        "food_7": {
+            "sample_score": 0.12,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.12,
+            "character_action_score": 0.2,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.2
+        },
+        "film_17": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "space_6": {
+            "sample_score": 0.27999999999999997,
+            "scene_existence_score": 0.4,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.4,
+            "background_conformity_score": 0.32,
+            "camera_movement_score": 0.2
+        },
+        "landscape_10": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "soap_opera_10": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "game_17": {
+            "sample_score": 0.09821428571428571,
+            "scene_existence_score": 0.2857142857142857,
+            "character_attr_score": 0.05357142857142857,
+            "character_action_score": 0.17857142857142858,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.07142857142857142,
+            "camera_movement_score": 0.14285714285714285
+        },
+        "game_11": {
+            "sample_score": 0.03571428571428571,
+            "scene_existence_score": 0.14285714285714285,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.14285714285714285,
+            "camera_movement_score": 0.0
+        },
+        "marine_17": {
+            "sample_score": 0.3090277777777778,
+            "scene_existence_score": 0.6666666666666666,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.6666666666666666,
+            "background_conformity_score": 0.4166666666666667,
+            "camera_movement_score": 0.16666666666666666
+        },
+        "food_4": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "technology_15": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "technology_10": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "street_7": {
+            "sample_score": 0.4537037037037037,
+            "scene_existence_score": 0.6666666666666666,
+            "character_attr_score": 0.38888888888888884,
+            "character_action_score": 0.5,
+            "background_type_score": 0.6666666666666666,
+            "background_conformity_score": 0.5,
+            "camera_movement_score": 0.3333333333333333
+        },
+        "natural_phenomena_17": {
+            "sample_score": 0.11041666666666666,
+            "scene_existence_score": 0.125,
+            "character_attr_score": 0.1,
+            "character_action_score": 0.125,
+            "background_type_score": 0.125,
+            "background_conformity_score": 0.0625,
+            "camera_movement_score": 0.125
+        },
+        "sports_14": {
+            "sample_score": 0.5520833333333333,
+            "scene_existence_score": 0.75,
+            "character_attr_score": 0.5208333333333334,
+            "character_action_score": 0.47916666666666663,
+            "background_type_score": 0.75,
+            "background_conformity_score": 0.5625,
+            "camera_movement_score": 0.5
+        },
+        "technology_18": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "sports_9": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "wildlife_5": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "minivlog_10": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "space_5": {
+            "sample_score": 0.1111111111111111,
+            "scene_existence_score": 0.1111111111111111,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.1111111111111111,
+            "background_conformity_score": 0.1111111111111111,
+            "camera_movement_score": 0.1111111111111111
+        },
+        "game_3": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "local_culture_1": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "wildlife_3": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "animation_23": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "wildlife_7": {
+            "sample_score": 0.3055555555555555,
+            "scene_existence_score": 0.5,
+            "character_attr_score": 0.3333333333333333,
+            "character_action_score": 0.5,
+            "background_type_score": 0.5,
+            "background_conformity_score": 0.5,
+            "camera_movement_score": 0.0
+        },
+        "soap_opera_7": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "space_10": {
+            "sample_score": 0.19444444444444442,
+            "scene_existence_score": 0.3333333333333333,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.3333333333333333,
+            "background_conformity_score": 0.19444444444444442,
+            "camera_movement_score": 0.16666666666666666
+        },
+        "food_5": {
+            "sample_score": 0.08611111111111111,
+            "scene_existence_score": 0.1,
+            "character_attr_score": 0.1,
+            "character_action_score": 0.05,
+            "background_type_score": 0.1,
+            "background_conformity_score": 0.06666666666666667,
+            "camera_movement_score": 0.1
+        },
+        "natural_phenomena_3": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "sci_fi_7": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "sports_1": {
+            "sample_score": 0.10317460317460315,
+            "scene_existence_score": 0.2857142857142857,
+            "character_attr_score": 0.11904761904761904,
+            "character_action_score": 0.14285714285714285,
+            "background_type_score": 0.2857142857142857,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "sports_3": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "local_culture_6": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "film_19": {
+            "sample_score": 0.09027777777777778,
+            "scene_existence_score": 0.1111111111111111,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.1111111111111111,
+            "background_conformity_score": 0.027777777777777776,
+            "camera_movement_score": 0.1111111111111111
+        },
+        "game_13": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "technology_3": {
+            "sample_score": 0.09166666666666666,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.08333333333333333,
+            "character_action_score": 0.05,
+            "background_type_score": 0.25,
+            "background_conformity_score": 0.16666666666666666,
+            "camera_movement_score": 0.0
+        },
+        "natural_phenomena_8": {
+            "sample_score": 0.2222222222222222,
+            "scene_existence_score": 0.3333333333333333,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.3333333333333333,
+            "background_conformity_score": 0.2222222222222222,
+            "camera_movement_score": 0.16666666666666666
+        },
+        "film_13": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "technology_7": {
+            "sample_score": 0.125,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.2,
+            "character_action_score": 0.2,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.15,
+            "camera_movement_score": 0.0
+        },
+        "film_20": {
+            "sample_score": 0.125,
+            "scene_existence_score": 0.125,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.125,
+            "background_conformity_score": 0.125,
+            "camera_movement_score": 0.125
+        },
+        "food_12": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "natural_phenomena_10": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "pets_4": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "food_3": {
+            "sample_score": 0.15138888888888888,
+            "scene_existence_score": 0.16666666666666666,
+            "character_attr_score": 0.10833333333333334,
+            "character_action_score": 0.16666666666666666,
+            "background_type_score": 0.16666666666666666,
+            "background_conformity_score": 0.13333333333333333,
+            "camera_movement_score": 0.16666666666666666
+        },
+        "pets_1": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "minivlog_14": {
+            "sample_score": 0.1171875,
+            "scene_existence_score": 0.125,
+            "character_attr_score": 0.078125,
+            "character_action_score": 0.125,
+            "background_type_score": 0.125,
+            "background_conformity_score": 0.125,
+            "camera_movement_score": 0.125
+        },
+        "street_9": {
+            "sample_score": 0.31296296296296294,
+            "scene_existence_score": 0.3333333333333333,
+            "character_attr_score": 0.27777777777777773,
+            "character_action_score": 0.3333333333333333,
+            "background_type_score": 0.3333333333333333,
+            "background_conformity_score": 0.26666666666666666,
+            "camera_movement_score": 0.3333333333333333
+        },
+        "space_7": {
+            "sample_score": 0.2152777777777778,
+            "scene_existence_score": 0.4444444444444444,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.2222222222222222,
+            "background_conformity_score": 0.19444444444444445,
+            "camera_movement_score": 0.2222222222222222
+        },
+        "landscape_2": {
+            "sample_score": 0.13095238095238096,
+            "scene_existence_score": 0.14285714285714285,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.14285714285714285,
+            "background_conformity_score": 0.09523809523809523,
+            "camera_movement_score": 0.14285714285714285
+        },
+        "landscape_17": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "marine_5": {
+            "sample_score": 0.43611111111111106,
+            "scene_existence_score": 0.6,
+            "character_attr_score": 0.3,
+            "character_action_score": 0.25,
+            "background_type_score": 0.6,
+            "background_conformity_score": 0.4666666666666666,
+            "camera_movement_score": 0.4
+        },
+        "natural_phenomena_1": {
+            "sample_score": 0.2,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.2,
+            "camera_movement_score": 0.2
+        },
+        "street_6": {
+            "sample_score": 0.25,
+            "scene_existence_score": 0.42857142857142855,
+            "character_attr_score": 0.14285714285714285,
+            "character_action_score": 0.07142857142857142,
+            "background_type_score": 0.42857142857142855,
+            "background_conformity_score": 0.21428571428571427,
+            "camera_movement_score": 0.14285714285714285
+        },
+        "game_18": {
+            "sample_score": 0.24479166666666669,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.09375,
+            "character_action_score": 0.125,
+            "background_type_score": 0.25,
+            "background_conformity_score": 0.25,
+            "camera_movement_score": 0.25
+        },
+        "minivlog_2": {
+            "sample_score": 0.14814814814814814,
+            "scene_existence_score": 0.16666666666666666,
+            "character_attr_score": 0.1111111111111111,
+            "character_action_score": 0.16666666666666666,
+            "background_type_score": 0.16666666666666666,
+            "background_conformity_score": 0.1111111111111111,
+            "camera_movement_score": 0.16666666666666666
+        },
+        "minivlog_11": {
+            "sample_score": 0.18253968253968253,
+            "scene_existence_score": 0.2857142857142857,
+            "character_attr_score": 0.2857142857142857,
+            "character_action_score": 0.2857142857142857,
+            "background_type_score": 0.2857142857142857,
+            "background_conformity_score": 0.23809523809523808,
+            "camera_movement_score": 0.0
+        },
+        "local_culture_12": {
+            "sample_score": 0.07539682539682539,
+            "scene_existence_score": 0.14285714285714285,
+            "character_attr_score": 0.09523809523809523,
+            "character_action_score": 0.07142857142857142,
+            "background_type_score": 0.14285714285714285,
+            "background_conformity_score": 0.14285714285714285,
+            "camera_movement_score": 0.0
+        },
+        "sci_fi_8": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "soap_opera_9": {
+            "sample_score": 0.09340277777777778,
+            "scene_existence_score": 0.125,
+            "character_attr_score": 0.09166666666666667,
+            "character_action_score": 0.0625,
+            "background_type_score": 0.125,
+            "background_conformity_score": 0.03125,
+            "camera_movement_score": 0.125
+        },
+        "wildlife_10": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "local_culture_10": {
+            "sample_score": 0.04861111111111111,
+            "scene_existence_score": 0.1111111111111111,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.1111111111111111,
+            "background_conformity_score": 0.08333333333333333,
+            "camera_movement_score": 0.0
+        },
+        "local_culture_4": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "food_16": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "sci_fi_14": {
+            "sample_score": 0.05864197530864198,
+            "scene_existence_score": 0.1111111111111111,
+            "character_attr_score": 0.07407407407407407,
+            "character_action_score": 0.1111111111111111,
+            "background_type_score": 0.1111111111111111,
+            "background_conformity_score": 0.05555555555555555,
+            "camera_movement_score": 0.0
+        },
+        "wildlife_16": {
+            "sample_score": 0.10714285714285714,
+            "scene_existence_score": 0.14285714285714285,
+            "character_attr_score": 0.07142857142857142,
+            "character_action_score": 0.0,
+            "background_type_score": 0.14285714285714285,
+            "background_conformity_score": 0.14285714285714285,
+            "camera_movement_score": 0.14285714285714285
+        },
+        "space_3": {
+            "sample_score": 0.16666666666666669,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.2,
+            "character_action_score": 0.0,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.2,
+            "camera_movement_score": 0.2
+        },
+        "soap_opera_4": {
+            "sample_score": 0.13611111111111113,
+            "scene_existence_score": 0.16666666666666666,
+            "character_attr_score": 0.125,
+            "character_action_score": 0.125,
+            "background_type_score": 0.16666666666666666,
+            "background_conformity_score": 0.06666666666666667,
+            "camera_movement_score": 0.16666666666666666
+        },
+        "food_10": {
+            "sample_score": 0.10590277777777778,
+            "scene_existence_score": 0.125,
+            "character_attr_score": 0.09375,
+            "character_action_score": 0.125,
+            "background_type_score": 0.125,
+            "background_conformity_score": 0.041666666666666664,
+            "camera_movement_score": 0.125
+        },
+        "natural_phenomena_14": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "soap_opera_16": {
+            "sample_score": 0.14285714285714285,
+            "scene_existence_score": 0.14285714285714285,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.14285714285714285,
+            "background_conformity_score": 0.14285714285714285,
+            "camera_movement_score": 0.14285714285714285
+        },
+        "minivlog_13": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "sci_fi_1": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "human_nature_7": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "local_culture_17": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "sci_fi_10": {
+            "sample_score": 0.03472222222222222,
+            "scene_existence_score": 0.125,
+            "character_attr_score": 0.125,
+            "character_action_score": 0.08333333333333333,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "sci_fi_4": {
+            "sample_score": 0.08333333333333333,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.25,
+            "character_action_score": 0.25,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "technology_16": {
+            "sample_score": 0.08888888888888888,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.1,
+            "character_action_score": 0.1,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.13333333333333333,
+            "camera_movement_score": 0.0
+        },
+        "animation_16": {
+            "sample_score": 0.15277777777777776,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.16666666666666666,
+            "character_action_score": 0.25,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.25
+        },
+        "film_1": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "sci_fi_9": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "street_16": {
+            "sample_score": 0.1015625,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.15625,
+            "camera_movement_score": 0.125
+        },
+        "street_14": {
+            "sample_score": 0.15,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.2,
+            "camera_movement_score": 0.2
+        },
+        "minivlog_4": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "technology_8": {
+            "sample_score": 0.27380952380952384,
+            "scene_existence_score": 0.2857142857142857,
+            "character_attr_score": 0.21428571428571427,
+            "character_action_score": 0.2857142857142857,
+            "background_type_score": 0.2857142857142857,
+            "background_conformity_score": 0.2857142857142857,
+            "camera_movement_score": 0.2857142857142857
+        },
+        "sci_fi_11": {
+            "sample_score": 0.17063492063492064,
+            "scene_existence_score": 0.2857142857142857,
+            "character_attr_score": 0.047619047619047616,
+            "character_action_score": 0.14285714285714285,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.09523809523809523,
+            "camera_movement_score": 0.2857142857142857
+        },
+        "technology_9": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "film_5": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "street_4": {
+            "sample_score": 0.02,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.08,
+            "camera_movement_score": 0.0
+        },
+        "film_2": {
+            "sample_score": 0.11805555555555554,
+            "scene_existence_score": 0.3333333333333333,
+            "character_attr_score": 0.16666666666666666,
+            "character_action_score": 0.20833333333333334,
+            "background_type_score": 0.16666666666666666,
+            "background_conformity_score": 0.16666666666666666,
+            "camera_movement_score": 0.0
+        },
+        "soap_opera_3": {
+            "sample_score": 0.32407407407407407,
+            "scene_existence_score": 0.5,
+            "character_attr_score": 0.3194444444444444,
+            "character_action_score": 0.5,
+            "background_type_score": 0.16666666666666666,
+            "background_conformity_score": 0.2916666666666667,
+            "camera_movement_score": 0.3333333333333333
+        },
+        "pets_15": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "sci_fi_6": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "space_14": {
+            "sample_score": 0.10185185185185185,
+            "scene_existence_score": 0.1111111111111111,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.1111111111111111,
+            "background_conformity_score": 0.07407407407407407,
+            "camera_movement_score": 0.1111111111111111
+        },
+        "local_culture_5": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "food_20": {
+            "sample_score": 0.10185185185185185,
+            "scene_existence_score": 0.16666666666666666,
+            "character_attr_score": 0.16666666666666666,
+            "character_action_score": 0.16666666666666666,
+            "background_type_score": 0.16666666666666666,
+            "background_conformity_score": 0.1111111111111111,
+            "camera_movement_score": 0.0
+        },
+        "pets_6": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "natural_phenomena_12": {
+            "sample_score": 0.22291666666666665,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.15,
+            "character_action_score": 0.25,
+            "background_type_score": 0.25,
+            "background_conformity_score": 0.1875,
+            "camera_movement_score": 0.25
+        },
+        "pets_7": {
+            "sample_score": 0.07291666666666667,
+            "scene_existence_score": 0.125,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.041666666666666664,
+            "camera_movement_score": 0.125
+        },
+        "human_nature_9": {
+            "sample_score": 0.125,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.25,
+            "background_conformity_score": 0.25,
+            "camera_movement_score": 0.0
+        },
+        "animation_2": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "animation_19": {
+            "sample_score": 0.06944444444444445,
+            "scene_existence_score": 0.14285714285714285,
+            "character_attr_score": 0.09523809523809523,
+            "character_action_score": 0.07142857142857142,
+            "background_type_score": 0.14285714285714285,
+            "background_conformity_score": 0.10714285714285714,
+            "camera_movement_score": 0.0
+        },
+        "street_11": {
+            "sample_score": 0.15,
+            "scene_existence_score": 0.4,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.4,
+            "background_conformity_score": 0.2,
+            "camera_movement_score": 0.0
+        },
+        "marine_4": {
+            "sample_score": 0.09523809523809523,
+            "scene_existence_score": 0.14285714285714285,
+            "character_attr_score": 0.14285714285714285,
+            "character_action_score": 0.14285714285714285,
+            "background_type_score": 0.14285714285714285,
+            "background_conformity_score": 0.14285714285714285,
+            "camera_movement_score": 0.0
+        },
+        "space_12": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "natural_phenomena_6": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "food_9": {
+            "sample_score": 0.10763888888888888,
+            "scene_existence_score": 0.125,
+            "character_attr_score": 0.125,
+            "character_action_score": 0.0625,
+            "background_type_score": 0.125,
+            "background_conformity_score": 0.08333333333333333,
+            "camera_movement_score": 0.125
+        },
+        "soap_opera_14": {
+            "sample_score": 0.22638888888888886,
+            "scene_existence_score": 0.5,
+            "character_attr_score": 0.4,
+            "character_action_score": 0.3333333333333333,
+            "background_type_score": 0.5,
+            "background_conformity_score": 0.125,
+            "camera_movement_score": 0.0
+        },
+        "natural_phenomena_5": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "landscape_14": {
+            "sample_score": 0.2,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.2,
+            "character_action_score": 0.2,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.2,
+            "camera_movement_score": 0.2
+        },
+        "natural_phenomena_16": {
+            "sample_score": 0.25,
+            "scene_existence_score": 0.3333333333333333,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.16666666666666666,
+            "background_conformity_score": 0.16666666666666666,
+            "camera_movement_score": 0.3333333333333333
+        },
+        "street_5": {
+            "sample_score": 0.5,
+            "scene_existence_score": 1.0,
+            "character_attr_score": 0.5,
+            "character_action_score": 0.8333333333333334,
+            "background_type_score": 1.0,
+            "background_conformity_score": 0.6666666666666666,
+            "camera_movement_score": 0.0
+        },
+        "film_9": {
+            "sample_score": 0.0625,
+            "scene_existence_score": 0.14285714285714285,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.14285714285714285,
+            "background_conformity_score": 0.10714285714285714,
+            "camera_movement_score": 0.0
+        },
+        "minivlog_1": {
+            "sample_score": 0.30000000000000004,
+            "scene_existence_score": 0.5,
+            "character_attr_score": 0.25,
+            "character_action_score": 0.3,
+            "background_type_score": 0.5,
+            "background_conformity_score": 0.25,
+            "camera_movement_score": 0.25
+        },
+        "technology_14": {
+            "sample_score": 0.36177248677248675,
+            "scene_existence_score": 0.6666666666666666,
+            "character_attr_score": 0.4761904761904762,
+            "character_action_score": 0.4444444444444444,
+            "background_type_score": 0.6666666666666666,
+            "background_conformity_score": 0.5833333333333334,
+            "camera_movement_score": 0.0
+        },
+        "food_14": {
+            "sample_score": 0.08333333333333334,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.1,
+            "character_action_score": 0.05,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.15,
+            "camera_movement_score": 0.0
+        },
+        "food_11": {
+            "sample_score": 0.041666666666666664,
+            "scene_existence_score": 0.125,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.125,
+            "background_conformity_score": 0.125,
+            "camera_movement_score": 0.0
+        },
+        "soap_opera_2": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "game_10": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "technology_1": {
+            "sample_score": 0.10119047619047619,
+            "scene_existence_score": 0.14285714285714285,
+            "character_attr_score": 0.14285714285714285,
+            "character_action_score": 0.14285714285714285,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.03571428571428571,
+            "camera_movement_score": 0.14285714285714285
+        },
+        "sports_15": {
+            "sample_score": 0.175,
+            "scene_existence_score": 0.4,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.4,
+            "background_conformity_score": 0.3,
+            "camera_movement_score": 0.0
+        },
+        "sports_10": {
+            "sample_score": 0.1349206349206349,
+            "scene_existence_score": 0.14285714285714285,
+            "character_attr_score": 0.14285714285714285,
+            "character_action_score": 0.14285714285714285,
+            "background_type_score": 0.14285714285714285,
+            "background_conformity_score": 0.09523809523809523,
+            "camera_movement_score": 0.14285714285714285
+        },
+        "marine_14": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "wildlife_13": {
+            "sample_score": 0.16666666666666666,
+            "scene_existence_score": 0.3333333333333333,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.3333333333333333,
+            "background_conformity_score": 0.3333333333333333,
+            "camera_movement_score": 0.0
+        },
+        "street_17": {
+            "sample_score": 0.175,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.1,
+            "camera_movement_score": 0.2
+        },
+        "space_8": {
+            "sample_score": 0.11458333333333333,
+            "scene_existence_score": 0.125,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.125,
+            "background_conformity_score": 0.08333333333333333,
+            "camera_movement_score": 0.125
+        },
+        "natural_phenomena_2": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "sci_fi_5": {
+            "sample_score": 0.0625,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.05,
+            "camera_movement_score": 0.0
+        },
+        "animation_7": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "pets_2": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "minivlog_9": {
+            "sample_score": 0.1111111111111111,
+            "scene_existence_score": 0.16666666666666666,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.16666666666666666,
+            "background_conformity_score": 0.16666666666666666,
+            "camera_movement_score": 0.16666666666666666
+        },
+        "street_2": {
+            "sample_score": 0.07638888888888888,
+            "scene_existence_score": 0.16666666666666666,
+            "character_attr_score": 0.16666666666666666,
+            "character_action_score": 0.16666666666666666,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.125,
+            "camera_movement_score": 0.0
+        },
+        "animation_22": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "animation_11": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "film_6": {
+            "sample_score": 0.06666666666666667,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.2,
+            "camera_movement_score": 0.0
+        },
+        "game_12": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "food_13": {
+            "sample_score": 0.17361111111111108,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.125,
+            "character_action_score": 0.16666666666666666,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.25,
+            "camera_movement_score": 0.25
+        },
+        "minivlog_3": {
+            "sample_score": 0.03888888888888888,
+            "scene_existence_score": 0.3333333333333333,
+            "character_attr_score": 0.05555555555555555,
+            "character_action_score": 0.1111111111111111,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.06666666666666667,
+            "camera_movement_score": 0.0
+        },
+        "local_culture_8": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "landscape_3": {
+            "sample_score": 0.11000000000000001,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.04,
+            "camera_movement_score": 0.2
+        },
+        "game_16": {
+            "sample_score": 0.1130952380952381,
+            "scene_existence_score": 0.14285714285714285,
+            "character_attr_score": 0.10714285714285714,
+            "character_action_score": 0.07142857142857142,
+            "background_type_score": 0.14285714285714285,
+            "background_conformity_score": 0.07142857142857142,
+            "camera_movement_score": 0.14285714285714285
+        },
+        "marine_12": {
+            "sample_score": 0.45138888888888884,
+            "scene_existence_score": 0.5,
+            "character_attr_score": 0.125,
+            "character_action_score": 0.08333333333333333,
+            "background_type_score": 0.5,
+            "background_conformity_score": 0.5,
+            "camera_movement_score": 0.5
+        },
+        "sports_6": {
+            "sample_score": 0.0763888888888889,
+            "scene_existence_score": 0.25,
+            "character_attr_score": 0.20833333333333334,
+            "character_action_score": 0.25,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "local_culture_3": {
+            "sample_score": 0.10277777777777777,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.15,
+            "character_action_score": 0.2,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.06666666666666667,
+            "camera_movement_score": 0.0
+        },
+        "food_1": {
+            "sample_score": 0.20416666666666666,
+            "scene_existence_score": 0.2857142857142857,
+            "character_attr_score": 0.028571428571428574,
+            "character_action_score": 0.14285714285714285,
+            "background_type_score": 0.2857142857142857,
+            "background_conformity_score": 0.21428571428571427,
+            "camera_movement_score": 0.14285714285714285
+        },
+        "sports_4": {
+            "sample_score": 0.08,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.12,
+            "camera_movement_score": 0.0
+        },
+        "sci_fi_3": {
+            "sample_score": 0.3802083333333333,
+            "scene_existence_score": 0.75,
+            "character_attr_score": 0.125,
+            "character_action_score": 0.125,
+            "background_type_score": 0.75,
+            "background_conformity_score": 0.6875,
+            "camera_movement_score": 0.0
+        },
+        "wildlife_12": {
+            "sample_score": 0.027777777777777776,
+            "scene_existence_score": 0.125,
+            "character_attr_score": 0.0625,
+            "character_action_score": 0.0625,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.041666666666666664,
+            "camera_movement_score": 0.0
+        },
+        "soap_opera_15": {
+            "sample_score": 0.0,
+            "scene_existence_score": 0.0,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.0,
+            "background_conformity_score": 0.0,
+            "camera_movement_score": 0.0
+        },
+        "marine_18": {
+            "sample_score": 0.08333333333333333,
+            "scene_existence_score": 0.2,
+            "character_attr_score": 0.0,
+            "character_action_score": 0.0,
+            "background_type_score": 0.2,
+            "background_conformity_score": 0.13333333333333333,
+            "camera_movement_score": 0.0
+        },
+        "marine_11": {
+            "sample_score": 0.4375,
+            "scene_existence_score": 0.6666666666666666,
+            "character_attr_score": 0.4583333333333333,
+            "character_action_score": 0.3333333333333333,
+            "background_type_score": 0.6666666666666666,
+            "background_conformity_score": 0.6666666666666666,
+            "camera_movement_score": 0.16666666666666666
+        }
+    }
+}

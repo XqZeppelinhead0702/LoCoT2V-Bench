@@ -1,0 +1,2 @@
+# Generated artifacts are reproducible from data/ and the repository checkpoints.
+/outputs/
