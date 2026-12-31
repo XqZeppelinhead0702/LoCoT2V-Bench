@@ -97,6 +97,8 @@ We then went back to the code that assembled the inputs. This second pass uncove
 
 ## Human alignment audit
 
+To replay the errors, run `python historical_errors/replay.py` from `for_reproduction/`. The [archived scripts and data](historical_errors/) reproduce the repeated HERD scores, all published HERD correlations in Table 3 and Figure 4 and both Table 4 calculations below. The duplicate annotation and QA counting examples use synthetic inputs. This optional check leaves the standard outputs unchanged.
+
 ### How we counted one annotation file twice
 
 In `organize_human_scores.py`, we defined three file paths but opened `ann2_path` for both the second and third file handles. The script still read three ratings for every video and divided their sum by three. The file lengths and output shapes looked correct, so counting records did not reveal the mistake.
@@ -153,9 +155,9 @@ PYTHON
 
 ### Which videos were included?
 
-Each of the three annotation files contains 156 records covering the same 12 prompts for 13 models. The original aggregation script excluded the 12 SANA-Video entries from each file, leaving **144 matched model–prompt pairs across 12 models**. This exclusion applies to the human alignment analysis. SANA-Video remains in the main benchmark results.
+**Annotation sample.** The 5% figure in the paper refers to the original annotation round. We used the same 12 of 234 prompts (5.13%) for each of the 13 models in that round. Each of the three annotation files contains ratings for the same 156 videos. The archived scripts list the selected prompts but do not record how they were drawn.
 
-Our recollection is that some SANA-Video videos did not play reliably in the annotation interface, so we excluded that batch from the comparison. The files contain rating fields for these entries. We have no playback log confirming which videos could be viewed or whether those ratings were usable. We should have documented this exclusion and the final sample count. The paper’s description of a random 5% sample does not adequately describe the 144 pairs used in the analysis.
+**Videos used for analysis.** Our recollection is that we learned only after annotation was complete that some SANA-Video clips had playback problems in the annotation interface. We excluded all 12 SANA-Video entries from the human alignment analysis. The files contain ratings for these clips, but we have no playback logs to verify which ratings were reliable. Both the published and recalculated comparisons use **144 videos (12 prompts × 12 models)**. SANA-Video remains in the main benchmark results.
 
 ### What changes when we recompute the scores?
 
